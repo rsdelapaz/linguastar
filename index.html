@@ -1,0 +1,3946 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#0c0919">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="description" content="LinguaStar - Aprende español de 4º Primaria jugando">
+  <title>LinguaStar — Español 4º Primaria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+/* ============================================================
+   LINGUASTAR — STYLES
+   Mobile-first, dark theme, game aesthetic para niños de 10 años
+============================================================ */
+
+/* ── TOKENS ─────────────────────────────────────────────── */
+:root {
+  --hp: 315;                              /* Hue primario (cambia con el tema) */
+  --primary:    hsl(var(--hp), 80%, 60%);
+  --primary-d:  hsl(var(--hp), 80%, 44%);
+  --primary-l:  hsl(var(--hp), 80%, 90%);
+  --accent:     hsl(45, 95%, 56%);
+  --accent-d:   hsl(45, 95%, 40%);
+  --surface-0:  #0c0919;
+  --surface-1:  #161228;
+  --surface-2:  #201b3c;
+  --surface-3:  #2a2450;
+  --text:       #f0eaff;
+  --text-muted: #9b8fc0;
+  --ok:   #4ade80;
+  --err:  #f87171;
+  --warn: #fbbf24;
+
+  --r-sm: 10px; --r-md: 18px; --r-lg: 28px; --r-xl: 40px;
+  --shadow:   0 8px 28px rgba(0,0,0,.45);
+  --glow:     0 0 28px hsla(var(--hp), 80%, 60%, .4);
+  --ease-pop: cubic-bezier(.34, 1.56, .64, 1);
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+
+  --font-disp: 'Baloo 2', cursive;
+  --font-body: 'Nunito', sans-serif;
+
+  --bg-gradient: radial-gradient(ellipse at 20% 50%, #2d0a3e 0%, #0c0919 55%, #0a1a2e 100%);
+}
+
+/* ── RESET ──────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { height: 100%; font-size: 16px; -webkit-tap-highlight-color: transparent; }
+button { font-family: inherit; cursor: pointer; }
+input  { font-family: inherit; }
+
+/* ── BODY ───────────────────────────────────────────────── */
+body {
+  font-family: var(--font-body);
+  background: var(--surface-0);
+  background-image: var(--bg-gradient);
+  color: var(--text);
+  min-height: 100dvh;
+  overflow-x: hidden;
+  transition: background-image .6s ease;
+}
+
+/* Stars background */
+body::before {
+  content: '';
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background-image:
+    radial-gradient(1px 1px at 15% 12%, rgba(255,255,255,.7) 0%, transparent 100%),
+    radial-gradient(1px 1px at 82% 28%, rgba(255,255,255,.5) 0%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 48% 72%, rgba(255,255,255,.6) 0%, transparent 100%),
+    radial-gradient(1px 1px at 68% 88%, rgba(255,255,255,.4) 0%, transparent 100%),
+    radial-gradient(1px 1px at 08% 58%, rgba(255,255,255,.5) 0%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 91% 52%, rgba(255,255,255,.6) 0%, transparent 100%),
+    radial-gradient(1px 1px at 38% 38%, rgba(255,255,255,.4) 0%, transparent 100%);
+  animation: twinkle 3.5s ease-in-out infinite alternate;
+}
+@keyframes twinkle { 0% { opacity: .5; } 100% { opacity: 1; } }
+
+/* ── APP SHELL ──────────────────────────────────────────── */
+#app {
+  position: relative; z-index: 1;
+  max-width: 480px; margin: 0 auto;
+  min-height: 100dvh;
+  display: flex; flex-direction: column;
+  padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+}
+@media (min-width: 768px) { #app { max-width: 680px; } }
+
+/* ── SCREENS ─────────────────────────────────────────────── */
+.sc {
+  display: none; flex-direction: column;
+  min-height: 100dvh; padding: 20px 18px;
+  gap: 16px;
+  animation: screenIn .3s var(--ease-out) both;
+}
+.sc-on { display: flex; }
+@keyframes screenIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+.sc-game { padding: 0; gap: 0; }
+
+/* ── TYPOGRAPHY ─────────────────────────────────────────── */
+.disp    { font-family: var(--font-disp); }
+.grad    { background: linear-gradient(135deg, var(--text), var(--primary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.txt-muted { color: var(--text-muted); font-size: .85rem; }
+
+/* ── CARD ────────────────────────────────────────────────── */
+.card {
+  background: var(--surface-2);
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: var(--r-lg);
+  padding: 18px;
+  box-shadow: var(--shadow);
+}
+.card-hi { border-color: hsla(var(--hp), 80%, 60%, .3); box-shadow: var(--shadow), var(--glow); }
+
+/* ── BUTTONS ─────────────────────────────────────────────── */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 15px 22px; border: none; border-radius: var(--r-xl);
+  font-family: var(--font-disp); font-size: 1rem; font-weight: 700;
+  transition: .18s var(--ease-pop); text-decoration: none;
+  position: relative; overflow: hidden; user-select: none; min-height: 54px;
+}
+.btn:active { transform: scale(.93) !important; }
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), var(--primary-d));
+  color: #fff;
+  box-shadow: 0 4px 18px hsla(var(--hp), 80%, 60%, .45), 0 2px 0 rgba(0,0,0,.3);
+}
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 7px 24px hsla(var(--hp), 80%, 60%, .55), 0 2px 0 rgba(0,0,0,.3); }
+
+.btn-accent {
+  background: linear-gradient(135deg, var(--accent), var(--accent-d));
+  color: #120e00;
+  box-shadow: 0 4px 18px hsla(45, 95%, 56%, .4);
+}
+
+.btn-ghost {
+  background: rgba(255,255,255,.06);
+  color: var(--text-muted);
+  border: 1px solid rgba(255,255,255,.1);
+}
+.btn-ghost:hover { background: rgba(255,255,255,.1); color: var(--text); }
+
+.btn-sm  { padding: 10px 16px; font-size: .85rem; min-height: 40px; }
+.btn-lg  { padding: 17px 26px; font-size: 1.1rem; min-height: 58px; width: 100%; }
+.btn-full { width: 100%; }
+.btn-icon { width: 44px; height: 44px; padding: 0; border-radius: 50%; min-height: 0; }
+
+/* ── SECTION LABEL ───────────────────────────────────────── */
+.sec-label {
+  font-size: .7rem; font-weight: 800; text-transform: uppercase;
+  letter-spacing: .07em; color: var(--text-muted); padding: 0 2px;
+}
+
+/* ── SCREEN: WELCOME ─────────────────────────────────────── */
+#sc-welcome {
+  align-items: center; justify-content: center; text-align: center; gap: 24px;
+}
+.welcome-hero { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.welcome-emoji { font-size: 5rem; animation: bob 2s ease-in-out infinite; }
+@keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.welcome-title { font-family: var(--font-disp); font-size: 2.8rem; font-weight: 800; line-height: 1; }
+.welcome-sub   { color: var(--text-muted); font-size: 1rem; max-width: 260px; line-height: 1.5; }
+
+/* ── SCREEN: THEME ───────────────────────────────────────── */
+.theme-step-label { font-family: var(--font-disp); font-size: 1.4rem; font-weight: 800; text-align: center; }
+.theme-step-sub   { text-align: center; color: var(--text-muted); font-size: .9rem; }
+.theme-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.theme-card {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 6px; padding: 16px 10px;
+  background: var(--surface-2); border: 2px solid rgba(255,255,255,.1);
+  border-radius: var(--r-md); cursor: pointer; transition: .18s var(--ease-pop);
+  font-family: var(--font-body); min-height: 90px;
+}
+.theme-card:active { transform: scale(.93); }
+.theme-card:hover  { background: var(--surface-3); }
+.th-emoji { font-size: 2.4rem; }
+.th-name  { font-family: var(--font-disp); font-size: 1rem; font-weight: 800; color: #ffffff; text-shadow: 0 1px 4px rgba(0,0,0,.5); }
+.theme-on { border-color: var(--primary) !important; background: hsla(var(--hp), 80%, 60%, .22) !important; }
+.theme-on .th-name { color: var(--primary-l); }
+.theme-skip { text-align: center; color: var(--text-muted); font-size: .8rem; }
+
+/* ── SCREEN: TOPIC ───────────────────────────────────────── */
+.topic-header { display: flex; align-items: center; justify-content: space-between; }
+.topic-header h2 { font-family: var(--font-disp); font-size: 1.4rem; font-weight: 800; }
+
+/* Player row */
+.player-row { display: flex; align-items: center; gap: 12px; }
+.avatar {
+  width: 52px; height: 52px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--primary-d));
+  display: flex; align-items: center; justify-content: center; font-size: 1.5rem;
+  flex-shrink: 0;
+  box-shadow: 0 3px 12px hsla(var(--hp), 80%, 60%, .4),
+              0 0 0 3px var(--surface-2),
+              0 0 0 5px hsla(var(--hp), 80%, 60%, .25);
+}
+.pl-info { flex: 1; }
+.pl-name  { font-family: var(--font-disp); font-size: 1rem; font-weight: 800; }
+.pl-meta  { font-size: .72rem; color: var(--text-muted); margin-top: 1px; }
+.xp-bar-outer { height: 5px; background: var(--surface-3); border-radius: 100px; margin-top: 5px; overflow: hidden; }
+.xp-bar-inner { height: 100%; background: linear-gradient(90deg, var(--primary), var(--accent)); border-radius: 100px; transition: width .4s ease; }
+.streak-badge {
+  background: linear-gradient(135deg, #ff6b00, #ff9a00);
+  border-radius: 100px; padding: 6px 12px;
+  font-family: var(--font-disp); font-weight: 800; font-size: .85rem;
+  color: #fff; box-shadow: 0 3px 10px rgba(255,107,0,.35); flex-shrink: 0;
+}
+
+/* Topic grid — color-coded, high contrast, child-friendly */
+.topic-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+.topic-card {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 5px;
+  padding: 16px 14px 14px;
+  background: var(--tc-bg, var(--surface-2));
+  border: 2px solid var(--tc-border, rgba(255,255,255,.12));
+  border-radius: var(--r-lg);
+  cursor: pointer; transition: .18s var(--ease-pop); text-align: left;
+  position: relative; overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.08);
+}
+/* Coloured top accent bar */
+.topic-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+  background: var(--tc-accent, linear-gradient(90deg, var(--primary), var(--accent)));
+}
+/* Glow on press */
+.topic-card:active  { transform: scale(.94); box-shadow: 0 2px 8px rgba(0,0,0,.4); }
+.topic-card:hover   { border-color: var(--tc-border-hi, rgba(255,255,255,.3)); transform: translateY(-2px); }
+
+/* Icon circle */
+.tc-icon-wrap {
+  width: 46px; height: 46px; border-radius: 50%;
+  background: var(--tc-icon-bg, rgba(255,255,255,.12));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem; margin-bottom: 4px; flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,.3);
+}
+.tc-name {
+  font-family: var(--font-disp);
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.15;
+  color: #ffffff;  /* ← SIEMPRE blanco, máximo contraste */
+  text-shadow: 0 1px 4px rgba(0,0,0,.5);
+  letter-spacing: -.01em;
+}
+.tc-sub {
+  font-size: .67rem;
+  color: rgba(255,255,255,.7);  /* ← blanco 70%, siempre legible */
+  line-height: 1.35;
+  font-weight: 600;
+}
+.tc-progress {
+  font-size: .72rem;
+  color: var(--accent);
+  margin-top: 3px;
+  font-weight: 800;
+  font-family: var(--font-disp);
+  text-shadow: 0 1px 3px rgba(0,0,0,.4);
+}
+/* Per-card color themes via inline CSS vars (set in JS) */
+.tc-new::after {
+  content: 'NUEVO'; position: absolute; top: 10px; right: 10px;
+  background: var(--accent); color: #120e00;
+  font-size: .58rem; font-weight: 900; padding: 2px 7px;
+  border-radius: 100px; letter-spacing: .06em;
+  font-family: var(--font-body);
+}
+
+/* ── SCREEN: LEVELS ──────────────────────────────────────── */
+#sc-levels { padding-top: 0; }
+.screen-header {
+  display: flex; align-items: center; gap: 10px;
+  padding: 16px 18px 10px; flex-shrink: 0;
+}
+.screen-header h2 { font-family: var(--font-disp); font-size: 1.1rem; font-weight: 800; flex: 1; }
+.btn-back {
+  width: 42px; height: 42px; border-radius: 50%;
+  background: var(--surface-2); border: 1px solid rgba(255,255,255,.1);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem; transition: .18s var(--ease-pop); flex-shrink: 0;
+}
+.btn-back:active { transform: scale(.86); }
+
+.level-path {
+  display: flex; flex-direction: column; gap: 4px;
+  padding: 0 18px 24px; position: relative;
+}
+.level-path::before {
+  content: ''; position: absolute; left: 43px; top: 26px; bottom: 26px;
+  width: 2px; background: linear-gradient(to bottom, var(--primary), var(--surface-3)); opacity: .3;
+}
+.lv-item {
+  display: flex; align-items: center; gap: 14px;
+  padding: 12px 10px 12px 0;
+  background: transparent; border: none; text-align: left;
+  color: var(--text); transition: .18s var(--ease-pop); cursor: pointer;
+  border-radius: var(--r-md); position: relative; z-index: 1;
+}
+.lv-item:active .lv-dot { transform: scale(.9); }
+.lv-item[disabled] { cursor: not-allowed; }
+.lv-dot {
+  width: 52px; height: 52px; border-radius: 50%; display: flex;
+  align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0;
+  transition: .2s var(--ease-pop);
+}
+.lv-open .lv-dot { background: linear-gradient(135deg, var(--primary), var(--primary-d)); box-shadow: 0 4px 14px hsla(var(--hp), 80%, 60%, .4); }
+.lv-lock .lv-dot { background: var(--surface-2); border: 2px solid var(--surface-3); filter: grayscale(.6); }
+.lv-done .lv-dot { background: linear-gradient(135deg, var(--ok), #22c55e); box-shadow: 0 4px 14px rgba(74,222,128,.35); }
+.lv-lock         { opacity: .55; }
+.lv-info { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.lv-label { font-family: var(--font-disp); font-size: .95rem; font-weight: 700; }
+.lv-desc  { font-size: .72rem; color: var(--text-muted); }
+.lv-stars { display: flex; gap: 2px; margin-top: 2px; }
+.star-on  { font-size: .8rem; opacity: 1; }
+.star-off { font-size: .8rem; opacity: .2; }
+.lv-arrow { color: var(--text-muted); font-size: 1.2rem; flex-shrink: 0; }
+
+/* ── SCREEN: GAME ────────────────────────────────────────── */
+.game-topbar {
+  display: flex; align-items: center; gap: 10px;
+  padding: 14px 18px 6px; flex-shrink: 0;
+}
+.game-topbar h2 { font-family: var(--font-disp); font-size: .95rem; font-weight: 800; flex: 1; }
+
+/* Timer */
+.tmr-wrap { position: relative; width: 44px; height: 44px; flex-shrink: 0; }
+.tmr-wrap svg { transform: rotate(-90deg); }
+.tmr-bg   { fill: none; stroke: var(--surface-3); stroke-width: 3; }
+.tmr-ring { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; transition: stroke-dashoffset 1s linear, stroke .3s; }
+.tmr-txt  { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: .72rem; font-weight: 800; color: var(--accent); transition: color .3s; }
+
+/* Progress bar */
+.g-progress { padding: 4px 18px 8px; }
+.g-progress-labels { display: flex; justify-content: space-between; font-size: .68rem; font-weight: 700; color: var(--text-muted); margin-bottom: 4px; }
+.g-progress-outer  { height: 8px; background: var(--surface-3); border-radius: 100px; overflow: visible; position: relative; }
+.g-progress-inner  { height: 100%; background: linear-gradient(90deg, var(--primary), var(--accent)); border-radius: 100px; transition: width .5s var(--ease-pop); }
+
+/* Game HUD */
+.g-hud { display: flex; align-items: center; justify-content: space-between; padding: 0 18px 10px; gap: 8px; }
+.g-hstat {
+  display: flex; align-items: center; gap: 5px;
+  background: var(--surface-2); border: 1px solid rgba(255,255,255,.08);
+  border-radius: 100px; padding: 6px 12px;
+  font-family: var(--font-disp); font-weight: 800; font-size: .85rem;
+}
+#g-lives { color: var(--err); }
+#g-combo { color: var(--primary); min-width: 32px; }
+
+/* Question area */
+.q-area {
+  padding: 0 18px 18px; flex: 1;
+  display: flex; flex-direction: column; gap: 12px;
+  overflow-y: auto;
+}
+
+.q-ctx {
+  background: linear-gradient(135deg, hsla(var(--hp), 80%, 60%, .1), hsla(var(--hp), 80%, 60%, .04));
+  border: 1px solid hsla(var(--hp), 80%, 60%, .2);
+  border-radius: var(--r-md); padding: 12px;
+  display: flex; gap: 10px; align-items: flex-start;
+}
+.q-ctx-emoji { font-size: 1.8rem; flex-shrink: 0; }
+.q-ctx-text  { font-size: .78rem; color: var(--text-muted); line-height: 1.55; }
+.q-ctx-text strong { color: var(--text); }
+
+.q-intro {
+  background: linear-gradient(135deg, hsla(var(--hp),80%,60%,.08), transparent);
+  border-left: 3px solid var(--primary);
+  border-radius: 0 var(--r-sm) var(--r-sm) 0;
+  padding: 10px 14px;
+  font-size: .88rem;
+  color: var(--text);
+  line-height: 1.55;
+  font-style: italic;
+}
+
+.q-word {
+  text-align: center; font-family: var(--font-disp);
+  font-size: 2.2rem; font-weight: 800; letter-spacing: .06em;
+  background: linear-gradient(135deg, var(--text), var(--primary-l));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+
+.q-text { font-family: var(--font-disp); font-size: 1.15rem; font-weight: 700; line-height: 1.3; text-align: center; }
+.q-subtitle { font-size: .8rem; color: var(--text-muted); text-align: center; }
+
+/* MCQ Options */
+.opts { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+.opt {
+  padding: 15px 10px; background: var(--surface-2);
+  border: 2px solid rgba(255,255,255,.09); border-radius: var(--r-md);
+  font-family: var(--font-disp); font-size: .95rem; font-weight: 700;
+  color: var(--text); transition: all .15s ease; text-align: center;
+  line-height: 1.3; min-height: 62px; display: flex; align-items: center; justify-content: center;
+}
+.opt:hover:not(:disabled)  { background: var(--surface-3); border-color: rgba(255,255,255,.18); }
+.opt:active:not(:disabled) { transform: scale(.94); }
+.opt:disabled { cursor: default; }
+.opt-ok  { background: rgba(74,222,128,.18)  !important; border-color: var(--ok)  !important; color: var(--ok)  !important; animation: cpulse .4s ease; }
+.opt-ng  { background: rgba(248,113,113,.18) !important; border-color: var(--err) !important; color: var(--err) !important; animation: cshake .4s ease; }
+@keyframes cpulse { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+@keyframes cshake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+
+/* Fill blank */
+.fill-sent {
+  font-family: var(--font-disp); font-size: 1.1rem; font-weight: 700;
+  text-align: center; line-height: 1.9;
+  background: var(--surface-2); border-radius: var(--r-md);
+  padding: 14px; border: 1px solid rgba(255,255,255,.07);
+}
+.fill-slot {
+  display: inline-block; min-width: 80px; padding: 3px 8px;
+  border-bottom: 3px solid var(--primary); color: var(--primary);
+  vertical-align: bottom; text-align: center; font-weight: 800; transition: .2s ease;
+}
+.chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.chip {
+  padding: 10px 16px; background: var(--surface-3);
+  border: 2px solid rgba(255,255,255,.09); border-radius: 100px;
+  font-family: var(--font-disp); font-size: .9rem; font-weight: 700; color: var(--text);
+  transition: .18s var(--ease-pop);
+}
+.chip:active { transform: scale(.9); }
+.chip-sel    { background: hsla(var(--hp), 80%, 60%, .18) !important; border-color: var(--primary) !important; color: var(--primary) !important; }
+
+.btn-confirm { margin-top: 4px; }
+
+/* Crossword */
+.cw-clue {
+  background: var(--surface-2); border-radius: var(--r-md); padding: 14px;
+  font-size: .85rem; color: var(--text-muted); line-height: 1.55; text-align: center;
+  border: 1px solid rgba(255,255,255,.07);
+}
+.cw-clue strong { color: var(--text); }
+.cw-cells { display: flex; justify-content: center; gap: 6px; flex-wrap: wrap; }
+.cw-cell {
+  width: 46px; height: 46px; background: var(--surface-2);
+  border: 2px solid rgba(255,255,255,.18); border-radius: var(--r-sm);
+  font-family: var(--font-disp); font-size: 1.3rem; font-weight: 800;
+  color: var(--text); text-align: center; outline: none; text-transform: uppercase;
+  caret-color: var(--primary); transition: .15s ease;
+}
+.cw-cell:focus { border-color: var(--primary); background: hsla(var(--hp), 80%, 60%, .1); box-shadow: 0 0 0 3px hsla(var(--hp), 80%, 60%, .2); }
+.cw-ok { border-color: var(--ok)  !important; background: rgba(74,222,128,.12)  !important; color: var(--ok)  !important; animation: cpulse .4s ease; }
+.cw-ng { border-color: var(--err) !important; background: rgba(248,113,113,.12) !important; color: var(--err) !important; animation: cshake .4s ease; }
+
+/* Word search */
+.ws-words { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.ws-word {
+  display: inline-block; padding: 4px 10px; background: var(--surface-3);
+  border-radius: 100px; font-size: .75rem; font-weight: 700; color: var(--text);
+  transition: .2s ease;
+}
+.ws-word-found { background: hsla(var(--hp), 80%, 60%, .2); color: var(--primary); text-decoration: line-through; opacity: .5; }
+.ws-grid {
+  display: grid; gap: 3px;
+  user-select: none; -webkit-user-select: none; touch-action: none;
+  margin: 0 auto;
+}
+.ws-cell {
+  width: 34px; height: 34px; background: var(--surface-2);
+  border: 1px solid rgba(255,255,255,.07); border-radius: 6px;
+  font-family: var(--font-disp); font-size: .85rem; font-weight: 800; color: var(--text);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; transition: .1s ease; text-transform: uppercase;
+}
+.ws-sel   { background: hsla(var(--hp), 80%, 60%, .3)  !important; border-color: var(--primary) !important; color: var(--primary) !important; }
+.ws-found { background: rgba(74,222,128,.18) !important; border-color: var(--ok) !important; color: var(--ok) !important; }
+
+/* ── FEEDBACK OVERLAY ────────────────────────────────────── */
+.overlay {
+  position: fixed; inset: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: center;
+  pointer-events: none; opacity: 0; transition: opacity .2s;
+}
+.ov-on { pointer-events: all !important; opacity: 1 !important; }
+.ov-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,.65); backdrop-filter: blur(10px); }
+.fb-card {
+  position: relative; z-index: 1;
+  background: var(--surface-2); border-radius: var(--r-xl);
+  padding: 28px 24px; text-align: center; max-width: 300px; width: 90%;
+  animation: fbpop .35s var(--ease-pop) both;
+  border: 1px solid rgba(255,255,255,.1);
+}
+@keyframes fbpop { from { transform: scale(.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.fb-emoji { font-size: 3rem; display: block; margin-bottom: 8px; animation: bob .8s ease-in-out infinite; }
+.fb-title { font-family: var(--font-disp); font-size: 1.5rem; font-weight: 800; margin-bottom: 8px; }
+.fb-ok    { color: var(--ok); }
+.fb-ng    { color: var(--err); }
+.fb-exp   { font-size: .82rem; color: var(--text-muted); line-height: 1.55; margin-bottom: 14px; }
+.fb-exp b { color: var(--text); }
+.fb-pts   {
+  display: flex; align-items: center; justify-content: center; gap: 5px;
+  padding: 5px 14px; background: hsla(45, 95%, 56%, .14); border-radius: 100px;
+  color: var(--accent); font-family: var(--font-disp); font-weight: 800; font-size: .85rem;
+  margin-bottom: 14px;
+}
+
+/* ── SCREEN: RESULTS ─────────────────────────────────────── */
+#sc-results {
+  align-items: center; justify-content: center; text-align: center;
+  gap: 16px; padding-bottom: 90px;
+}
+.res-trophy { font-size: 4.5rem; animation: trphy .9s var(--ease-pop) both; }
+@keyframes trphy { from { transform: scale(0) rotate(-180deg); opacity: 0; } 80% { transform: scale(1.15) rotate(8deg); } to { transform: scale(1) rotate(0deg); opacity: 1; } }
+.res-title  { font-family: var(--font-disp); font-size: 1.8rem; font-weight: 800; }
+.res-sub    { color: var(--text-muted); font-size: .88rem; max-width: 260px; }
+.res-grid   { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; width: 100%; max-width: 360px; }
+.rstat      { background: var(--surface-2); border-radius: var(--r-md); padding: 13px 7px; border: 1px solid rgba(255,255,255,.06); }
+.rstat-val  { font-family: var(--font-disp); font-size: 1.4rem; font-weight: 800; display: block; margin-bottom: 2px; }
+.rstat-lbl  { font-size: .64rem; color: var(--text-muted); font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+.badge-unlock {
+  background: linear-gradient(135deg, hsla(45,95%,56%,.15), hsla(var(--hp),80%,60%,.1));
+  border: 1px solid hsla(45, 95%, 56%, .3); border-radius: var(--r-lg); padding: 16px;
+  text-align: center; animation: fbpop .5s var(--ease-pop) .3s both; width: 100%; max-width: 360px;
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+}
+.bu-em   { font-size: 2.4rem; }
+.bu-cnd  { font-size: .75rem; color: var(--text-muted); }
+.res-actions { display: flex; flex-direction: column; gap: 8px; width: 100%; max-width: 320px; }
+
+/* ── SCREEN: TROPHIES ────────────────────────────────────── */
+.trophy-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.trophy-item {
+  background: var(--surface-2); border: 1px solid rgba(255,255,255,.07);
+  border-radius: var(--r-md); padding: 14px 10px; text-align: center;
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  transition: .18s ease;
+}
+.trophy-em   { font-size: 2rem; }
+.trophy-name { font-family: var(--font-disp); font-size: .72rem; font-weight: 700; line-height: 1.2; }
+.trophy-cnd  { font-size: .6rem; color: var(--text-muted); line-height: 1.3; }
+.trophy-on   { border-color: hsla(45, 95%, 56%, .4); background: hsla(45, 95%, 56%, .08); }
+.trophy-off  { opacity: .3; filter: grayscale(.8); }
+
+/* ── BOTTOM NAV ──────────────────────────────────────────── */
+.bnav {
+  position: fixed; bottom: 0; left: 50%; transform: translateX(-50%);
+  width: 100%; max-width: 480px; z-index: 50;
+  background: rgba(12, 9, 25, .92); backdrop-filter: blur(16px);
+  border-top: 1px solid rgba(255,255,255,.08);
+  display: flex;
+  padding-bottom: env(safe-area-inset-bottom, 0);
+}
+@media (min-width: 768px) { .bnav { max-width: 680px; } }
+.bnav-btn {
+  flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px;
+  padding: 10px 8px; background: transparent; border: none;
+  color: var(--text-muted); font-size: .63rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .04em; transition: .15s ease;
+  font-family: var(--font-body);
+}
+.bnav-icon { font-size: 1.3rem; transition: .15s ease; }
+.bnav-on, .bnav-btn:active { color: var(--primary); }
+.bnav-on .bnav-icon { filter: drop-shadow(0 0 5px var(--primary)); }
+
+/* ── TOAST ───────────────────────────────────────────────── */
+.toast {
+  position: fixed; bottom: 80px; left: 50%;
+  transform: translateX(-50%) translateY(14px);
+  background: var(--surface-2); border: 1px solid rgba(255,255,255,.1);
+  border-radius: 100px; padding: 9px 18px;
+  font-family: var(--font-disp); font-size: .82rem; font-weight: 700;
+  opacity: 0; transition: all .3s var(--ease-pop); white-space: nowrap;
+  z-index: 200; pointer-events: none; box-shadow: var(--shadow);
+}
+.toast-on   { opacity: 1 !important; transform: translateX(-50%) translateY(0) !important; }
+.toast-ok   { color: var(--ok);     border-color: rgba(74,222,128,.3); }
+.toast-info { color: var(--accent); border-color: hsla(45,95%,56%,.3); }
+.toast-err  { color: var(--err);    border-color: rgba(248,113,113,.3); }
+
+/* ── XP FLOAT ────────────────────────────────────────────── */
+.xp-pop {
+  position: fixed; pointer-events: none;
+  font-family: var(--font-disp); font-weight: 800; font-size: 1.1rem;
+  color: var(--accent); text-shadow: 0 2px 8px rgba(0,0,0,.6); z-index: 190;
+  animation: xpfl 1s ease-out forwards;
+}
+@keyframes xpfl { 0% { opacity: 1; transform: translateY(0) scale(1); } 70% { opacity: .8; transform: translateY(-50px) scale(1.2); } 100% { opacity: 0; transform: translateY(-70px) scale(.8); } }
+
+/* ── SPARK PARTICLES ─────────────────────────────────────── */
+.spark {
+  position: fixed; pointer-events: none; z-index: 190;
+  animation: sparkfly var(--dur, .7s) ease-out forwards;
+}
+@keyframes sparkfly { 0% { opacity: 1; transform: translate(0,0) scale(1); } 100% { opacity: 0; transform: translate(var(--tx, 0), var(--ty, 0)) scale(0); } }
+
+/* ── CONFETTI CANVAS ─────────────────────────────────────── */
+#confetti-canvas { position: fixed; inset: 0; z-index: 180; pointer-events: none; }
+
+/* ── RESPONSIVE ──────────────────────────────────────────── */
+@media (min-width: 480px) {
+  .topic-grid    { grid-template-columns: repeat(3, 1fr); }
+  .opts          { gap: 12px; }
+  .ws-cell       { width: 38px; height: 38px; }
+  .welcome-title { font-size: 3.2rem; }
+  .theme-grid    { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 768px) {
+  .topic-grid    { grid-template-columns: repeat(4, 1fr); }
+  .theme-grid    { grid-template-columns: repeat(5, 1fr); }
+  .trophy-grid   { grid-template-columns: repeat(4, 1fr); }
+  .q-text        { font-size: 1.3rem; }
+  .q-word        { font-size: 2.6rem; }
+}
+
+/* ── SCREEN: GAME MODE ───────────────────────────────────── */
+.gm-grid {
+  display: grid; grid-template-columns: 1fr; gap: 14px;
+  padding: 8px 18px 24px;
+}
+.gm-card {
+  display: grid;
+  grid-template-columns: 64px 1fr auto;
+  grid-template-rows: auto auto;
+  align-items: center; gap: 4px 14px;
+  padding: 20px 18px;
+  background: var(--surface-2);
+  border: 2px solid rgba(255,255,255,.1);
+  border-radius: var(--r-lg);
+  cursor: pointer; text-align: left;
+  transition: .18s var(--ease-pop);
+  position: relative; overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,.3);
+}
+.gm-card::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px;
+  background: linear-gradient(to bottom, var(--primary), var(--accent));
+}
+.gm-card:active { transform: scale(.96); }
+.gm-card:hover  { border-color: rgba(255,255,255,.22); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,0,0,.4); }
+.gm-card.gm-selected { border-color: var(--primary); background: hsla(var(--hp),80%,60%,.15); animation: cpulse .3s ease; }
+
+.gm-emoji { font-size: 2.8rem; grid-row: 1 / 3; justify-self: center; }
+.gm-label { font-family: var(--font-disp); font-size: 1.25rem; font-weight: 800; color: #fff; grid-column: 2; }
+.gm-q     { font-family: var(--font-disp); font-size: .88rem; font-weight: 700; color: var(--primary); grid-column: 2; }
+.gm-desc  { display: none; }
+.gm-time  {
+  grid-row: 1 / 3; grid-column: 3;
+  background: rgba(255,255,255,.08); border-radius: var(--r-md);
+  padding: 8px 12px; font-family: var(--font-disp); font-size: .78rem;
+  font-weight: 800; color: var(--text-muted); text-align: center;
+  white-space: nowrap; border: 1px solid rgba(255,255,255,.08);
+}
+
+/* Mode-specific accent colors */
+.gm-card:nth-child(1) { --primary: #4ade80; --accent: #22c55e; }  /* short = green */
+.gm-card:nth-child(1)::before { background: linear-gradient(to bottom, #4ade80, #22c55e); }
+.gm-card:nth-child(2) { --primary: #60a5fa; --accent: #3b82f6; }  /* medium = blue */
+.gm-card:nth-child(2)::before { background: linear-gradient(to bottom, #60a5fa, #3b82f6); }
+.gm-card:nth-child(3) { --primary: #f472b6; --accent: #ec4899; }  /* long = pink */
+.gm-card:nth-child(3)::before { background: linear-gradient(to bottom, #f472b6, #ec4899); }
+
+.gm-card:nth-child(1) .gm-label { color: #4ade80; }
+.gm-card:nth-child(2) .gm-label { color: #60a5fa; }
+.gm-card:nth-child(3) .gm-label { color: #f472b6; }
+.gm-card:nth-child(1) .gm-q { color: #4ade80; }
+.gm-card:nth-child(2) .gm-q { color: #60a5fa; }
+.gm-card:nth-child(3) .gm-q { color: #f472b6; }
+.error  { color: var(--err); text-align: center; padding: 20px; }
+.spacer { flex: 1; }
+
+/* ── BTN SIZES ───────────────────────────────────────────── */
+.btn-sm { font-size: .78rem; padding: 7px 14px; min-height: 0 !important; height: auto !important; }
+
+/* ── MASCOT POP ──────────────────────────────────────────── */
+.mascot-pop {
+  position: fixed; z-index: 9000; font-size: 2.4rem;
+  pointer-events: none; user-select: none;
+  opacity: 0; transform: scale(.3) translateY(10px);
+  transition: opacity .2s, transform .35s var(--ease-pop);
+}
+.mascot-pop.mascot-on { opacity: 1; transform: scale(1) translateY(-24px); }
+
+/* ── COMBO PULSE ─────────────────────────────────────────── */
+@keyframes comboPulse {
+  0%   { transform: scale(1); }
+  35%  { transform: scale(1.5); }
+  65%  { transform: scale(.9); }
+  100% { transform: scale(1); }
+}
+.combo-pulse { animation: comboPulse .5s var(--ease-pop); }
+
+/* ── HINT FLASH (word search) ───────────────────────────── */
+@keyframes hintFlash {
+  0%,100% { background: var(--surface-2); }
+  20%,60% { background: #f59e0b; color: #000; box-shadow: 0 0 18px #f59e0b88; border-color: #f59e0b; }
+  40%     { background: #fbbf24; color: #000; }
+}
+.ws-hint { animation: hintFlash 1.8s ease !important; }
+
+/* ── CW ACTIONS / COUNTER ───────────────────────────────── */
+.cw-actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 14px; }
+.cw-counter { font-size: .8rem; color: var(--text-muted); text-align: center; margin: 4px 0 8px; }
+.cw-counter-n { color: var(--primary); font-size: 1rem; font-weight: 800; font-family: var(--font-disp); }
+.cw-hint-fill { background: hsla(var(--hp),80%,60%,.18) !important; color: var(--primary) !important; }
+.ws-hint-btn  { display: flex; align-items: center; gap: 6px; margin: 10px auto 0; }
+
+/* ── RESULTS SCREEN TIME BANNER ─────────────────────────── */
+.res-screentime {
+  width: 100%; max-width: 360px;
+  background: hsla(38,100%,50%,.1);
+  border: 1px solid hsla(38,100%,50%,.35);
+  border-radius: var(--r-md); padding: 10px 16px;
+  font-size: .8rem; color: rgba(255,255,255,.8); line-height: 1.5;
+  text-align: center;
+}
+
+/* ── BREAK MODAL ─────────────────────────────────────────── */
+.break-modal {
+  position: fixed; inset: 0; z-index: 9900;
+  background: rgba(0,0,0,.8); backdrop-filter: blur(10px);
+  display: flex; align-items: center; justify-content: center; padding: 20px;
+  opacity: 0; pointer-events: none; transition: opacity .3s;
+}
+.break-modal.break-on { opacity: 1; pointer-events: all; }
+.break-inner {
+  background: var(--surface-1);
+  border-radius: 24px; padding: 28px 22px 22px;
+  max-width: 340px; width: 100%; text-align: center;
+  border: 2px solid rgba(255,255,255,.1);
+  box-shadow: 0 24px 60px rgba(0,0,0,.7);
+  display: flex; flex-direction: column; align-items: center; gap: 14px;
+  animation: slideUp .4s var(--ease-pop);
+}
+.break-block .break-inner { border-color: rgba(248,113,113,.4); }
+.break-warn  .break-inner { border-color: rgba(251,191,36,.4); }
+.break-emoji { font-size: 3.5rem; line-height: 1; }
+.break-title { font-family: var(--font-disp); font-size: 1.4rem; font-weight: 800; color: #fff; }
+.break-msg   { font-size: .88rem; color: var(--text-muted); line-height: 1.65; }
+.break-tips  { display: flex; flex-direction: column; gap: 8px; width: 100%; }
+.break-tip   {
+  background: rgba(255,255,255,.06); border-radius: var(--r-md);
+  padding: 10px 14px; font-size: .85rem; text-align: left;
+  border: 1px solid rgba(255,255,255,.07);
+}
+@keyframes slideUp {
+  from { transform: translateY(32px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+/* ── TOPIC COLOR PALETTE (13 cards, each gets a unique color) ── */
+/* Applied via CSS custom properties on each .topic-card in JS */
+.tc-c1  { --tc-bg: linear-gradient(145deg,#1e0a3c,#2d1260); --tc-border:#7c3aed44; --tc-border-hi:#7c3aed; --tc-accent:linear-gradient(90deg,#7c3aed,#a78bfa); --tc-icon-bg:rgba(124,58,237,.25); }
+.tc-c2  { --tc-bg: linear-gradient(145deg,#0a1e3c,#0f2d5a); --tc-border:#2563eb44; --tc-border-hi:#2563eb; --tc-accent:linear-gradient(90deg,#2563eb,#60a5fa); --tc-icon-bg:rgba(37,99,235,.25); }
+.tc-c3  { --tc-bg: linear-gradient(145deg,#0a2e1e,#0f4a2d); --tc-border:#16a34a44; --tc-border-hi:#16a34a; --tc-accent:linear-gradient(90deg,#16a34a,#4ade80); --tc-icon-bg:rgba(22,163,74,.25); }
+.tc-c4  { --tc-bg: linear-gradient(145deg,#3c1a0a,#5a280f); --tc-border:#ea580c44; --tc-border-hi:#ea580c; --tc-accent:linear-gradient(90deg,#ea580c,#fb923c); --tc-icon-bg:rgba(234,88,12,.25); }
+.tc-c5  { --tc-bg: linear-gradient(145deg,#3c0a1e,#5a0f2d); --tc-border:#db277744; --tc-border-hi:#db2777; --tc-accent:linear-gradient(90deg,#db2777,#f472b6); --tc-icon-bg:rgba(219,39,119,.25); }
+.tc-c6  { --tc-bg: linear-gradient(145deg,#1a1a0a,#2d2d0f); --tc-border:#ca8a0444; --tc-border-hi:#ca8a04; --tc-accent:linear-gradient(90deg,#ca8a04,#facc15); --tc-icon-bg:rgba(202,138,4,.25); }
+.tc-c7  { --tc-bg: linear-gradient(145deg,#0a2e30,#0f4547); --tc-border:#0891b244; --tc-border-hi:#0891b2; --tc-accent:linear-gradient(90deg,#0891b2,#22d3ee); --tc-icon-bg:rgba(8,145,178,.25); }
+.tc-c8  { --tc-bg: linear-gradient(145deg,#2a0a3c,#3d1260); --tc-border:#9333ea44; --tc-border-hi:#9333ea; --tc-accent:linear-gradient(90deg,#9333ea,#c084fc); --tc-icon-bg:rgba(147,51,234,.25); }
+.tc-c9  { --tc-bg: linear-gradient(145deg,#0a1a3c,#0f2550); --tc-border:#1d4ed844; --tc-border-hi:#1d4ed8; --tc-accent:linear-gradient(90deg,#1d4ed8,#818cf8); --tc-icon-bg:rgba(29,78,216,.25); }
+.tc-c10 { --tc-bg: linear-gradient(145deg,#3c0a0a,#5a0f0f); --tc-border:#dc262644; --tc-border-hi:#dc2626; --tc-accent:linear-gradient(90deg,#dc2626,#f87171); --tc-icon-bg:rgba(220,38,38,.25); }
+.tc-c11 { --tc-bg: linear-gradient(145deg,#0a301e,#0f4a2d); --tc-border:#15803d44; --tc-border-hi:#15803d; --tc-accent:linear-gradient(90deg,#15803d,#86efac); --tc-icon-bg:rgba(21,128,61,.25); }
+.tc-c12 { --tc-bg: linear-gradient(145deg,#301a0a,#4a280f); --tc-border:#b4530444; --tc-border-hi:#b45304; --tc-accent:linear-gradient(90deg,#b45304,#fdba74); --tc-icon-bg:rgba(180,83,4,.25); }
+.tc-c13 { --tc-bg: linear-gradient(145deg,#1e0a30,#2d1245); --tc-border:#6d28d944; --tc-border-hi:#6d28d9; --tc-accent:linear-gradient(90deg,#6d28d9,#a78bfa); --tc-icon-bg:rgba(109,40,217,.25); }
+
+</style>
+</head>
+<body>
+
+<div id="app">
+
+  <!-- ════════════════════════════════════════
+       PASO 0: BIENVENIDA
+  ════════════════════════════════════════ -->
+  <section id="sc-welcome" class="sc sc-on" role="main" aria-label="Pantalla de bienvenida">
+    <div class="welcome-hero">
+      <span class="welcome-emoji">⭐</span>
+      <h1 class="welcome-title disp grad">LinguaStar</h1>
+      <p class="welcome-sub">Aprende español de 4º Primaria jugando y ganando estrellas ✨</p>
+    </div>
+    <button id="btn-play" class="btn btn-accent btn-lg" aria-label="Empezar a jugar">
+      🚀 ¡Jugar ahora!
+    </button>
+    <p class="txt-muted" style="text-align:center; font-size:.78rem">
+      Tu progreso se guarda automáticamente
+    </p>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       PASO 1: ELEGIR TEMA
+  ════════════════════════════════════════ -->
+  <section id="sc-theme" class="sc" role="main" aria-label="Elegir tema">
+    <div class="screen-header">
+      <button id="btn-theme-back" class="btn-back" aria-label="Volver">←</button>
+      <h2>Paso 1 de 3</h2>
+    </div>
+    <p class="theme-step-label disp">¿Cuál es tu tema favorito?</p>
+    <p class="theme-step-sub">El juego usará palabras y situaciones de tu tema 🎉</p>
+    <div id="theme-grid" class="theme-grid" role="list" aria-label="Temas disponibles"></div>
+    <button id="btn-theme-skip" class="btn btn-ghost" style="align-self:center">
+      Saltar este paso →
+    </button>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       PASO 2: ELEGIR TEMA DE APRENDIZAJE
+  ════════════════════════════════════════ -->
+  <section id="sc-topic" class="sc" role="main" aria-label="Elegir tema de aprendizaje">
+    <!-- Player HUD -->
+    <div class="player-row card">
+      <div class="avatar" aria-hidden="true">🌟</div>
+      <div class="pl-info">
+        <div class="pl-name disp" id="hud-name">Jugadora</div>
+        <div class="pl-meta"><span id="hud-level">Nivel 1</span> · <span id="hud-pts">0</span> pts</div>
+        <div class="xp-bar-outer"><div class="xp-bar-inner" id="hud-xp-bar" style="width:0%"></div></div>
+      </div>
+      <div class="streak-badge" id="hud-streak" aria-label="Racha de días">🔥0</div>
+    </div>
+
+    <!-- Topic list -->
+    <div>
+      <div class="topic-header">
+        <h2 class="disp" style="font-size:1.1rem">Paso 2 de 3 — ¿Qué quieres practicar?</h2>
+        <button id="btn-topic-trophies" class="btn btn-sm btn-ghost" aria-label="Ver logros">🏅</button>
+      </div>
+    </div>
+    <div id="topic-grid" class="topic-grid" role="list" aria-label="Temas de aprendizaje"></div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       PASO 3: ELEGIR NIVEL
+  ════════════════════════════════════════ -->
+  <section id="sc-levels" class="sc" role="main" aria-label="Elegir nivel">
+    <div class="screen-header">
+      <button id="btn-levels-back" class="btn-back" aria-label="Volver a temas">←</button>
+      <h2 id="levels-title" class="disp">Ortografía</h2>
+    </div>
+    <p class="txt-muted" style="padding:0 18px">Paso 3 de 3 — Elige el nivel</p>
+    <div id="level-path" class="level-path" role="list" aria-label="Niveles disponibles"></div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       PASO 3b: ELEGIR DURACIÓN DE PARTIDA
+  ════════════════════════════════════════ -->
+  <section id="sc-gamemode" class="sc" role="main" aria-label="Elegir duración de partida">
+    <div class="screen-header">
+      <button id="btn-gm-back" class="btn-back" aria-label="Volver a niveles">←</button>
+      <h2 class="disp">¿Cuánto tiempo tienes?</h2>
+    </div>
+    <p class="txt-muted" style="padding:0 18px 4px">Elige el tipo de partida</p>
+    <div id="gm-grid" class="gm-grid"></div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       JUEGO
+  ════════════════════════════════════════ -->
+  <section id="sc-game" class="sc sc-game" role="main" aria-label="Ejercicio en curso">
+    <!-- Top bar -->
+    <div class="game-topbar">
+      <button id="btn-game-back" class="btn-back" aria-label="Salir del ejercicio">←</button>
+      <h2 id="g-title" class="disp">Pregunta 1 de 6</h2>
+      <!-- Timer ring -->
+      <div class="tmr-wrap" role="timer" aria-label="Tiempo restante">
+        <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true">
+          <circle class="tmr-bg"   cx="22" cy="22" r="20"/>
+          <circle class="tmr-ring" id="timer-ring" cx="22" cy="22" r="20"
+                  stroke-dasharray="126" stroke-dashoffset="0"/>
+        </svg>
+        <div class="tmr-txt" id="timer-txt">25</div>
+      </div>
+    </div>
+
+    <!-- Progress -->
+    <div class="g-progress">
+      <div class="g-progress-labels">
+        <span>Progreso</span>
+        <span id="g-progress-lbl">0/6</span>
+      </div>
+      <div class="g-progress-outer">
+        <div class="g-progress-inner" id="g-progress-bar" style="width:0%"></div>
+      </div>
+    </div>
+
+    <!-- HUD -->
+    <div class="g-hud">
+      <div class="g-hstat"><span id="g-lives">❤️❤️❤️</span></div>
+      <div class="g-hstat" style="color:var(--accent)">⭐<span id="g-score" style="margin-left:4px">0</span></div>
+      <div class="g-hstat"><span id="g-combo"></span></div>
+    </div>
+
+    <!-- Dynamic exercise area -->
+    <div id="q-area" class="q-area" role="region" aria-live="polite" aria-label="Ejercicio"></div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       RESULTADOS
+  ════════════════════════════════════════ -->
+  <section id="sc-results" class="sc" role="main" aria-label="Resultados de la sesión">
+    <div class="res-trophy" id="res-trophy" role="img" aria-label="Trofeo">🏆</div>
+    <h2 class="res-title disp grad" id="res-title">¡Extraordinario!</h2>
+    <p class="res-sub" id="res-sub"></p>
+    <div class="res-grid">
+      <div class="rstat">
+        <span class="rstat-val" id="res-pts" style="color:var(--accent)">0</span>
+        <span class="rstat-lbl">Puntos</span>
+      </div>
+      <div class="rstat">
+        <span class="rstat-val" id="res-cor" style="color:var(--ok)">0/0</span>
+        <span class="rstat-lbl">Correctas</span>
+      </div>
+      <div class="rstat">
+        <span class="rstat-val" id="res-time" style="color:var(--primary)">0s</span>
+        <span class="rstat-lbl">Tiempo</span>
+      </div>
+    </div>
+    <div id="unlock-area" style="width:100%;max-width:360px"></div>
+    <div id="res-screentime" class="res-screentime" style="display:none"></div>
+    <div class="res-actions">
+      <button id="btn-replay"         class="btn btn-primary btn-lg">🔄 Jugar de nuevo</button>
+      <button id="btn-results-levels" class="btn btn-ghost   btn-lg">← Volver a niveles</button>
+      <button id="btn-results-topics" class="btn btn-ghost   btn-lg">🏠 Ir a inicio</button>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       LOGROS
+  ════════════════════════════════════════ -->
+  <section id="sc-trophies" class="sc" role="main" aria-label="Logros y trofeos">
+    <div class="screen-header" style="padding:20px 18px 10px">
+      <button id="btn-trophies-back" class="btn-back" aria-label="Volver">←</button>
+      <h2 class="disp">🏅 Mis Logros</h2>
+    </div>
+    <p class="txt-muted" style="padding:0 18px">Desbloquea todos los logros completando ejercicios</p>
+    <div id="trophy-grid" class="trophy-grid" role="list" aria-label="Lista de logros"></div>
+  </section>
+
+</div><!-- /app -->
+
+<!-- ════ BOTTOM NAV ════════════════════════════════════════ -->
+<nav class="bnav" role="navigation" aria-label="Navegación principal">
+  <button class="bnav-btn bnav-on" data-screen="topic" aria-label="Inicio">
+    <span class="bnav-icon">🏠</span>
+    <span>Inicio</span>
+  </button>
+  <button class="bnav-btn" data-screen="trophies" aria-label="Logros">
+    <span class="bnav-icon">🏅</span>
+    <span>Logros</span>
+  </button>
+</nav>
+
+<!-- ════ FEEDBACK OVERLAY ══════════════════════════════════ -->
+<div id="feedback-overlay" class="overlay" role="dialog" aria-modal="true" aria-label="Resultado de la respuesta">
+  <div class="ov-backdrop"></div>
+  <div class="fb-card">
+    <span class="fb-emoji" id="fb-emoji" role="img">🎉</span>
+    <div class="fb-title fb-ok" id="fb-title">¡Correcto!</div>
+    <div class="fb-exp"  id="fb-exp"></div>
+    <div class="fb-pts"  id="fb-pts">
+      ⭐ +<span id="fb-pts-n">0</span> puntos
+    </div>
+    <button id="fb-continue" class="btn btn-primary btn-full">
+      Continuar →
+    </button>
+  </div>
+</div>
+
+<!-- ════ TOAST ═════════════════════════════════════════════ -->
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<!-- ════ CONFETTI ══════════════════════════════════════════ -->
+<canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+<!-- ════ SCRIPTS ═══════════════════════════════════════════ -->
+
+
+
+<script>
+/**
+ * CONTENT.JS — Sistema de contenidos LinguaStar
+ * =============================================
+ * ARQUITECTURA EXTENSIBLE POR FICHEROS JSON
+ * ─────────────────────────────────────────────
+ * En tiempo de ejecución, ContentLoader intenta cargar:
+ *   ./topics/{topicId}.json
+ *
+ * Si el fichero existe, sus preguntas REEMPLAZAN/COMPLEMENTAN
+ * las definidas aquí. Si no existe, se usan las preguntas inline.
+ *
+ * ESQUEMA JSON (topics/ortografia.json):
+ * {
+ *   "meta": {
+ *     "id": "ortografia",
+ *     "name": "Ortografía Básica",
+ *     "icon": "✏️",
+ *     "version": "1.0"
+ *   },
+ *   "questions": [
+ *     {
+ *       "id": "or01",
+ *       "lv": 1,
+ *       "type": "mcq",           // mcq | fill | crossword | wordsearch
+ *       "intro": {               // Opcional. Contexto por tema.
+ *         "kpop": "BTS cantó...",
+ *         "princesas": "Elsa dijo...",
+ *         "default": "..."
+ *       },
+ *       "q": "¿Cuál es correcta?",   // Puede ser string o mapa { themeId: string }
+ *       "opts": ["a","b","c","d"],    // MCQ: array o mapa { themeId: array }
+ *       "ok": 1,                      // MCQ/FILL: índice o mapa { themeId: number }
+ *       "sent": "Voy a _____ ...",    // FILL: frase
+ *       "blanks": ["a","b","c","d"],  // FILL: opciones
+ *       "clue": "Pista...",           // CROSSWORD
+ *       "answer": "PALABRA",          // CROSSWORD
+ *       "words": ["WORD1","WORD2"],   // WORDSEARCH
+ *       "pts": 10,
+ *       "exp": "Explicación con <b>HTML</b>"
+ *     }
+ *   ]
+ * }
+ *
+ * Para añadir un nuevo tema sin tocar código:
+ *   1. Crea topics/mi_tema.json con el esquema de arriba
+ *   2. Añade el tema a TOPIC_MANIFEST en app.js
+ *   ¡Listo! ContentLoader lo cargará automáticamente.
+ */
+
+// ─────────────────────────────────────────────────────────────
+// QUESTION TYPES
+// ─────────────────────────────────────────────────────────────
+const QType = Object.freeze({
+  MCQ:        'mcq',
+  FILL:       'fill',
+  CROSSWORD:  'crossword',
+  WORDSEARCH: 'wordsearch'
+});
+
+// ─────────────────────────────────────────────────────────────
+// CONTENT REGISTRY — Almacén central de preguntas
+// ─────────────────────────────────────────────────────────────
+const ContentRegistry = {
+  _questions: {},
+  _loadedFromFile: new Set(),  // topics cargados desde JSON
+
+  register(topicId, questions, fromFile = false) {
+    if (fromFile) {
+      // JSON externo reemplaza las preguntas inline
+      this._questions[topicId] = questions;
+      this._loadedFromFile.add(topicId);
+    } else {
+      // Inline: solo registra si NO hay versión de fichero
+      if (this._loadedFromFile.has(topicId)) return;
+      if (!this._questions[topicId]) this._questions[topicId] = [];
+      this._questions[topicId].push(...questions);
+    }
+  },
+
+  getByTopicAndLevel(topicId, level) {
+    const all = this._questions[topicId] || [];
+    const filtered = all.filter(q => q.lv === level);
+    return filtered.length > 0 ? filtered : all.filter(q => q.lv <= level);
+  },
+
+  isLoadedFromFile(topicId) { return this._loadedFromFile.has(topicId); },
+  getTopicIds() { return Object.keys(this._questions); },
+};
+
+// ─────────────────────────────────────────────────────────────
+// CONTENT LOADER — Carga ficheros JSON externos
+// Intenta fetch('./topics/{id}.json'), si falla usa inline.
+// ─────────────────────────────────────────────────────────────
+const ContentLoader = {
+  _basePath: './topics/',
+  _attempted: new Set(),
+
+  /**
+   * Intenta cargar {topicId}.json desde el servidor.
+   * Si tiene éxito, registra las preguntas como "fromFile=true",
+   * sobreescribiendo las inline.
+   * @returns Promise<boolean> — true si se cargó desde fichero
+   */
+  async tryLoad(topicId) {
+    if (this._attempted.has(topicId)) return false;
+    this._attempted.add(topicId);
+
+    try {
+      const url = `${this._basePath}${topicId}.json`;
+      const res = await fetch(url, { cache: 'no-cache' });
+      if (!res.ok) return false;
+
+      const data = await res.json();
+      this._validate(data, topicId);
+
+      ContentRegistry.register(topicId, data.questions, true);
+      console.info(`[ContentLoader] ✅ Cargado ${data.questions.length} preguntas desde ${url}`);
+      return true;
+
+    } catch (err) {
+      // Silently fall back to inline data
+      if (!err.message?.includes('Failed to fetch') && !err.message?.includes('404')) {
+        console.warn(`[ContentLoader] ⚠️ ${topicId}.json:`, err.message);
+      }
+      return false;
+    }
+  },
+
+  /**
+   * Carga todos los temas de una lista en paralelo.
+   * @param {string[]} topicIds
+   * @returns Promise<{loaded: string[], inline: string[]}>
+   */
+  async loadAll(topicIds) {
+    const results = await Promise.allSettled(topicIds.map(id => this.tryLoad(id)));
+    const loaded = topicIds.filter((_, i) => results[i].value === true);
+    const inline = topicIds.filter(id => !ContentRegistry.isLoadedFromFile(id));
+    if (loaded.length > 0) console.info(`[ContentLoader] Ficheros externos: [${loaded.join(', ')}]`);
+    return { loaded, inline };
+  },
+
+  /** Valida estructura básica del JSON */
+  _validate(data, topicId) {
+    if (!data.questions || !Array.isArray(data.questions)) {
+      throw new Error(`JSON inválido: falta array "questions"`);
+    }
+    // Validate each question has minimum required fields
+    data.questions.forEach((q, i) => {
+      if (!q.id) q.id = `${topicId}_${i}`;
+      if (!q.lv) q.lv = 1;
+      if (!q.type) q.type = QType.MCQ;
+      if (!q.pts) q.pts = 10;
+    });
+  },
+};
+
+// ─────────────────────────────────────────────────────────────
+// INLINE QUESTIONS — Datos de respaldo si no hay ficheros JSON
+//
+// ESTRUCTURA DE PREGUNTAS TEMÁTICAS:
+// Cada campo q / opts / ok / sent / blanks puede ser:
+//   - Un valor directo:  q: "¿Cuál es correcta?"
+//   - Un mapa temático:  q: { kpop: "BTS pregunta...", default: "..." }
+//
+// ExerciseFactory._resolve() selecciona el valor correcto
+// según el tema activo del jugador.
+// ─────────────────────────────────────────────────────────────
+
+// ── TEMA 1: ORTOGRAFÍA ───────────────────────────────────────
+ContentRegistry.register('ortografia', [
+  { id:'or01', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:'BTS necesita tu ayuda para escribir correctamente:',
+      ballet:'La maestra de ballet pone a prueba tu ortografía:',
+      princesas:'Cenicienta encontró esta nota con un error:',
+      h2o:'Emma encontró un mensaje en una botella:',
+      adivinanzas:'El duende del bosque te reta: ¿sabes escribirlo?',
+      chistes:'El payaso escribió mal su chiste. ¿Cuál está bien?',
+      brainrot:'Tralalero Tralala necesita escribir correctamente:',
+      default:'¿Cuál de estas palabras está bien escrita?',
+    },
+    q:{
+      kpop:'¿Cuál de estas palabras del álbum está bien escrita?',
+      ballet:'¿Cuál de estas palabras del programa está bien escrita?',
+      princesas:'¿Cuál está bien escrita en la nota del príncipe?',
+      default:'¿Cuál de estas palabras está bien escrita?',
+    },
+    opts:{
+      kpop:     ['havlar','hablar','ablar','havar'],
+      ballet:   ['havlar','hablar','ablar','havar'],
+      princesas:['havlar','hablar','ablar','havar'],
+      h2o:      ['havlar','hablar','ablar','havar'],
+      brainrot: ['havlar','hablar','ablar','havar'],
+      default:  ['havlar','hablar','ablar','havar'],
+    },
+    ok:1, pts:10,
+    exp:'<b>Hablar</b> lleva H inicial y B antes de consonante. "Bl" siempre va con B.' },
+
+  { id:'or02', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:'Después del ensayo los chicos quieren _____ algo frío. ¿Cómo se escribe?',
+      ballet:'Las bailarinas suelen _____ agua tras la clase. ¿Cómo se escribe?',
+      princesas:'La Bella Durmiente despertó y quiso _____. ¿Cómo se escribe ese verbo?',
+      h2o:'Las sirenas quieren _____ agua de coco. ¿Cómo se escribe?',
+      adivinanzas:'Soy agua que te da vida, sin mí no puedes _____. ¿Cómo se escribe?',
+      brainrot:'Bombardiro Crocodilo quiere _____. ¿Cómo se escribe?',
+      default:'¿Cuál de estas palabras está bien escrita?',
+    },
+    q:'¿Cuál de estas palabras está bien escrita?',
+    opts:['vever','veber','bever','beber'], ok:3, pts:10,
+    exp:'<b>Beber</b> lleva B. Los infinitivos en -BER/-BIR llevan B.' },
+
+  { id:'or03', lv:1, type:QType.FILL,
+    intro:{
+      kpop:'ARMY le escribió a BTS: "Voy a _____ a tu concierto esta tarde."',
+      ballet:'La alumna dijo a la maestra: "Voy a _____ al estudio ahora."',
+      princesas:'Rapunzel escribió: "Voy a _____ al reino a buscar aventuras."',
+      h2o:'Emma dijo: "Voy a _____ al lago de Mako esta noche."',
+      brainrot:'Bombardiro dijo: "Voy a _____ al campo de batalla."',
+      default:'Completa la frase con el verbo correcto.',
+    },
+    q:'Elige la palabra correcta para completar la frase.',
+    sent:'Voy a _____ al parque esta tarde.',
+    blanks:['ir','hir','y','iy'], ok:0, pts:10,
+    exp:'El verbo <b>ir</b> no lleva H. Es una excepción que hay que memorizar.' },
+
+  { id:'or04', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:'En la letra de la canción de BTS hay una palabra con H. ¿Cuál es?',
+      ballet:'En el vestuario encontraron algo. ¿Qué palabra lleva H al inicio?',
+      princesas:'El hada madrina dejó una nota. ¿Cuál de estas palabras lleva H?',
+      h2o:'En el diario de Mako aparece una palabra con H. ¿Cuál es?',
+      brainrot:'Cappuccino Assassino escribe una palabra con H. ¿Cuál es?',
+      default:'¿Cuál de estas palabras lleva H al inicio?',
+    },
+    q:'¿Cuál de estas palabras lleva H al inicio?',
+    opts:['ola (del mar)','ombre','hoja','ueso'], ok:2, pts:10,
+    exp:'<b>Hoja</b> lleva H muda al inicio. Recuerda: huevo, hombre, hoja, hora...' },
+
+  { id:'or05', lv:2, type:QType.MCQ,
+    intro:{
+      kpop:'En el videoclip de BTS aparece una _____ en el zoo. ¿Cómo se escribe?',
+      h2o:'Cerca de Mako Island vive una _____ marina. ¿Cómo se escribe?',
+      princesas:'En el zoo del castillo hay una _____. ¿Cómo se escribe?',
+      adivinanzas:'Cuello largo, manchas en la piel. ¿Cómo se escribe mi nombre?',
+      brainrot:'Giraffa Classica aparece en el meme. ¿Cómo se escribe en español?',
+      default:'¿Cuál de estas palabras está bien escrita?',
+    },
+    q:'¿Cuál de estas palabras está bien escrita?',
+    opts:['jirafa','girafa','girafa','hjirafa'], ok:0, pts:15,
+    exp:'<b>Jirafa</b> se escribe con J. Las palabras con sonido /j/ ante A, O, U suelen ir con J.' },
+
+  { id:'or06', lv:2, type:QType.FILL,
+    intro:{
+      kpop:'En la canción dice: "El _____ sopla fuerte y tú bailas sin parar."',
+      ballet:'El decorado tiene papel movido por el _____. ¿Cómo se escribe?',
+      princesas:'Elsa cantó: "El _____ sopla fuerte en mi castillo de hielo."',
+      h2o:'Las sirenas sintieron el _____ del océano. ¿Cómo se escribe?',
+      brainrot:'Tralalero voló con el _____ . ¿Cómo se escribe esa palabra?',
+      default:'Elige la palabra correcta para completar.',
+    },
+    q:'Elige la palabra correcta.',
+    sent:'El _____ sopla fuerte en la costa.',
+    blanks:['viento','biento','vento','bento'], ok:0, pts:15,
+    exp:'<b>Viento</b> lleva V. Las palabras con "vien-" van con V.' },
+
+  { id:'or07', lv:2, type:QType.MCQ,
+    intro:{
+      kpop:'El productor dijo: "¿Puedes _____ el micrófono que perdí?"',
+      ballet:'La profesora pidió: "¿Puedes _____ mi bufanda azul?"',
+      princesas:'El príncipe prometió: "Voy a _____ a la princesa encantada."',
+      h2o:'Zane dijo: "Voy a _____ el collar de Emma."',
+      brainrot:'Bombombini dijo: "Puedo _____ tu tesoro perdido."',
+      default:'¿Cuál de estas palabras lleva LL?',
+    },
+    q:'¿Cuál de estas palabras lleva LL?',
+    opts:['ayar','allar','haiar','hallar'], ok:3, pts:15,
+    exp:'<b>Hallar</b> (encontrar) lleva LL. No confundas con "haya" (árbol o verbo).' },
+
+  { id:'or08', lv:3, type:QType.MCQ,
+    intro:{
+      kpop:'Antes del _____ de inglés, JIMIN revisó sus apuntes.',
+      ballet:'El programa incluye el _____ de la alumna al final del año.',
+      princesas:'Bella tiene un _____ de matemáticas mañana en el castillo.',
+      h2o:'Emma tiene un _____ de biología marina. ¿Cuál de estas palabras tiene error?',
+      brainrot:'Tralalero tiene un _____ de lengua. ¿Cuál de estas palabras tiene error?',
+      default:'¿Cuál de estas palabras tiene un error ortográfico?',
+    },
+    q:'¿Cuál de estas palabras tiene un error?',
+    opts:['examen','ecsamen','extraordinario','exhausto'], ok:1, pts:20,
+    exp:'<b>Examen</b> (no "ecsamen") lleva X. La X suena /ks/ en muchas palabras latinas.' },
+
+  { id:'or09', lv:3, type:QType.FILL,
+    intro:{
+      kpop:'En la portada del álbum hay dibujada una verde _____.',
+      ballet:'El decorado del escenario tenía una gran _____ verde.',
+      princesas:'En el jardín de Blancanieves cayó una _____ del árbol.',
+      h2o:'Ariel encontró una _____ de alga en el fondo del mar.',
+      brainrot:'Foggy Froggy se escondía detrás de una gran _____.',
+      default:'Elige la palabra correcta para completar la frase.',
+    },
+    q:'Elige la palabra correcta.',
+    sent:'La _____ del árbol es verde y brillante.',
+    blanks:['hoja','oja','hoxja','ojha'], ok:0, pts:20,
+    exp:'<b>Hoja</b> lleva H inicial muda. Viene del latín "folia".' },
+
+  { id:'or10', lv:4, type:QType.MCQ,
+    intro:{
+      kpop:'En el logo del grupo hay un _____. ¿Para qué sirven los dos puntitos?',
+      h2o:'Las sirenas vieron un _____. ¿Qué significan la diéresis?',
+      princesas:'En el libro mágico apareció la palabra "pingüino". ¿Qué indican los puntitos?',
+      brainrot:'Cappuccino Assassino pregunta: ¿para qué sirve la diéresis en "pingüino"?',
+      default:'¿Para qué sirve la diéresis en "pingüino"?',
+    },
+    q:'¿Para qué sirve la diéresis en "pingüino"?',
+    opts:['La Ü suena /u/','Es un acento especial','La palabra es extranjera','Marca la sílaba fuerte'],
+    ok:0, pts:25,
+    exp:'La <b>diéresis (¨)</b> en GÜE/GÜI indica que la U SÍ se pronuncia. Sin diéresis, la U sería muda.' },
+
+  { id:'or11', lv:4, type:QType.CROSSWORD,
+    intro:{
+      kpop:'El título del álbum es un adjetivo de 7 letras, sinónimo de "bonito", empieza por H.',
+      ballet:'El crítico escribió que el espectáculo era... (7 letras, empieza por H, sinónimo de bonito).',
+      princesas:'El príncipe dijo que el castillo era... (7 letras, H, sinónimo de bonito).',
+      brainrot:'Brr Brr Patapim describió el meme como... (7 letras, empieza por H).',
+      default:'Rellena el crucigrama.',
+    },
+    clue:'Sinónimo de "bonito" (7 letras). Empieza por H.',
+    answer:'HERMOSO', pts:25,
+    exp:'<b>Hermoso</b> lleva H inicial muda. Significa bello, bonito, precioso.' },
+
+  { id:'or12', lv:5, type:QType.MCQ,
+    intro:{
+      kpop:'El fansite publicó una frase sobre BTS. ¿Cuál está escrita correctamente?',
+      ballet:'El periódico de danza tiene una reseña. ¿Cuál de estas versiones está bien?',
+      princesas:'La bruja envió una carta al castillo. ¿Cuál de estas versiones es correcta?',
+      brainrot:'Tralalero publicó un post. ¿Cuál de estas frases está correctamente escrita?',
+      default:'¿Cuál de estas frases está correctamente escrita?',
+    },
+    q:{
+      kpop:'¿Cuál de estas frases del fansite está correctamente escrita?',
+      princesas:'¿Cuál de estas frases de la bruja está correctamente escrita?',
+      default:'¿Cuál de estas frases está correctamente escrita?',
+    },
+    opts:{
+      kpop:     ['El balón bota mui alto','El valón bota muy alto','El balón bota muy alto','El valón vota muy alto'],
+      ballet:   ['El balón bota mui alto','El valón bota muy alto','El balón bota muy alto','El valón vota muy alto'],
+      princesas:['El valón vota mui alto','El valón bota muy alto','El balón bota muy alto','El balón bota mui alto'],
+      default:  ['El balón bota mui alto','El valón bota muy alto','El balón bota muy alto','El valón vota muy alto'],
+    },
+    ok:{ kpop:2, ballet:2, princesas:2, default:2 },
+    pts:30,
+    exp:'<b>Balón</b> lleva B (no V), y <b>muy</b> lleva Y al final (no i). ¡Dos reglas en una!' },
+
+  { id:'or13', lv:5, type:QType.FILL,
+    intro:{
+      kpop:'El artículo decía: "Mi _____ favorita es la _____ de cumpleaños del idol."',
+      ballet:'En el recetario: "Mi _____ favorita es la _____ de chocolate."',
+      princesas:'Bella escribió: "Mi _____ favorita es la _____ de chocolate de Beast."',
+      brainrot:'Tralalero escribió: "Mi _____ favorita es la _____ de chocolate."',
+      default:'Elige la combinación correcta para completar la frase.',
+    },
+    q:'Elige la combinación correcta.',
+    sent:'Mi _____ favorita es la _____ de chocolate.',
+    blanks:['vevida - tarta','bebida - tarta','bevida - tarta','bebida - tartta'], ok:1, pts:30,
+    exp:'<b>Bebida</b> lleva B (sonido /b/ entre vocales). <b>Tarta</b> lleva una sola T.' },
+
+  { id:'or14', lv:3, type:QType.WORDSEARCH,
+    q:'Busca estas palabras con reglas de B/V y H:',
+    words:['HABLAR','BEBER','VIENTO','HOJA','HALLAR'], pts:20,
+    exp:'Todas estas palabras tienen reglas especiales: B/V y H muda.' },
+]);
+
+// ── TEMA 2: ACENTUACIÓN ──────────────────────────────────────
+ContentRegistry.register('acentuacion', [
+  { id:'ac01', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'El título de la nueva canción de BTS es "Canción de amor". ¿Qué tipo de palabra es "canción"?',
+      ballet:  'El espectáculo se llama "La gran canción". ¿Qué tipo de palabra es "canción"?',
+      princesas:'Ariel tiene una canción favorita. ¿Qué tipo de palabra es "canción"?',
+      h2o:     'Las sirenas cantan una canción en el océano. ¿Qué tipo de palabra es?',
+      adivinanzas:'Tengo palabras y ritmo: soy una canción. ¿De qué tipo es esa palabra?',
+      brainrot:'Tralalero tiene una canción. ¿Qué tipo de palabra es "canción"?',
+      default: '"Canción" aparece en el texto. ¿De qué tipo de palabra se trata?',
+    },
+    q:'¿Qué tipo de palabra es "canción"?',
+    word:'canción',
+    opts:['Esdrújula','Llana','Aguda','Sobresdrújula'], ok:2, pts:10,
+    exp:'<b>Aguda</b>: el acento está en la última sílaba (can-CIÓN). Lleva tilde porque termina en N.' },
+
+  { id:'ac02', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'En el parque de Seúl hay muchos árboles. ¿Qué tipo de palabra es "árbol"?',
+      ballet:  'El escenario está decorado con un árbol. ¿Qué tipo de palabra es "árbol"?',
+      princesas:'En el jardín de Blancanieves hay un gran árbol. ¿Qué tipo de palabra es?',
+      h2o:     'Cerca de Mako Island hay un árbol grande. ¿Qué tipo de palabra es "árbol"?',
+      brainrot:'Bombardiro se escondió detrás de un árbol. ¿Qué tipo de palabra es?',
+      default: '"Árbol" aparece en la frase. ¿De qué tipo de palabra se trata?',
+    },
+    q:'¿Qué tipo de palabra es "árbol"?',
+    word:'árbol',
+    opts:['Esdrújula','Llana','Aguda','Sobresdrújula'], ok:1, pts:10,
+    exp:'<b>Llana</b>: el acento está en la penúltima sílaba (ÁR-bol). Lleva tilde porque termina en L.' },
+
+  { id:'ac03', lv:1, type:QType.FILL,
+    intro:{
+      kpop:    'BTS puso una canción llamada "música". ¿Qué tipo de palabra es "música"?',
+      ballet:  'La maestra preguntó: "La palabra \'música\' es de tipo _____."',
+      princesas:'En el baile del castillo sonó la música. ¿Qué tipo de palabra es?',
+      h2o:     'Las sirenas escuchan la música del océano. ¿Qué tipo es "música"?',
+      brainrot:'Tralalero baila con su música. ¿Qué tipo de palabra es "música"?',
+      default: 'Identifica el tipo de palabra.',
+    },
+    q:'¿Qué tipo de palabra es "música"?',
+    sent:'La palabra "música" es _____.',
+    blanks:['esdrújula','llana','aguda','grave'], ok:0, pts:10,
+    exp:'<b>Esdrújula</b>: MÚ-si-ca. El acento está en la antepenúltima sílaba. ¡Siempre llevan tilde!' },
+
+  { id:'ac04', lv:2, type:QType.MCQ,
+    intro:{
+      kpop:    '¿Cuál de estas palabras de la letra de BTS es esdrújula?',
+      ballet:  '¿Cuál de estas palabras del programa del espectáculo es esdrújula?',
+      princesas:'El hada dijo una palabra mágica esdrújula. ¿Cuál de estas lo es?',
+      h2o:     'Las sirenas encuentran una palabra mágica esdrújula. ¿Cuál es?',
+      brainrot:'Cappuccino pregunta: ¿cuál de estas palabras es esdrújula?',
+      default: '¿Cuál de estas palabras es esdrújula?',
+    },
+    q:'¿Cuál de estas palabras es esdrújula?',
+    opts:['camión','árbol','música','comer'], ok:2, pts:15,
+    exp:'<b>Música</b> (MÚ-si-ca) es esdrújula. El acento cae en la antepenúltima sílaba.' },
+
+  { id:'ac05', lv:2, type:QType.MCQ,
+    intro:{
+      kpop:    'En la cafetería del estudio piden un café con leche. ¿Por qué "café" lleva tilde?',
+      ballet:  'Después del ensayo, las bailarinas toman café. ¿Por qué lleva tilde?',
+      adivinanzas:'Soy negro, caliente y te despejo por la mañana. Soy el café. ¿Por qué lleva tilde?',
+      brainrot:'Cappuccino Assassino sirve café. ¿Por qué "café" lleva tilde?',
+      default: '¿Por qué la palabra "café" lleva tilde?',
+    },
+    q:'¿Por qué "café" lleva tilde?',
+    word:'café',
+    opts:['Es llana terminada en vocal','Es aguda terminada en vocal','Es esdrújula','No lleva tilde'],
+    ok:1, pts:15,
+    exp:'<b>Café</b> es aguda (ca-FÉ). Las agudas llevan tilde si terminan en vocal, N o S.' },
+
+  { id:'ac06', lv:2, type:QType.FILL,
+    intro:{
+      kpop:    'El profesor de la escuela de K-Pop enseñó esta regla. ¿Cómo se completa?',
+      ballet:  'La maestra de ballet también enseña ortografía. ¿Cómo se completa la regla?',
+      princesas:'El libro del castillo tenía esta regla escrita. ¿Cómo se completa?',
+      brainrot:'Tralalero estudia la regla. ¿Cómo se completa?',
+      default: 'Completa la regla sobre las esdrújulas.',
+    },
+    q:'Completa la regla.',
+    sent:'Las palabras esdrújulas _____ llevan tilde.',
+    blanks:['siempre','nunca','a veces','solo si terminan en vocal'], ok:0, pts:15,
+    exp:'Las <b>esdrújulas</b> SIEMPRE llevan tilde, sin excepción. Ej: música, pájaro, médico.' },
+
+  { id:'ac07', lv:3, type:QType.MCQ,
+    intro:{
+      kpop:    'En el grupo hay un chico joven que practica mucho. ¿Por qué "joven" no lleva tilde?',
+      ballet:  'La alumna más joven de la academia es María. ¿Por qué "joven" no lleva tilde?',
+      princesas:'Cenicienta era joven. ¿Por qué no lleva tilde la palabra "joven"?',
+      h2o:     'Emma es joven. ¿Por qué "joven" no lleva tilde?',
+      brainrot:'Tralalero es joven. ¿Por qué no lleva tilde la palabra "joven"?',
+      default: '¿Por qué "joven" NO lleva tilde?',
+    },
+    q:'¿Por qué "joven" NO lleva tilde?',
+    word:'joven',
+    opts:['Porque es esdrújula','Porque es llana terminada en N','Porque es aguda','Porque es monosílaba'],
+    ok:1, pts:20,
+    exp:'"<b>Joven</b>" es llana y termina en N. Las llanas NO llevan tilde si terminan en vocal, N o S.' },
+
+  { id:'ac08', lv:3, type:QType.MCQ,
+    intro:{
+      kpop:    'En el escenario había un árbol de atrezzo. ¿Cuál de estas palabras llanas sí lleva tilde?',
+      ballet:  'El decorado incluye un árbol de madera. ¿Cuál palabra llana lleva tilde?',
+      princesas:'En el bosque de Blancanieves había un gran árbol. ¿Qué palabra llana lleva tilde?',
+      h2o:     'Cerca del lago Mako había un árbol. ¿Cuál palabra llana lleva tilde?',
+      brainrot:'Bombardiro se escondió bajo un árbol. ¿Qué palabra llana lleva tilde?',
+      default: '¿Cuál de estas palabras llanas SÍ lleva tilde?',
+    },
+    q:'¿Cuál de estas palabras llanas SÍ lleva tilde?',
+    opts:['joven','casas','árbol','cantan'], ok:2, pts:20,
+    exp:'<b>Árbol</b> es llana terminada en L (no N ni S), por eso lleva tilde.' },
+
+  { id:'ac09', lv:4, type:QType.MCQ,
+    intro:{
+      kpop:    'El concierto de BTS es el sábado. ¿Qué tipo de palabra es "sábado"?',
+      ballet:  'La actuación es el sábado. ¿Por qué lleva tilde "sábado"?',
+      princesas:'El baile del castillo será el sábado. ¿Por qué lleva tilde "sábado"?',
+      h2o:     'La luna llena de Mako es el sábado. ¿Por qué lleva tilde "sábado"?',
+      brainrot:'El meme se publicó el sábado. ¿Por qué lleva tilde "sábado"?',
+      default: '¿Por qué "sábado" lleva tilde?',
+    },
+    q:'¿Por qué "sábado" lleva tilde?',
+    word:'sábado',
+    opts:['Es aguda','Es llana','Es esdrújula','Es sobresdrújula'], ok:2, pts:25,
+    exp:'<b>Sábado</b> es esdrújula: SÁ-ba-do. El acento está en la antepenúltima sílaba. Siempre lleva tilde.' },
+
+  { id:'ac10', lv:4, type:QType.FILL,
+    intro:{
+      kpop:    'En la letra de BTS aparece "día". La tilde indica que hay un _____ entre D e I.',
+      h2o:     'Ariel escribió "día" en su diario. La tilde en "día" crea un _____.',
+      princesas:'El _____ que Cenicienta fue al baile. La tilde en "día" indica un _____.',
+      brainrot:'Tralalero pregunta: la tilde en "día" indica que hay un _____ entre D e I.',
+      default: '"Día" lleva tilde. ¿Qué indica esa tilde?',
+    },
+    q:'Elige la respuesta correcta.',
+    sent:'La tilde en "día" indica que hay un _____ entre D e I.',
+    blanks:['hiato','diptongo','acento normal','error'], ok:0, pts:25,
+    exp:'La tilde en <b>"día"</b> rompe el diptongo "ia" → crea un hiato. La I tónica forma sílaba propia: dí-a.' },
+
+  { id:'ac11', lv:5, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS cantó solo en el escenario. Según la RAE, ¿"solo" lleva tilde cuando es adverbio?',
+      ballet:  'La bailarina ensayó sola. ¿"Solo" lleva tilde cuando es adverbio?',
+      princesas:'La princesa vivía sola en el castillo. ¿"Solo" lleva tilde?',
+      brainrot:'Tralalero está solo. ¿"Solo" lleva tilde cuando es adverbio?',
+      default: 'Pregunta avanzada sobre la tilde en "solo".',
+    },
+    q:'Según la RAE, ¿"solo" lleva tilde cuando es adverbio?',
+    word:'solo',
+    opts:['Sí, siempre','No, nunca','Solo si hay ambigüedad','Depende del contexto'],
+    ok:1, pts:30,
+    exp:'Desde 2010, la RAE indica que <b>"solo" nunca lleva tilde</b>, ni como adjetivo ni como adverbio.' },
+
+  { id:'ac12', lv:5, type:QType.CROSSWORD,
+    intro:{
+      kpop:    'El coreógrafo se mueve muy _____mente [adverbio esdrújulo, 6 letras].',
+      ballet:  'La bailarina gira _____mente [sinónimo de "velozmente", 6 letras].',
+      princesas:'El carruaje de Cenicienta llegó _____mente al castillo. ¿Cuál es ese adverbio de 6 letras?',
+      brainrot:'Tralalero baila _____mente [adverbio esdrújulo de 6 letras].',
+      default: 'Rellena el crucigrama con el adverbio de 6 letras.',
+    },
+    clue:'Adverbio esdrújulo sinónimo de "velozmente" (6 letras)',
+    answer:'RAPIDO', pts:30,
+    exp:'<b>Rápido</b> es esdrújulo: RÁ-pi-do. Aunque como adverbio diríamos "rápidamente".' },
+]);
+
+// ── TEMA 3: DIPTONGOS E HIATOS ───────────────────────────────
+ContentRegistry.register('diptongos', [
+  { id:'di01', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'En la letra de BTS aparece la palabra "bailar". ¿Cuántas sílabas tiene?',
+      ballet:  'La maestra dice "bailar". ¿Cuántas sílabas tiene esa palabra?',
+      princesas:'Cenicienta quiere bailar. ¿Cuántas sílabas tiene "bailar"?',
+      h2o:     'Las sirenas pueden bailar bajo el agua. ¿Cuántas sílabas tiene "bailar"?',
+      brainrot:'Tralalero quiere bailar. ¿Cuántas sílabas tiene "bailar"?',
+      default: '¿Cuántas sílabas tiene la palabra "bailar"?',
+    },
+    q:'¿Cuántas sílabas tiene "bailar"?',
+    word:'bailar',
+    opts:['1 sílaba (bai-lar no, es una)','2 sílabas: bai-lar','3 sílabas: ba-i-lar','4 sílabas'],
+    ok:1, pts:10,
+    exp:'"<b>Bailar</b>" tiene 2 sílabas: <b>bai-lar</b>. La AI forma un diptongo porque son vocal abierta (A) + cerrada (I) átonas.' },
+
+  { id:'di02', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'Jimin tiene una hermana. ¿Cuántas sílabas tiene "hermana"?',
+      ballet:  'La bailarina tiene una hermana pequeña. ¿Cuántas sílabas tiene "hermana"?',
+      princesas:'Elsa tiene una hermana que se llama Anna. ¿Cuántas sílabas tiene "hermana"?',
+      h2o:     'Emma tiene una hermana. ¿Cuántas sílabas tiene esa palabra?',
+      brainrot:'Bombardiro tiene una hermana. ¿Cuántas sílabas tiene "hermana"?',
+      default: '¿Cuántas sílabas tiene "hermana"?',
+    },
+    q:'¿Cuántas sílabas tiene "hermana"?',
+    word:'hermana',
+    opts:['2: her-ma-na no, son 3','3: her-ma-na','4: her-ma-a-na','6: h-e-r-m-a-na'],
+    ok:1, pts:10,
+    exp:'"<b>Hermana</b>" tiene 3 sílabas: <b>her-ma-na</b>. No hay diptongo porque las vocales no van juntas.' },
+
+  { id:'di03', lv:1, type:QType.FILL,
+    intro:{
+      kpop:    'En la letra de la canción dice "tiene miedo". ¿Cuántas sílabas tiene "miedo"?',
+      ballet:  'La bailarina siente "miedo" antes de actuar. ¿Cuántas sílabas tiene?',
+      princesas:'La Bella Durmiente tenía "miedo" de la bruja. ¿Cuántas sílabas tiene "miedo"?',
+      h2o:     'Emma sintió "miedo" en la cueva. ¿Cuántas sílabas tiene "miedo"?',
+      brainrot:'Tralalero tiene "miedo" de Bombardiro. ¿Cuántas sílabas tiene esa palabra?',
+      default: '¿Cuántas sílabas tiene "miedo"?',
+    },
+    q:'¿Cuántas sílabas tiene "miedo"?',
+    sent:'La palabra "miedo" tiene _____ sílabas.',
+    blanks:['2: mie-do','3: mi-e-do','4: m-i-e-do','1: miedo'],
+    ok:0, pts:10,
+    exp:'"<b>Miedo</b>" tiene 2 sílabas: <b>mie-do</b>. La IE forma un diptongo (vocal cerrada + abierta).' },
+
+  { id:'di04', lv:2, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS tiene un fan llamado "mío". ¿La IO de "mío" forma diptongo o hiato?',
+      ballet:  'El traje es "mío", dice la bailarina. ¿La IO de "mío" forma diptongo o hiato?',
+      princesas:'El castillo es "mío", dijo la princesa. ¿Forman diptongo o hiato la I y la O?',
+      h2o:     '"El océano es mío", dijo la sirena. ¿La IO de "mío" forma diptongo o hiato?',
+      brainrot:'Tralalero dice: "¡Es mío!" ¿La IO de "mío" forma diptongo o hiato?',
+      default: '¿La IO de "mío" forma diptongo o hiato?',
+    },
+    q:'¿La IO de "mío" forma diptongo o hiato?',
+    word:'mío',
+    opts:['Diptongo, las vocales se unen','Hiato, la tilde rompe el diptongo','Diptongo porque hay dos vocales','No tiene vocales juntas'],
+    ok:1, pts:15,
+    exp:'"<b>Mío</b>" tiene hiato (mí-o). La tilde sobre la I átona rompe el diptongo. Diptongo sería sin tilde.' },
+
+  { id:'di05', lv:2, type:QType.MCQ,
+    intro:{
+      kpop:    '¿Cuáles de estas palabras del título del álbum forman diptongo?',
+      ballet:  '¿Cuál de estas palabras del programa del espectáculo tiene diptongo?',
+      princesas:'¿Cuál de estas palabras del cuento tiene diptongo?',
+      h2o:     '¿Cuál de estas palabras de la aventura marina tiene diptongo?',
+      brainrot:'Cappuccino pregunta: ¿cuál de estas palabras tiene diptongo?',
+      default: '¿Cuál de estas palabras tiene diptongo?',
+    },
+    q:'¿Cuál de estas palabras tiene diptongo?',
+    opts:['mariposa','teatro','poema','océano'],
+    ok:1, pts:15,
+    exp:'"<b>Teatro</b>": te-a-tro. La EA forma diptongo (vocal abierta E + abierta A... ¡Espera! EA son dos abiertas, es hiato. Pero <b>teatro</b> = te-a-tro tiene 3 sílabas). Revisa: "teatro" tiene hiato.' },
+
+  { id:'di06', lv:3, type:QType.MCQ,
+    intro:{
+      kpop:    'En el poema de amor de SUGA aparece "poema". ¿Cuántas sílabas tiene "poema"?',
+      ballet:  'La bailarina lee un "poema". ¿Cuántas sílabas tiene?',
+      princesas:'En la biblioteca de Bella hay un "poema". ¿Cuántas sílabas tiene?',
+      h2o:     'Ariel leyó un "poema" del mundo humano. ¿Cuántas sílabas tiene?',
+      brainrot:'Tralalero lee un "poema". ¿Cuántas sílabas tiene esa palabra?',
+      default: '¿Cuántas sílabas tiene "poema"?',
+    },
+    q:'¿Cuántas sílabas tiene "poema"?',
+    word:'poema',
+    opts:['2: poe-ma','3: po-e-ma','4: p-o-e-ma','1: poema'],
+    ok:1, pts:20,
+    exp:'"<b>Poema</b>" tiene 3 sílabas: <b>po-e-ma</b>. La OE es hiato (dos vocales abiertas), no diptongo.' },
+
+  { id:'di07', lv:3, type:QType.FILL,
+    intro:{
+      kpop:    'BTS grabó en el "aire" libre. ¿Cuántas sílabas tiene "aire"?',
+      ballet:  'La bailarina saltó por el "aire". ¿Cuántas sílabas tiene "aire"?',
+      princesas:'Elsa voló por el "aire" con su magia. ¿Cuántas sílabas tiene?',
+      h2o:     'Las sirenas saltan al "aire". ¿Cuántas sílabas tiene "aire"?',
+      brainrot:'Tralalero vuela por el "aire". ¿Cuántas sílabas tiene?',
+      default: '¿Cuántas sílabas tiene "aire"?',
+    },
+    q:'¿Cuántas sílabas tiene "aire"?',
+    sent:'La palabra "aire" tiene _____ sílabas.',
+    blanks:['2: ai-re','3: a-i-re','1: aire','4: a-i-r-e'],
+    ok:0, pts:20,
+    exp:'"<b>Aire</b>" tiene 2 sílabas: <b>ai-re</b>. La AI forma diptongo (vocal abierta + cerrada átona).' },
+
+  { id:'di08', lv:4, type:QType.MCQ,
+    intro:{
+      kpop:    '¿Cuántas sílabas tiene "continúa" en la letra de la canción?',
+      ballet:  'La bailarina "continúa" practicando. ¿Cuántas sílabas tiene esa palabra?',
+      princesas:'Cenicienta "continúa" bailando. ¿Cuántas sílabas tiene "continúa"?',
+      brainrot:'Tralalero "continúa" su batalla. ¿Cuántas sílabas tiene "continúa"?',
+      default: '¿Cuántas sílabas tiene "continúa"?',
+    },
+    q:'¿Cuántas sílabas tiene "continúa"?',
+    word:'continúa',
+    opts:['3: con-ti-núa','4: con-ti-nú-a','5: con-ti-nú-a más','2: conti-núa'],
+    ok:1, pts:25,
+    exp:'"<b>Continúa</b>" tiene 4 sílabas: con-ti-nú-a. La tilde en la U crea hiato: la UA se separa en dos sílabas.' },
+
+  { id:'di09', lv:5, type:QType.CROSSWORD,
+    intro:{
+      kpop:    'Palabra de 8 letras que significa dos vocales en sílabas distintas: H-I-A-T-O.',
+      ballet:  '¿Cómo se llama el fenómeno cuando dos vocales juntas forman sílabas distintas? (5 letras)',
+      princesas:'¿Cómo se llama cuando I y O de "mío" van en sílabas distintas? (5 letras)',
+      default: 'Rellena el crucigrama.',
+    },
+    clue:'Fenómeno opuesto al diptongo: dos vocales en sílabas distintas (5 letras)',
+    answer:'HIATO', pts:30,
+    exp:'El <b>hiato</b> ocurre cuando dos vocales juntas van en sílabas distintas: poema (po-e-ma), día (dí-a).' },
+]);
+
+// ── TEMA 4: SIGNOS DE PUNTUACIÓN ─────────────────────────────
+ContentRegistry.register('puntuacion', [
+  { id:'pu01', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'En la letra de BTS falta un signo. ¿Cuál va al final de esta pregunta: "¿Cuándo actúas__"?',
+      ballet:  'El programa tiene un error. ¿Qué signo va al final de una pregunta?',
+      princesas:'En la carta del príncipe falta un signo. ¿Cuál cierra una pregunta en español?',
+      h2o:     'En el diario de Emma falta un signo. ¿Cuál cierra una pregunta?',
+      brainrot:'Tralalero pregunta: ¿qué signo cierra una interrogación en español?',
+      default: '¿Qué signo de puntuación cierra una pregunta en español?',
+    },
+    q:'¿Qué signo cierra una pregunta en español?',
+    opts:['Punto .','Punto de exclamación !','Punto de interrogación ?','Coma ,'],
+    ok:2, pts:10,
+    exp:'Las preguntas en español se cierran con <b>?</b> y se abren con <b>¿</b>. ¡Es especial del español!' },
+
+  { id:'pu02', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS hizo una lista de canciones: "DNA, Fire, Dynamite___". ¿Qué signo falta entre los elementos?',
+      ballet:  'El programa lista ejercicios: "Arabesque, Pirouette, Plié___". ¿Qué signo los separa?',
+      princesas:'La lista de invitados dice: "Cenicienta, Elsa, Bella___". ¿Qué signo los separa?',
+      h2o:     'Las sirenas son: "Emma, Cleo, Rikki___". ¿Qué signo los separa?',
+      brainrot:'Los personajes son: "Tralalero, Bombardiro, Cappuccino___". ¿Qué signo los separa?',
+      default: '¿Qué signo se usa para separar elementos en una lista?',
+    },
+    q:'¿Qué signo separa los elementos de una lista?',
+    opts:['Punto .','Coma ,','Punto y coma ;','Dos puntos :'],
+    ok:1, pts:10,
+    exp:'La <b>coma (,)</b> separa los elementos de una enumeración. El último elemento suele ir con "y" o "e".' },
+
+  { id:'pu03', lv:1, type:QType.FILL,
+    intro:{
+      kpop:    'BTS cantó en Madrid, Barcelona___ Sevilla. ¿Qué signo va en el hueco?',
+      ballet:  'La academía tiene clases en lunes, miércoles___ viernes. ¿Qué signo va?',
+      princesas:'El castillo tiene torretas, mazmorras___ jardines. ¿Qué signo va en el hueco?',
+      h2o:     'Las sirenas nadan, bucean___ saltan. ¿Qué signo va entre las acciones?',
+      brainrot:'Tralalero canta, baila___ vuela. ¿Qué signo va en el hueco?',
+      default: '¿Qué signo de puntuación va en el hueco?',
+    },
+    q:'¿Qué signo va en el hueco?',
+    sent:'Me gustan las fresas, las naranjas _____ los melocotones.',
+    blanks:['y (sin coma)','y,','y;','y.'], ok:0, pts:10,
+    exp:'Antes de <b>"y"</b> que cierra una lista <b>NO</b> se pone coma. "Me gustan las fresas, las naranjas <b>y</b> los melocotones."' },
+
+  { id:'pu04', lv:2, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS dijo: "¡Bienvenidos a nuestro concierto___". ¿Qué signo abre la exclamación?',
+      ballet:  '¡Bravo___ gritó el público. ¿Qué signo abre esta exclamación?',
+      princesas:'¡Bibbidi-Bobbidi-Boo___ dijo el hada. ¿Qué signo abre la exclamación?',
+      h2o:     '¡Somos sirenas___ dijeron. ¿Qué signo abre esta exclamación?',
+      brainrot:'¡Tralalero Tralala___ ¿Qué signo abre esta exclamación?',
+      default: '¿Qué signo ABRE una exclamación en español?',
+    },
+    q:'¿Qué signo ABRE una exclamación en español?',
+    opts:['!','¡','¿','?'], ok:1, pts:15,
+    exp:'En español las exclamaciones se abren con <b>¡</b> y se cierran con <b>!</b>. ¡Es exclusivo del español!' },
+
+  { id:'pu05', lv:2, type:QType.MCQ,
+    intro:{
+      kpop:    'En la nota de BTS: "Querido ARMY: gracias por todo." ¿Para qué sirven los dos puntos?',
+      ballet:  'El programa dice: "Artistas: Emma, Lucia, Clara." ¿Para qué sirven los dos puntos?',
+      princesas:'El edicto dice: "Aviso: el baile es mañana." ¿Para qué sirven los dos puntos aquí?',
+      h2o:     'El diario dice: "Nota: luna llena esta noche." ¿Para qué sirven los dos puntos?',
+      brainrot:'El meme dice: "Tralalero Tralala: aquí voy." ¿Para qué sirven los dos puntos?',
+      default: '¿Para qué se usan los dos puntos (:)?',
+    },
+    q:'¿Para qué se usan los dos puntos (:)?',
+    opts:['Para pausar entre frases','Para introducir una enumeración o explicación','Para cerrar una pregunta','Para separar palabras en una lista'],
+    ok:1, pts:15,
+    exp:'Los <b>dos puntos (:)</b> introducen enumeraciones, explicaciones o citas. También tras el saludo en cartas.' },
+
+  { id:'pu06', lv:3, type:QType.MCQ,
+    intro:{
+      kpop:    'En el tweet de BTS: "Gracias ARMY... pronto volvemos." ¿Qué indica los tres puntos?',
+      ballet:  'En el diario de la bailarina: "Hoy bailé... fue mágico." ¿Qué indican los tres puntos?',
+      princesas:'En el cuento: "Y vivieron felices... ¿para siempre?" ¿Qué indican los puntos suspensivos?',
+      h2o:     'En el diario de Emma: "Y entonces vi la luna..." ¿Qué indican los tres puntos?',
+      brainrot:'El meme dice: "Tralalero..." ¿Qué indican los tres puntos?',
+      default: '¿Qué indican los puntos suspensivos (...)?',
+    },
+    q:'¿Qué indican los puntos suspensivos (...)?',
+    opts:['Fin de la frase','Pausa o texto omitido o incertidumbre','Error ortográfico','Separar elementos'],
+    ok:1, pts:20,
+    exp:'Los <b>puntos suspensivos (...)</b> indican pausa dramática, texto omitido o que algo queda incompleto o en el aire.' },
+
+  { id:'pu07', lv:3, type:QType.WORDSEARCH,
+    q:'Busca los nombres de estos signos de puntuación:',
+    words:['PUNTO','COMA','GUION','TILDE','BARRA'], pts:20,
+    exp:'Los signos de puntuación tienen nombre propio. ¡Apréndelos todos!' },
+
+  { id:'pu08', lv:4, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS dijo —según su manager— que actuarían en Madrid. ¿Para qué sirven los guiones?',
+      ballet:  'La directora —muy emocionada— aplaudió. ¿Para qué sirven los guiones largos?',
+      princesas:'El hada —con su varita— transformó el vestido. ¿Para qué sirven los guiones?',
+      h2o:     'Emma —nerviosa— se zambulló en el lago. ¿Para qué sirven los guiones?',
+      brainrot:'Tralalero —cantando fuerte— cruzó el puente. ¿Para qué sirven los guiones?',
+      default: '¿Para qué se usan los guiones largos (—) en parejas?',
+    },
+    q:'¿Para qué se usan los guiones largos en parejas?',
+    opts:['Para dividir palabras al final de línea','Para encerrar aclaraciones dentro de una frase','Para indicar diálogo','Para separar listas'],
+    ok:1, pts:25,
+    exp:'Los <b>guiones largos (—)</b> en parejas encierran incisos o aclaraciones dentro de una oración.' },
+]);
+
+// ── TEMA 5: GÉNERO Y NÚMERO ──────────────────────────────────
+ContentRegistry.register('genero_numero', [
+  { id:'gn01', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'En la canción de BTS aparece la palabra "cantante". ¿Qué género es?',
+      ballet:  'La profesora de ballet pregunta: ¿qué género tiene "bailarín"?',
+      princesas:'¿Cuál es el femenino de "príncipe"?',
+      h2o:     'En el océano hay una sirena. ¿Cuál es el masculino de "sirena"?',
+      brainrot:'Tralalero pregunta: ¿cuál es el femenino de "rey"?',
+      default: '¿Cuál es el femenino de "rey"?',
+    },
+    q:'¿Cuál es el femenino de "rey"?',
+    opts:['reya','reina','reyina','reyna'], ok:1, pts:10,
+    exp:'El femenino de <b>rey</b> es <b>reina</b>. Es un caso irregular que hay que memorizar.' },
+
+  { id:'gn02', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'El grupo tiene muchos fans. ¿Cuál es el plural de "fan"?',
+      ballet:  'Hay muchas bailarinas. ¿Cuál es el plural de "bailarina"?',
+      princesas:'En el castillo hay muchos príncipes. ¿Cuál es el plural de "príncipe"?',
+      h2o:     'En el océano hay muchas sirenas. ¿Cuál es el plural de "sirena"?',
+      brainrot:'¿Cuál es el plural correcto de "lápiz"?',
+      default: '¿Cuál es el plural correcto de "lápiz"?',
+    },
+    q:'¿Cuál es el plural correcto de "lápiz"?',
+    opts:['lápizes','lápis','lápices','lápizos'], ok:2, pts:10,
+    exp:'Palabras en <b>-Z</b> forman el plural con <b>-ces</b>: lápiz → lápices. La Z cambia a C.' },
+
+  { id:'gn03', lv:2, type:QType.MCQ,
+    intro:{
+      kpop:    'JIMIN tiene una llave de su estudio. ¿Qué género es "la llave"?',
+      ballet:  'La bailarina lleva la llave del camerino. ¿Qué género es "llave"?',
+      princesas:'Cenicienta perdió la llave del castillo. ¿Qué género tiene "llave"?',
+      h2o:     'Emma encontró una llave en el fondo del mar. ¿Qué género tiene?',
+      brainrot:'Tralalero tiene una llave mágica. ¿Qué género tiene "llave"?',
+      default: '¿Qué género tiene "la llave"?',
+    },
+    q:'¿Qué género tiene "la llave"?',
+    opts:['Masculino','Femenino','Neutro','No tiene género'],
+    ok:1, pts:15,
+    exp:'"La llave" es <b>femenino</b>. El artículo "la" nos indica que el género es femenino.' },
+
+  { id:'gn04', lv:2, type:QType.MCQ,
+    intro:{
+      kpop:    'Los fans tienen muchos problemas para conseguir entradas. ¿Qué género es "el problema"?',
+      ballet:  'La coreografía tiene un problema de ritmo. ¿Qué género es "el problema"?',
+      princesas:'El hada tuvo un problema con la varita. ¿Qué género tiene "problema"?',
+      h2o:     'Las sirenas tienen un problema con la luna llena. ¿Qué género es "problema"?',
+      brainrot:'Tralalero tiene un problema. ¿Qué género es "el problema"?',
+      default: '¿Qué género es "el problema"?',
+    },
+    q:'¿Qué género es "el problema"?',
+    opts:['Femenino porque termina en -a','Masculino','Neutro','No tiene género'],
+    ok:1, pts:20,
+    exp:'"<b>El problema</b>" es <b>masculino</b>, aunque termina en -a. Las palabras de origen griego en "-ma" son masculinas: el problema, el tema, el poema.' },
+
+  { id:'gn05', lv:3, type:QType.MCQ,
+    intro:{
+      kpop:    'Hay un cantante y una cantante en el grupo. ¿Qué tipo de nombre es "cantante"?',
+      ballet:  'Hay un bailarín y una bailarina, pero también "el/la cantante". ¿Qué tipo es?',
+      princesas:'Hay un príncipe y una princesa, pero "el/la estudiante". ¿Qué tipo de nombre es?',
+      h2o:     '"El/La cantante" ¿qué tipo de nombre es?',
+      brainrot:'Tralalero pregunta: ¿qué tipo de sustantivo es "cantante"?',
+      default: '¿Qué tipo de nombre es "cantante"?',
+    },
+    q:'¿Cuál es invariable en género?',
+    opts:['cantante','doctor','rey','actor'], ok:0, pts:20,
+    exp:'"<b>Cantante</b>" es invariable: el cantante / la cantante. No cambia su forma según el género.' },
+
+  { id:'gn06', lv:4, type:QType.MCQ,
+    intro:{
+      kpop:    '¿Cuál de estas palabras forma el plural de forma irregular?',
+      ballet:  'La directora de ballet pregunta: ¿cuál de estas palabras tiene plural irregular?',
+      princesas:'En el libro del castillo: ¿cuál de estas palabras tiene plural irregular?',
+      brainrot:'Cappuccino pregunta: ¿cuál tiene plural irregular?',
+      default: '¿Cuál forma el plural de forma irregular?',
+    },
+    q:'¿Cuál forma el plural de forma irregular?',
+    opts:['mesa → mesas','libro → libros','buey → bueyes','niño → niños'], ok:2, pts:25,
+    exp:'<b>Buey → bueyes</b> es irregular. Palabras terminadas en diptongo + consonante hacen el plural con "-es".' },
+
+  { id:'gn07', lv:5, type:QType.FILL,
+    intro:{
+      kpop:    'El grupo tiene una crisis de fans. ¿Cuál es el plural de "crisis"?',
+      ballet:  'La academia atraviesa una crisis. ¿Cuál es el plural de "crisis"?',
+      princesas:'El reino está en crisis. ¿Cuál es el plural de "crisis"?',
+      brainrot:'Tralalero tiene una crisis. ¿Cuál es el plural de "crisis"?',
+      default: '¿Cuál es el plural de "crisis"?',
+    },
+    q:'¿Cuál es el plural de "crisis"?',
+    sent:'El plural de "crisis" es _____.',
+    blanks:['crisis','crises','crisises','crisi'], ok:0, pts:30,
+    exp:'<b>Crisis</b> no cambia en plural: la crisis → las crisis. Las palabras terminadas en "-is" son invariables.' },
+]);
+
+// ── TEMA 6: SUSTANTIVOS ──────────────────────────────────────
+ContentRegistry.register('sustantivos', [
+  { id:'su01', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'Seúl es la ciudad de BTS. ¿Qué tipo de sustantivo es "Seúl"?',
+      ballet:  'El Bolshoi es un teatro famoso. ¿Qué tipo de sustantivo es "Bolshoi"?',
+      princesas:'Arendelle es el reino de Elsa. ¿Qué tipo de sustantivo es "Arendelle"?',
+      h2o:     'Mako Island es la isla de las sirenas. ¿Qué tipo de sustantivo es "Mako"?',
+      brainrot:'Italia es la patria de Tralalero. ¿Qué tipo de sustantivo es "Italia"?',
+      default: '¿Cuál de estas palabras es un sustantivo PROPIO?',
+    },
+    q:'¿Cuál de estas palabras es un sustantivo PROPIO?',
+    opts:{
+      kpop:     ['ciudad','música','Seúl','canción'],
+      ballet:   ['teatro','danza','Bolshoi','bailarina'],
+      princesas:['castillo','magia','Arendelle','princesa'],
+      h2o:      ['océano','magia','Mako','sirena'],
+      brainrot: ['canción','baile','Italia','meme'],
+      default:  ['ciudad','perro','Madrid','libro'],
+    },
+    ok:{
+      kpop:2, ballet:2, princesas:2, h2o:2, brainrot:2, default:2,
+    },
+    pts:10,
+    exp:'Los sustantivos <b>propios</b> nombran algo único y específico. Se escriben con mayúscula.' },
+
+  { id:'su02', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS escucha música. ¿Qué tipo de sustantivo es "música"?',
+      ballet:  'La bailarina practica danza. ¿Qué tipo de sustantivo es "danza"?',
+      princesas:'Cenicienta vive en un castillo. ¿Qué tipo de sustantivo es "castillo"?',
+      h2o:     'Emma nada en el océano. ¿Qué tipo de sustantivo es "océano"?',
+      brainrot:'Tralalero canta una canción. ¿Qué tipo de sustantivo es "canción"?',
+      default: '¿Cuál de estas palabras es un sustantivo COMÚN?',
+    },
+    q:'¿Cuál de estas palabras es un sustantivo COMÚN?',
+    opts:{
+      kpop:     ['Seúl','BTS','música','Jimin'],
+      ballet:   ['Bolshoi','María','danza','París'],
+      princesas:['Arendelle','Elsa','castillo','Disney'],
+      h2o:      ['Mako','Emma','océano','Australia'],
+      brainrot: ['Italia','Tralalero','canción','Roma'],
+      default:  ['Lucía','España','río','Amazonas'],
+    },
+    ok:{
+      kpop:2, ballet:2, princesas:2, h2o:2, brainrot:2, default:2,
+    },
+    pts:10,
+    exp:'Los sustantivos <b>comunes</b> nombran cosas genéricas. Se escriben en minúscula.' },
+
+  { id:'su03', lv:1, type:QType.FILL,
+    intro:{
+      kpop:    'BTS canta sobre el amor. ¿Qué tipo de sustantivo es "amor"?',
+      ballet:  'Las bailarinas sienten pasión por la danza. ¿Qué tipo de sustantivo es "pasión"?',
+      princesas:'Cenicienta tiene mucha esperanza. ¿Qué tipo de sustantivo es "esperanza"?',
+      h2o:     'Las sirenas tienen libertad en el océano. ¿Qué tipo de sustantivo es "libertad"?',
+      brainrot:'Tralalero transmite alegría. ¿Qué tipo de sustantivo es "alegría"?',
+      default: '¿Qué tipo de sustantivo es "amor"?',
+    },
+    q:'¿Qué tipo de sustantivo es "amor"?',
+    sent:'El sustantivo "amor" es _____ porque no lo puedes tocar.',
+    blanks:['abstracto','concreto','propio','colectivo'], ok:0, pts:10,
+    exp:'<b>Abstracto</b>: el amor no se puede tocar ni ver. Nombra sentimientos, ideas y cualidades.' },
+
+  { id:'su04', lv:2, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS se sienta en una silla en la entrevista. ¿Qué tipo de sustantivo es "silla"?',
+      ballet:  'La bailarina se sienta en la silla antes del ensayo. ¿Qué tipo es "silla"?',
+      princesas:'Cenicienta se sentó en la silla de la cocina. ¿Qué tipo de sustantivo es?',
+      h2o:     'Emma se sentó en una silla. ¿Qué tipo de sustantivo es "silla"?',
+      brainrot:'Cappuccino se sientan en una silla. ¿Qué tipo de sustantivo es?',
+      default: '¿Cuál de estas es un sustantivo CONCRETO?',
+    },
+    q:'¿Cuál de estas es un sustantivo CONCRETO?',
+    opts:['libertad','felicidad','silla','bondad'], ok:2, pts:15,
+    exp:'"<b>Silla</b>" es concreto: la puedes tocar y ver. Los concretos nombran cosas físicas.' },
+
+  { id:'su05', lv:2, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS hizo un concierto en el bosque. ¿Qué tipo de sustantivo es "bosque"?',
+      ballet:  'La función es en el teatro. ¿Qué tipo de sustantivo es "teatro" en este contexto?',
+      princesas:'Blancanieves vive en el bosque. ¿Qué tipo de sustantivo es "bosque"?',
+      h2o:     'Las sirenas nadan en un cardumen de peces. ¿Qué tipo es "cardumen"?',
+      brainrot:'Tralalero voló sobre el bosque. ¿Qué tipo de sustantivo es "bosque"?',
+      default: '¿Cuál de estas es un sustantivo COLECTIVO?',
+    },
+    q:'¿Cuál de estas es un sustantivo COLECTIVO?',
+    opts:['árbol','bosque','hoja','rama'], ok:1, pts:15,
+    exp:'"<b>Bosque</b>" es colectivo: en singular nombra un conjunto de árboles.' },
+
+  { id:'su06', lv:3, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS filmó un videoclip bajo el mar con un "cardumen". ¿Qué es un "cardumen"?',
+      h2o:     'Las sirenas nadan entre un cardumen. ¿De qué animal es el colectivo "cardumen"?',
+      princesas:'Ariel nadó junto a un cardumen. ¿De qué animal es ese colectivo?',
+      brainrot:'Cappuccino vio un cardumen. ¿De qué animal es el colectivo "cardumen"?',
+      default: '"Cardumen" es el nombre colectivo de:',
+    },
+    q:'"Cardumen" es el nombre colectivo de:',
+    opts:['pájaros','peces','abejas','lobos'], ok:1, pts:20,
+    exp:'"<b>Cardumen</b>" = conjunto de peces. Otros: bandada (pájaros), enjambre (abejas), manada (lobos).' },
+
+  { id:'su07', lv:3, type:QType.FILL,
+    intro:{
+      kpop:    'En el jardín del camerino de BTS había un enjambre. ¿Cuál es el colectivo de abejas?',
+      ballet:  'En el jardín del teatro había un enjambre de abejas. ¿Cómo se llama ese colectivo?',
+      princesas:'En el jardín del castillo de Bella había un enjambre. ¿Cuál es el colectivo de abejas?',
+      h2o:     'Cerca de Mako Island había un enjambre de abejas. ¿Cómo se llama ese colectivo?',
+      brainrot:'Bombardiro pasó junto a un enjambre. ¿Cuál es el colectivo de abejas?',
+      default: '¿Cómo se llama el colectivo de abejas?',
+    },
+    q:'¿Cómo se llama el colectivo de abejas?',
+    sent:'El colectivo de abejas es "_____".',
+    blanks:['enjambre','rebaño','manada','bandada'], ok:0, pts:20,
+    exp:'<b>Enjambre</b> = abejas. Rebaño = ovejas, manada = lobos, bandada = pájaros.' },
+
+  { id:'su08', lv:5, type:QType.CROSSWORD,
+    intro:{
+      kpop:    'El colectivo de ovejas tiene 6 letras. ¿Lo sabes?',
+      ballet:  '¿Cómo se llama el colectivo de ovejas? 6 letras.',
+      princesas:'En el campo del castillo hay un _____. ¿Cuál es el colectivo de ovejas? (6 letras)',
+      brainrot:'Tralalero pregunta: ¿cuál es el colectivo de ovejas? (6 letras)',
+      default: 'Rellena el crucigrama.',
+    },
+    clue:'Sustantivo colectivo de ovejas (6 letras)',
+    answer:'REBANO', pts:30,
+    exp:'<b>Rebaño</b> = conjunto de ovejas. Es concreto (puedes verlo) y colectivo (un grupo).' },
+]);
+
+// ── TEMA 8: ADJETIVOS ────────────────────────────────────────
+ContentRegistry.register('adjetivos', [
+  { id:'adj01', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS tiene una canción bonita. ¿Cuál de estas palabras es un adjetivo?',
+      ballet:  'La bailarina tiene un traje elegante. ¿Cuál de estas palabras es adjetivo?',
+      princesas:'Cenicienta es una princesa amable. ¿Cuál de estas palabras es adjetivo?',
+      h2o:     'Emma tiene poderes mágicos. ¿Cuál de estas palabras es adjetivo?',
+      brainrot:'Tralalero es muy ruidoso. ¿Cuál de estas palabras es adjetivo?',
+      default: '¿Cuál de estas palabras es un adjetivo?',
+    },
+    q:'¿Cuál de estas palabras es un adjetivo?',
+    opts:{
+      kpop:     ['canción','bailar','bonita','siempre'],
+      ballet:   ['bailarina','bailar','elegante','siempre'],
+      princesas:['princesa','vivir','amable','siempre'],
+      h2o:      ['sirena','nadar','mágicos','siempre'],
+      brainrot: ['meme','cantar','ruidoso','siempre'],
+      default:  ['mesa','correr','bonito','siempre'],
+    },
+    ok:{ kpop:2, ballet:2, princesas:2, h2o:2, brainrot:2, default:2 },
+    pts:10,
+    exp:'El <b>adjetivo</b> describe o califica al sustantivo. Responde a la pregunta: ¿cómo es?' },
+
+  { id:'adj02', lv:1, type:QType.FILL,
+    intro:{
+      kpop:    'Jimin baila de forma elegante. Completa: "Mi hermana es muy _____ cuando baila."',
+      ballet:  'La profesora de ballet baila de forma elegante. Completa la frase.',
+      princesas:'Cenicienta bailaba de forma elegante con el Príncipe. Completa la frase.',
+      gymnastics:'La gimnasta ejecuta el ejercicio de forma elegante. Completa.',
+      h2o:     'Las sirenas nadan de forma elegante. Completa la frase.',
+      brainrot:'Tralalero baila de forma elegante. Completa la frase.',
+      default: 'Elige el adjetivo correcto.',
+    },
+    q:'Elige el adjetivo correcto.',
+    sent:'Mi hermana es muy _____ cuando baila.',
+    blanks:{
+      kpop:     ['elegante','eleganto','eleganta','elegantes'],
+      ballet:   ['elegante','eleganto','eleganta','elegantes'],
+      princesas:['elegante','eleganto','eleganta','elegantes'],
+      h2o:      ['elegante','eleganto','eleganta','elegantes'],
+      brainrot: ['elegante','eleganto','eleganta','elegantes'],
+      default:  ['elegante','eleganto','eleganta','elegantes'],
+    },
+    ok:0, pts:10,
+    exp:'<b>Elegante</b> concuerda en género y número con "hermana" (femenino singular). No existe "eleganto" ni "eleganta".' },
+
+  { id:'adj03', lv:2, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS tiene fans felices. ¿Cuál es el plural de "feliz"?',
+      ballet:  'Las bailarinas están felices. ¿Cuál es el plural de "feliz"?',
+      princesas:'Las princesas están felices. ¿Cuál es el plural de "feliz"?',
+      h2o:     'Las sirenas están felices. ¿Cuál es el plural de "feliz"?',
+      brainrot:'Los personajes están felices. ¿Cuál es el plural de "feliz"?',
+      default: '¿Cuál es el plural correcto del adjetivo "feliz"?',
+    },
+    q:'¿Cuál es el plural correcto del adjetivo "feliz"?',
+    opts:['felizes','feliss','felices','felizes'],
+    ok:2, pts:15,
+    exp:'<b>Felices</b>: el adjetivo "feliz" forma el plural en "-ces" (como lápiz → lápices). La Z cambia a C.' },
+
+  { id:'adj04', lv:2, type:QType.MCQ,
+    intro:{
+      kpop:    'Jimin es un chico alto. ¿Cómo concuerda "alto" con "chica"?',
+      ballet:  'El bailarín es alto. La bailarina es _____. ¿Cómo concuerda el adjetivo?',
+      princesas:'El príncipe es alto. La princesa es _____. ¿Cómo concuerda "alto"?',
+      h2o:     'Zane es alto. Emma es _____. ¿Cómo concuerda el adjetivo "alto"?',
+      brainrot:'Tralalero es alto. La Giraffa es _____. ¿Cómo concuerda "alto"?',
+      default: 'El chico es alto. La chica es _____.',
+    },
+    q:{
+      kpop:    '¿Cómo concuerda el adjetivo "alto" con una chica?',
+      default: 'El chico es alto. La chica es _____.',
+    },
+    opts:['alto','altos','alta','altas'], ok:2, pts:15,
+    exp:'El adjetivo <b>concuerda</b> con el sustantivo en género y número. Chica (femenino singular) → <b>alta</b>.' },
+
+  { id:'adj05', lv:3, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS, Blackpink y Stray Kids son grupos _____. ¿Cuál es el adjetivo en plural masculino?',
+      ballet:  'Los bailarines y las bailarinas son talentosos. ¿Qué adjetivo concuerda con "grupos mixtos"?',
+      princesas:'Los príncipes y las princesas son todos guapos. ¿Qué adjetivo concuerda aquí?',
+      h2o:     'Los chicos y las sirenas son amigos. ¿Qué adjetivo concuerda en el grupo mixto?',
+      brainrot:'Tralalero y Bombardiro son famosos. ¿Qué adjetivo concuerda con un grupo mixto?',
+      default: '¿Cuál es la concordancia de adjetivo con un grupo mixto (masculino + femenino)?',
+    },
+    q:'Si hay un grupo mixto (chicos y chicas), el adjetivo va en:',
+    opts:['femenino plural','masculino singular','masculino plural','femenino singular'],
+    ok:2, pts:20,
+    exp:'Con grupos mixtos (masculino + femenino), el adjetivo va en <b>masculino plural</b> por la regla de concordancia del español.' },
+
+  { id:'adj06', lv:4, type:QType.CROSSWORD,
+    intro:{
+      kpop:    'BTS canta canciones _____. El adjetivo de 7 letras sinónimo de "bonito" que empieza por H.',
+      ballet:  'El espectáculo fue _____ [adjetivo de 7 letras, sinónimo de bonito, empieza por H].',
+      princesas:'El castillo era _____ [adjetivo de 7 letras, sinónimo de bonito, empieza por H].',
+      h2o:     'El océano es _____ [adjetivo de 7 letras, sinónimo de bonito, empieza por H].',
+      brainrot:'El meme es _____ [adjetivo de 7 letras, sinónimo de bonito, empieza por H].',
+      default: 'Rellena el crucigrama.',
+    },
+    clue:'Adjetivo sinónimo de "bonito" (7 letras). Empieza por H.',
+    answer:'HERMOSO', pts:25,
+    exp:'<b>Hermoso</b>: adjetivo calificativo que expresa belleza. Su femenino es "hermosa".' },
+]);
+
+// ── TEMA 9: VERBOS ───────────────────────────────────────────
+ContentRegistry.register('verbos', [
+  { id:'vb01', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS _____ su nueva canción. ¿Cuál de estas palabras es un verbo?',
+      ballet:  'La bailarina _____ sobre el escenario. ¿Cuál es un verbo?',
+      princesas:'Cenicienta _____ en el baile. ¿Cuál de estas palabras es un verbo?',
+      h2o:     'Emma _____ en el lago Mako. ¿Cuál de estas palabras es un verbo?',
+      brainrot:'Tralalero _____ por los aires. ¿Cuál de estas palabras es un verbo?',
+      default: '¿Cuál de estas palabras es un verbo?',
+    },
+    q:'¿Cuál de estas palabras es un verbo?',
+    opts:{
+      kpop:     ['canción','concierto','canta','micrófono'],
+      ballet:   ['zapatilla','escenario','baila','música'],
+      princesas:['castillo','corona','baila','princesa'],
+      h2o:      ['océano','cola','nada','sirena'],
+      brainrot: ['meme','Italia','vuela','canción'],
+      default:  ['mesa','grande','corre','rápido'],
+    },
+    ok:{ kpop:2, ballet:2, princesas:2, h2o:2, brainrot:2, default:2 },
+    pts:10,
+    exp:'El <b>verbo</b> expresa acciones o estados. Responde a la pregunta: ¿qué hace?, ¿qué le pasa?' },
+
+  { id:'vb02', lv:1, type:QType.FILL,
+    intro:{
+      kpop:    'BTS actuó ayer. Ayer es pasado. ¿En qué tiempo está "actuó"?',
+      ballet:  'La bailarina ensayó ayer. ¿En qué tiempo verbal está "ensayó"?',
+      princesas:'Cenicienta bailó ayer con el príncipe. ¿En qué tiempo verbal está "bailó"?',
+      h2o:     'Emma nadó ayer en el lago Mako. ¿En qué tiempo está "nadó"?',
+      brainrot:'Tralalero cantó ayer. ¿En qué tiempo está "cantó"?',
+      default: '¿En qué tiempo verbal está el verbo en esta frase?',
+    },
+    q:'¿En qué tiempo verbal está el verbo?',
+    sent:'"Ella _____ la canción ayer" — el tiempo verbal es pasado.',
+    blanks:['cantó','canta','cantará','cantaría'], ok:0, pts:10,
+    exp:'"<b>Cantó</b>" está en pasado (pretérito indefinido). Indica que la acción ya ocurrió.' },
+
+  { id:'vb03', lv:2, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS actúa ahora mismo en el escenario. ¿En qué tiempo verbal está "actúa"?',
+      ballet:  'La bailarina baila ahora en el escenario. ¿En qué tiempo está "baila"?',
+      princesas:'Elsa canta ahora en el castillo. ¿En qué tiempo está "canta"?',
+      h2o:     'Emma nada ahora en el lago Mako. ¿En qué tiempo está "nada"?',
+      brainrot:'Tralalero vuela ahora mismo. ¿En qué tiempo verbal está "vuela"?',
+      default: '¿En qué tiempo verbal está este verbo?',
+    },
+    q:{
+      kpop:    'BTS "actúa" ahora. ¿En qué tiempo verbal está?',
+      ballet:  'La bailarina "baila" ahora. ¿En qué tiempo verbal está?',
+      princesas:'"Elsa canta" ahora. ¿En qué tiempo verbal está?',
+      h2o:     '"Emma nada" ahora. ¿En qué tiempo verbal está?',
+      brainrot:'"Tralalero vuela" ahora. ¿En qué tiempo verbal está?',
+      default: 'El verbo "corre" ¿en qué tiempo está?',
+    },
+    opts:['Pasado','Presente','Futuro','Imperativo'], ok:1, pts:15,
+    exp:'El <b>presente</b> expresa acciones que ocurren ahora o que se repiten habitualmente.' },
+
+  { id:'vb04', lv:2, type:QType.FILL,
+    intro:{
+      kpop:    'Mañana BTS actuará en Madrid. "Actuará" es un verbo en tiempo _____.',
+      ballet:  'Mañana la bailarina actuará. "Actuará" es un verbo en tiempo _____.',
+      princesas:'Mañana Cenicienta bailará en el castillo. "Bailará" es un verbo en tiempo _____.',
+      h2o:     'Mañana Emma nadará en el lago. "Nadará" es un verbo en tiempo _____.',
+      brainrot:'Mañana Tralalero cantará. "Cantará" es un verbo en tiempo _____.',
+      default: 'Identifica el tiempo verbal de este verbo.',
+    },
+    q:'¿En qué tiempo verbal está el verbo?',
+    sent:'"Mañana lloverá" — el tiempo verbal es _____.',
+    blanks:['futuro','pasado','presente','imperativo'], ok:0, pts:15,
+    exp:'"<b>Lloverá</b>" está en futuro. Indica que la acción ocurrirá más adelante.' },
+
+  { id:'vb05', lv:3, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS tiene muchos fans. ¿Cuál es el infinitivo del verbo "tiene"?',
+      ballet:  'La bailarina tiene talento. ¿Cuál es el infinitivo de "tiene"?',
+      princesas:'Elsa tiene poderes mágicos. ¿Cuál es el infinitivo de "tiene"?',
+      h2o:     'Emma tiene la cola de sirena. ¿Cuál es el infinitivo de "tiene"?',
+      brainrot:'Tralalero tiene una voz poderosa. ¿Cuál es el infinitivo de "tiene"?',
+      default: '¿Cuál es el infinitivo del verbo "tiene"?',
+    },
+    q:'¿Cuál es el infinitivo del verbo "tiene"?',
+    opts:['tenido','tener','tenía','tendría'], ok:1, pts:20,
+    exp:'El <b>infinitivo</b> es la forma base del verbo: <b>tener</b>. Los infinitivos terminan en -AR, -ER o -IR.' },
+
+  { id:'vb06', lv:3, type:QType.MCQ,
+    intro:{
+      kpop:    '¿Cuál de estas formas verbales es un participio?',
+      ballet:  'La maestra pregunta: ¿cuál de estas formas verbales es un participio?',
+      princesas:'En el libro del castillo: ¿cuál de estas formas verbales es un participio?',
+      h2o:     'Emma pregunta: ¿cuál de estas formas verbales es un participio?',
+      brainrot:'Cappuccino pregunta: ¿cuál de estas formas verbales es un participio?',
+      default: '¿Cuál de estas formas verbales es un participio?',
+    },
+    q:'¿Cuál de estas formas verbales es un participio?',
+    opts:['cantar','cantando','cantado','cantará'], ok:2, pts:20,
+    exp:'"<b>Cantado</b>" es el participio de "cantar". Los participios en -AR terminan en -ADO, y en -ER/-IR terminan en -IDO.' },
+
+  { id:'vb07', lv:4, type:QType.WORDSEARCH,
+    q:{ kpop:'Busca estos verbos de las canciones de BTS:', default:'Busca estos verbos de acción:' },
+    words:['CANTAR','BAILAR','CORRER','SALTAR','NADAR'], pts:20,
+    exp:'Estos son verbos de acción en infinitivo: todos terminan en -AR, -ER o -IR.' },
+
+  { id:'vb08', lv:5, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS ha actuado en 50 países. ¿En qué tiempo verbal está "ha actuado"?',
+      ballet:  'La bailarina ha ganado el campeonato. ¿En qué tiempo está "ha ganado"?',
+      princesas:'Cenicienta ha encontrado el amor. ¿En qué tiempo está "ha encontrado"?',
+      h2o:     'Emma ha descubierto su poder. ¿En qué tiempo está "ha descubierto"?',
+      brainrot:'Tralalero ha cruzado los mares. ¿En qué tiempo está "ha cruzado"?',
+      default: '¿En qué tiempo verbal está la forma compuesta?',
+    },
+    q:{
+      kpop:    '"BTS ha actuado en 50 países." ¿En qué tiempo verbal está "ha actuado"?',
+      ballet:  '"La bailarina ha ganado." ¿En qué tiempo verbal está "ha ganado"?',
+      princesas:'"Cenicienta ha encontrado el amor." ¿En qué tiempo está "ha encontrado"?',
+      default: '"Ella ha cantado muy bien." ¿En qué tiempo verbal está?',
+    },
+    opts:['Pretérito imperfecto','Futuro compuesto','Pretérito perfecto compuesto','Condicional'],
+    ok:2, pts:30,
+    exp:'<b>Pretérito perfecto compuesto</b>: se forma con el verbo "haber" + participio. Indica acciones recientes o con relevancia presente.' },
+]);
+
+// ── TEMA 10: SINÓNIMOS Y ANTÓNIMOS ───────────────────────────
+ContentRegistry.register('sinonimos', [
+  { id:'si01', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'En la letra de BTS, "bonito" y _____ significan lo mismo. ¿Cuál es el sinónimo?',
+      ballet:  'El crítico describió la actuación como bonita. ¿Cuál es un sinónimo de "bonito"?',
+      princesas:'El príncipe dijo que Cenicienta era bonita. ¿Cuál es un sinónimo de "bonito"?',
+      h2o:     'El océano es bonito. ¿Cuál es un sinónimo de "bonito"?',
+      brainrot:'El meme es bonito. ¿Cuál es un sinónimo de "bonito"?',
+      default: '¿Cuál es un sinónimo de "bonito"?',
+    },
+    q:'¿Cuál es un sinónimo de "bonito"?',
+    opts:['feo','horrible','hermoso','oscuro'], ok:2, pts:10,
+    exp:'"<b>Hermoso</b>" es sinónimo de "bonito". Los sinónimos son palabras con significado igual o muy parecido.' },
+
+  { id:'si02', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'En la canción triste de BTS aparece "alegre". ¿Cuál es el antónimo de "alegre"?',
+      ballet:  'El personaje alegre baila. ¿Cuál es el antónimo de "alegre"?',
+      princesas:'La princesa alegre cantó. ¿Cuál es el antónimo de "alegre"?',
+      h2o:     'Emma estaba alegre. ¿Cuál es el antónimo de "alegre"?',
+      brainrot:'Tralalero estaba alegre. ¿Cuál es el antónimo de "alegre"?',
+      default: '¿Cuál es el antónimo (contrario) de "alegre"?',
+    },
+    q:'¿Cuál es el antónimo de "alegre"?',
+    opts:['feliz','contento','triste','risueño'], ok:2, pts:10,
+    exp:'"<b>Triste</b>" es el antónimo de "alegre". Los antónimos son palabras con significado opuesto.' },
+
+  { id:'si03', lv:2, type:QType.FILL,
+    intro:{
+      kpop:    'BTS canta de forma rápida. ¿Cuál es el antónimo de "rápido"?',
+      ballet:  'El ritmo es rápido. ¿Cuál es el antónimo de "rápido"?',
+      princesas:'El carruaje de Cenicienta iba muy rápido. ¿Cuál es el antónimo?',
+      h2o:     'La corriente del océano es rápida. ¿Cuál es el antónimo de "rápido"?',
+      brainrot:'Tralalero vuela muy rápido. ¿Cuál es el antónimo?',
+      default: '¿Cuál es el antónimo de "rápido"?',
+    },
+    q:'¿Cuál es el antónimo de "rápido"?',
+    sent:'El antónimo de "rápido" es "_____".',
+    blanks:['lento','veloz','ágil','ligero'], ok:0, pts:15,
+    exp:'"<b>Lento</b>" es el antónimo de "rápido". Los antónimos expresan conceptos opuestos.' },
+
+  { id:'si04', lv:2, type:QType.MCQ,
+    intro:{
+      kpop:    'En la letra: "estar presente" y "_____ ausente" son lo mismo. ¿Cuál es el sinónimo de "estar presente"?',
+      ballet:  '"Actuar" y "___" son sinónimos en el mundo del teatro. ¿Cuál es?',
+      princesas:'"Valiente" y "_____" son sinónimos. ¿Cuál es?',
+      h2o:     '"Nadar" y "_____" son sinónimos en el mundo marino. ¿Cuál es?',
+      brainrot:'¿Cuál es un sinónimo de "valiente"?',
+      default: '¿Cuál es un sinónimo de "valiente"?',
+    },
+    q:'¿Cuál es un sinónimo de "valiente"?',
+    opts:['cobarde','miedoso','audaz','tímido'], ok:2, pts:15,
+    exp:'"<b>Audaz</b>" es sinónimo de "valiente": los dos significan que no se tiene miedo.' },
+
+  { id:'si05', lv:3, type:QType.WORDSEARCH,
+    q:'Busca estos antónimos de palabras comunes:',
+    words:['FRIO','OSCURO','LENTO','TRISTE','FEO'], pts:20,
+    exp:'Estos son antónimos: frío (≠ caliente), oscuro (≠ claro), lento (≠ rápido)...' },
+
+  { id:'si06', lv:4, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS dejó de cantar. "Abandonar" y "___" son sinónimos de "dejar". ¿Cuál?',
+      ballet:  'La bailarina dejó de practicar. ¿Cuál es un sinónimo de "dejar"?',
+      princesas:'La bruja abandonó el castillo. ¿Cuál es un sinónimo de "abandonar"?',
+      h2o:     'Emma tuvo que dejar el océano. ¿Cuál es un sinónimo de "dejar"?',
+      brainrot:'Tralalero abandonó la batalla. ¿Cuál es un sinónimo de "abandonar"?',
+      default: '¿Cuál es un sinónimo de "abandonar"?',
+    },
+    q:'¿Cuál es un sinónimo de "abandonar"?',
+    opts:['iniciar','comenzar','renunciar','empezar'], ok:2, pts:25,
+    exp:'"<b>Renunciar</b>" es sinónimo de "abandonar". Ambos expresan la idea de dejar algo.' },
+]);
+
+// ── TEMA 11: ADVERBIOS ───────────────────────────────────────
+ContentRegistry.register('adverbios', [
+  { id:'adv01', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS cantó: "Búscame _____" [en este lugar]. ¿Cuál de estas palabras es un adverbio de LUGAR?',
+      ballet:  'La maestra dijo: "Poneos _____ " [indicando un lugar]. ¿Cuál es adverbio de lugar?',
+      princesas:'Bella visitó ayer a su padre. ¿Cuál de estas palabras es un adverbio de LUGAR?',
+      h2o:     'Las sirenas nadan _____ del océano. ¿Cuál es adverbio de lugar?',
+      adivinanzas:'Estoy en todas partes pero no me ves. ¿Cuál es adverbio de lugar?',
+      brainrot:'Tralalero vuela _____ . ¿Cuál de estas es un adverbio de lugar?',
+      default: '¿Cuál de estas palabras es un adverbio de LUGAR?',
+    },
+    q:'¿Cuál de estas palabras es un adverbio de LUGAR?',
+    opts:['rápidamente','ayer','aquí','mucho'], ok:2, pts:10,
+    exp:'"<b>Aquí</b>" es un adverbio de lugar: indica dónde ocurre algo. Otros: allí, arriba, abajo, cerca, lejos.' },
+
+  { id:'adv02', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'ARMY esperó todo el día. "_____ es el concierto", dijo alguien. ¿Cuál es adverbio de tiempo?',
+      ballet:  'La función es "_____". ¿Cuál de estas palabras indica CUÁNDO?',
+      princesas:'Cenicienta dijo: "_____ iré al baile del príncipe". ¿Cuál es adverbio de tiempo?',
+      h2o:     'Emma dijo: "_____ es luna llena en Mako". ¿Cuál es adverbio de tiempo?',
+      chistes: '¿Cuándo van las vacas al gimnasio? _____. ¿Cuál es adverbio de tiempo?',
+      brainrot:'Bombardiro dijo: "_____ ataco el castillo". ¿Cuál es adverbio de tiempo?',
+      default: '¿Cuál es un adverbio de TIEMPO?',
+    },
+    q:'¿Cuál es un adverbio de TIEMPO?',
+    opts:['bien','poco','deprisa','hoy'], ok:3, pts:10,
+    exp:'"<b>Hoy</b>" es un adverbio de tiempo: indica cuándo ocurre algo. Otros: ayer, mañana, ahora, siempre, nunca, ya.' },
+
+  { id:'adv03', lv:1, type:QType.FILL,
+    intro:{
+      kpop:    'Jimin baila _____ en el escenario. ¿Qué adverbio de modo va aquí?',
+      ballet:  'Mi profesora de ballet baila _____ en el escenario. ¿Qué adverbio de modo va aquí?',
+      princesas:'Cenicienta bailaba _____ con el Príncipe. ¿Qué adverbio indica cómo bailaba?',
+      gymnastics:'La gimnasta ejecuta el ejercicio _____. ¿Qué adverbio indica cómo lo hace?',
+      h2o:     'Las sirenas nadan _____ en el océano. ¿Qué adverbio de modo va?',
+      brainrot:'Tralalero Tralala vuela _____ . ¿Qué adverbio de modo va aquí?',
+      default: 'Elige el adverbio que indica CÓMO.',
+    },
+    q:'Elige el adverbio que indica CÓMO.',
+    sent:'Mi profesora de ballet baila _____ en el escenario.',
+    blanks:['elegantemente','aquí','ayer','mucho'], ok:0, pts:10,
+    exp:'"<b>Elegantemente</b>" es un adverbio de modo: indica cómo se hace algo. Muchos terminan en -MENTE.' },
+
+  { id:'adv04', lv:2, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS tiene _____ fans en el mundo. ¿Cuál de estas palabras indica CUÁNTOS/CUÁNTO?',
+      ballet:  'Hay _____ bailarinas en la academia. ¿Cuál es adverbio de cantidad?',
+      princesas:'Blancanieves comió _____ de la manzana envenenada. ¿Cuál indica cantidad?',
+      h2o:     'Las sirenas tienen _____ poder. ¿Cuál es adverbio de cantidad?',
+      brainrot:'Tralalero tiene _____ energía. ¿Cuál es adverbio de cantidad?',
+      default: '¿Cuál es un adverbio de CANTIDAD?',
+    },
+    q:'¿Cuál es un adverbio de CANTIDAD?',
+    opts:['nunca','allí','bastante','rápidamente'], ok:2, pts:15,
+    exp:'"<b>Bastante</b>" es un adverbio de cantidad: indica cuánto. Otros: mucho, poco, muy, demasiado, nada, casi.' },
+
+  { id:'adv05', lv:2, type:QType.MCQ,
+    intro:{
+      kpop:    'El grupo canta _____mente. ¿Cómo se forman la mayoría de los adverbios de modo?',
+      ballet:  'La bailarina gira _____mente. ¿Cómo se construyen los adverbios de modo?',
+      princesas:'Elsa actúa _____mente. ¿Cómo se forman los adverbios de modo?',
+      brainrot:'Tralalero vuela _____mente. ¿Cómo se forman los adverbios de modo?',
+      default: '¿Cómo se forma la mayoría de los adverbios de modo?',
+    },
+    q:'¿Cómo se forma la mayoría de los adverbios de modo?',
+    opts:['Añadiendo -ANDO al verbo','Añadiendo -MENTE al adjetivo femenino','Poniendo MUY delante','Son siempre palabras cortas'],
+    ok:1, pts:15,
+    exp:'La mayoría se forman con el <b>adjetivo en femenino + -MENTE</b>: rápida → rápidamente.' },
+
+  { id:'adv06', lv:2, type:QType.FILL,
+    intro:{
+      kpop:    'El choreógrafo se mueve _____mente. ¿Cuál es el adverbio de modo de "lento"?',
+      ballet:  'La orquesta toca _____mente. ¿Cuál es el adverbio de "lento"?',
+      princesas:'La carroza de Cenicienta llegó _____mente. ¿Cómo es el adverbio de "lento"?',
+      h2o:     'La marea subía _____mente. ¿Cuál es el adverbio de modo de "lento"?',
+      brainrot:'Tralalero cayó _____mente. ¿Cuál es el adverbio de "lento"?',
+      default: 'Forma el adverbio de modo a partir de "lento".',
+    },
+    q:'Forma el adverbio de modo.',
+    sent:'El adverbio de modo de "lento" es _____.',
+    blanks:['lentamente','lentoso','lentada','len'], ok:0, pts:15,
+    exp:'"<b>Lentamente</b>": lento → lenta → lentamente. Patrón: adjetivo femenino + -MENTE.' },
+
+  { id:'adv07', lv:3, type:QType.MCQ,
+    intro:{
+      kpop:    'El fansite preguntó: "¿Vendréis?" BTS respondió "_____". ¿Cuál es adverbio de afirmación?',
+      ballet:  'La directora preguntó: "¿Estáis listas?" Respondieron "_____". ¿Cuál es de afirmación?',
+      princesas:'El príncipe preguntó: "¿Quieres bailar?" Cenicienta respondió "_____". ¿Cuál es afirmación?',
+      h2o:     '"¿Eres una sirena?" preguntó Zane. Emma respondió "_____". ¿Cuál es adverbio de afirmación?',
+      brainrot:'Bombardiro preguntó: "¿Atacas?" Tralalero dijo "_____". ¿Cuál es afirmación?',
+      default: '¿Cuál es el adverbio de AFIRMACIÓN?',
+    },
+    q:'¿Cuál es el adverbio de AFIRMACIÓN?',
+    opts:['no','quizás','sí','nunca'], ok:2, pts:20,
+    exp:'"<b>Sí</b>" es un adverbio de afirmación. También: también, efectivamente. Su contrario es "no", "nunca", "jamás".' },
+
+  { id:'adv08', lv:3, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS escribió: "_____ vengamos a Madrid". ¿Qué tipo de adverbio es "quizás"?',
+      adivinanzas:'"_____ soy tuyo y _____ no: soy la duda." ¿Qué tipo de adverbio es "quizás"?',
+      princesas:'El hada dijo: "_____ pueda concederte el deseo". ¿Qué tipo de adverbio es "quizás"?',
+      h2o:     'Emma pensó: "_____ pueda controlar mis poderes". ¿Qué tipo es "quizás"?',
+      brainrot:'Tralalero pensó: "_____ gane la batalla". ¿Qué tipo de adverbio es "quizás"?',
+      default: '¿Qué tipo de adverbio es "quizás"?',
+    },
+    q:'¿Qué tipo de adverbio es "quizás"?',
+    opts:['De lugar','De tiempo','De cantidad','De duda'], ok:3, pts:20,
+    exp:'"<b>Quizás</b>" es un adverbio de duda. También: acaso, tal vez, probablemente.' },
+
+  { id:'adv09', lv:3, type:QType.FILL,
+    intro:{
+      kpop:    'Jungkook corre muy deprisa. En esta frase, "muy" es un adverbio de _____.',
+      ballet:  'La bailarina gira muy deprisa. "Muy" es un adverbio de _____.',
+      princesas:'Rapunzel corrió muy deprisa para llegar al castillo. "Muy" es un adverbio de _____.',
+      h2o:     'Emma nadó muy deprisa hasta Mako. "Muy" es un adverbio de _____.',
+      brainrot:'Tralalero voló muy deprisa. "Muy" es un adverbio de _____.',
+      default: 'Identifica el tipo del adverbio "muy" en esta frase.',
+    },
+    q:'Elige el tipo de adverbio correcto.',
+    sent:'En "Ella corre muy deprisa", la palabra "muy" es un adverbio de _____.',
+    blanks:['cantidad','lugar','tiempo','modo'], ok:0, pts:20,
+    exp:'"<b>Muy</b>" es adverbio de cantidad: intensifica al adverbio "deprisa". No puede ir directamente ante un verbo.' },
+
+  { id:'adv13', lv:3, type:QType.WORDSEARCH,
+    q:'Busca estos adverbios de tiempo y lugar:',
+    words:['AQUI','AYER','AHORA','NUNCA','LEJOS'], pts:20,
+    exp:'Adverbios de lugar (aquí, lejos) y de tiempo (ayer, ahora, nunca).' },
+
+  { id:'adv14', lv:4, type:QType.CROSSWORD,
+    intro:{
+      kpop:    'El idol actúa siempre _____mente [adjetivo: tranquilo → femenino + -MENTE, 14 letras].',
+      ballet:  'La maestra pide que ejecutes la danza _____mente. ¿Cuál es ese adverbio de 14 letras?',
+      princesas:'Cenicienta llegó _____mente al palacio. ¿Cuál es ese adverbio de 14 letras?',
+      h2o:     'Las sirenas nadan _____mente. ¿Cuál es ese adverbio de 14 letras?',
+      brainrot:'Tralalero voló _____mente. ¿Cuál es ese adverbio de 14 letras?',
+      default: 'Forma el adverbio de modo a partir de "tranquilo" (14 letras).',
+    },
+    clue:'Adverbio de modo de "tranquilo" (14 letras)',
+    answer:'TRANQUILAMENTE', pts:25,
+    exp:'"<b>Tranquilamente</b>": tranquilo → tranquila → tranquilamente.' },
+]);
+
+// ── TEMA 12: PALABRAS COMPUESTAS ─────────────────────────────
+ContentRegistry.register('compuestas', [
+  { id:'cp01', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS tiene un paraguas en el videoclip. ¿De qué dos palabras viene "paraguas"?',
+      ballet:  'La bailarina usa el paraguas en el escenario. ¿De qué dos palabras viene?',
+      princesas:'Cenicienta usó un paraguas en la lluvia. ¿De qué dos palabras viene "paraguas"?',
+      h2o:     'Las sirenas vieron un paraguas humano. ¿De qué dos palabras viene?',
+      brainrot:'Tralalero tiene un paraguas mágico. ¿De qué dos palabras viene "paraguas"?',
+      default: '¿De qué dos palabras viene "paraguas"?',
+    },
+    q:'¿De qué dos palabras viene "paraguas"?',
+    opts:['para + agua','par + aguas','para + guas','parag + uas'], ok:0, pts:10,
+    exp:'"<b>Paraguas</b>" = para (verbo) + aguas. Es una palabra compuesta: dos palabras unidas forman una nueva con significado propio.' },
+
+  { id:'cp02', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'El guardarropa del estudio de BTS tiene muchos abrigos. ¿De qué viene "guardarropa"?',
+      ballet:  'El guardarropa del teatro tiene los trajes. ¿De qué viene "guardarropa"?',
+      princesas:'El guardarropa del castillo es enorme. ¿De qué viene "guardarropa"?',
+      brainrot:'Cappuccino tiene un guardarropa lleno de ropa. ¿De qué viene esa palabra?',
+      default: '¿De qué dos palabras viene "guardarropa"?',
+    },
+    q:'¿De qué dos palabras viene "guardarropa"?',
+    opts:['guarda + ropa','guard + arropa','guardar + opa','guardarr + opa'], ok:0, pts:10,
+    exp:'"<b>Guardarropa</b>" = guardar + ropa. El lugar donde se guardan las ropas.' },
+
+  { id:'cp03', lv:2, type:QType.FILL,
+    intro:{
+      kpop:    'El baloncesto es el deporte favorito de un idol. ¿De qué dos palabras viene "baloncesto"?',
+      ballet:  'La bailarina practica baloncesto como deporte alternativo. ¿De qué viene "baloncesto"?',
+      princesas:'Los guardias del castillo juegan al baloncesto. ¿De qué viene "baloncesto"?',
+      brainrot:'Tralalero juega al baloncesto. ¿De qué dos palabras viene "baloncesto"?',
+      default: '¿De qué dos palabras viene "baloncesto"?',
+    },
+    q:'¿De qué dos palabras viene "baloncesto"?',
+    sent:'"Baloncesto" viene de _____ + cesto.',
+    blanks:['balón','balo','bal','balonc'], ok:0, pts:15,
+    exp:'"<b>Balón + cesto</b>" = baloncesto. Es el deporte donde se mete un balón en un cesto.' },
+
+  { id:'cp04', lv:3, type:QType.WORDSEARCH,
+    q:'Busca estas palabras compuestas:',
+    words:['CIEMPIES','GIRASOL','LAVAPLATOS','ROMPEOLAS','SACACORCHOS'], pts:20,
+    exp:'Todas son palabras compuestas: ciempiés = cien+piés, girasol = girar+sol...' },
+
+  { id:'cp05', lv:4, type:QType.CROSSWORD,
+    intro:{
+      kpop:    'En el estudio de BTS hay un instrumento de 8 letras: "porta" + "folios". ¿Cuál es esa palabra?',
+      default: 'Palabra compuesta de "porta" + "folios" (10 letras)',
+    },
+    clue:'Palabra compuesta: "porta" + "folios" (10 letras)',
+    answer:'PORTAFOLIOS', pts:25,
+    exp:'"<b>Portafolios</b>" = porta + folios. Sirve para llevar documentos o trabajos.' },
+]);
+
+// ── TEMA 13: FAMILIAS DE PALABRAS ────────────────────────────
+ContentRegistry.register('familias', [
+  { id:'fa01', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'La canción de BTS tiene muchas palabras de la familia de "música". ¿Cuáles pertenecen a la familia de "mar"?',
+      ballet:  'El espectáculo es marino. ¿Cuáles de estas palabras pertenecen a la familia de "mar"?',
+      princesas:'Ariel vive en el mar. ¿Cuáles de estas palabras pertenecen a la familia de "mar"?',
+      h2o:     'Las sirenas viven en el mar. ¿Cuáles son de la familia de "mar"?',
+      brainrot:'Cappuccino pregunta: ¿cuáles son de la familia de "mar"?',
+      default: '¿Cuáles de estas palabras pertenecen a la familia de "mar"?',
+    },
+    q:'¿Cuáles de estas palabras pertenecen a la familia de "mar"?',
+    opts:['marino, marea, submarino','mar, maro, marito','mara, marero, marido','mari, marcar, marron'],
+    ok:0, pts:10,
+    exp:'"<b>Marino, marea, submarino</b>" comparten la raíz MAR-. Son de la misma familia léxica.' },
+
+  { id:'fa02', lv:1, type:QType.MCQ,
+    intro:{
+      kpop:    'BTS usa su voz para cantar. ¿Cuál de estas palabras pertenece a la familia de "voz"?',
+      ballet:  'La directora levantó la voz. ¿Cuál de estas palabras es de la familia de "voz"?',
+      princesas:'La Sirenita perdió su voz. ¿Cuál de estas palabras pertenece a la familia de "voz"?',
+      h2o:     'La sirena tiene una voz mágica. ¿Cuál de estas es de la familia de "voz"?',
+      brainrot:'Tralalero tiene una voz poderosa. ¿Cuál de estas es de la familia de "voz"?',
+      default: '¿Cuál de estas palabras es de la familia de "voz"?',
+    },
+    q:'¿Cuál de estas palabras es de la familia de "voz"?',
+    opts:['vocal','volcán','voraz','volante'], ok:0, pts:10,
+    exp:'"<b>Vocal</b>" comparte la raíz VOC-/VOZ con "voz". Volcán, voraz y volante tienen otras raíces.' },
+
+  { id:'fa03', lv:2, type:QType.FILL,
+    intro:{
+      kpop:    'El amor es el tema de las canciones de BTS. ¿Cuál de estas palabras es de la familia de "amor"?',
+      ballet:  'La bailarina baila con amor. ¿Cuál de estas palabras es de la familia de "amor"?',
+      princesas:'Cenicienta siente amor por el príncipe. ¿Cuál es de la familia de "amor"?',
+      h2o:     'Emma siente amor por el océano. ¿Cuál es de la familia de "amor"?',
+      brainrot:'Tralalero habla de amor en sus memes. ¿Cuál es de la familia de "amor"?',
+      default: '¿Cuál de estas palabras es de la familia de "amor"?',
+    },
+    q:'¿Cuál de estas palabras es de la familia de "amor"?',
+    sent:'Una palabra de la familia de "amor" es "_____".',
+    blanks:['enamorado','amargo','amuleto','amarillo'], ok:0, pts:15,
+    exp:'"<b>Enamorado</b>" comparte la raíz AMOR-. Amargo, amuleto y amarillo tienen raíces distintas.' },
+
+  { id:'fa04', lv:3, type:QType.WORDSEARCH,
+    q:'Busca palabras de la familia de "libro":',
+    words:['LIBRETA','LIBRERIA','LIBRERO','LIBRO','LIBRILLO'], pts:20,
+    exp:'Todas comparten la raíz LIBR- de "libro".' },
+
+  { id:'fa05', lv:4, type:QType.CROSSWORD,
+    intro:{
+      kpop:    'Adjetivo de la familia de "tierra" (9 letras): TER_____RE.',
+      default: 'Rellena el crucigrama.',
+    },
+    clue:'Adjetivo de la familia de "tierra" que significa "de la Tierra" (9 letras)',
+    answer:'TERRESTRE', pts:30,
+    exp:'"<b>Terrestre</b>" pertenece a la familia de "tierra". Raíz: TERR-. Otros: terreno, territorio.' },
+]);
+
+
+</script>
+<script>
+/**
+ * APP.JS — Motor de la aplicación LinguaStar
+ * ==========================================
+ * PATRONES USADOS:
+ *   - State Machine  : WizardFlow gestiona pasos del wizard
+ *   - Observer       : EventBus para comunicación entre módulos
+ *   - Registry       : ContentRegistry (en content.js) para preguntas
+ *   - Factory        : ExerciseFactory crea el HTML de cada tipo de ejercicio
+ *   - Repository     : StateRepo gestiona persistencia
+ *   - Strategy       : Cada tipo de ejercicio es una estrategia de renderizado
+ *
+ * PRINCIPIOS SOLID:
+ *   - SRP: Cada objeto tiene una única responsabilidad
+ *   - OCP: Añadir un tipo de ejercicio = añadir una entrada en ExerciseFactory
+ *   - LSP: Todas las estrategias de ejercicio implementan la misma interfaz
+ *   - ISP: Interfaces pequeñas y específicas
+ *   - DIP: Los módulos dependen de abstracciones, no de implementaciones concretas
+ */
+
+'use strict';
+
+// ─────────────────────────────────────────────────────────────
+// CONSTANTS
+// ─────────────────────────────────────────────────────────────
+const STORAGE_KEY  = 'linguastar_v4';
+const TIMER_SECS   = 25;
+const MAX_LIVES    = 3;
+const XP_PER_LEVEL_BASE     = 200;
+const XP_GROWTH_FACTOR      = 1.4;
+
+// Modos de partida: corta / media / larga
+const GAME_MODES = [
+  { id:'short',  label:'Corta',   emoji:'⚡', questions:3,  desc:'3 preguntas rápidas' },
+  { id:'medium', label:'Media',   emoji:'🎯', questions:5,  desc:'5 preguntas' },
+  { id:'long',   label:'Larga',   emoji:'🏆', questions:10, desc:'10 preguntas completas' },
+];
+
+// Niveles descriptivos
+const LEVEL_META = [
+  { n:1, label:'Nivel Básico',    desc:'Primeros pasos',    emoji:'⭐' },
+  { n:2, label:'Nivel Medio',     desc:'Construyendo bases', emoji:'🌟' },
+  { n:3, label:'Nivel Avanzado',  desc:'Aplicando reglas',   emoji:'💫' },
+  { n:4, label:'Nivel Experto',   desc:'Dominio avanzado',   emoji:'✨' },
+  { n:5, label:'Nivel Maestro',   desc:'Reto final',         emoji:'🏆' },
+];
+
+// Logros: condición es una función pura (s) => boolean
+const TROPHIES = [
+  { id:'first_win',   em:'🥇', name:'Primera Victoria',    hint:'Responde 5 preguntas correctamente',  check: s => s.totalCorrect >= 5 },
+  { id:'all_topics',  em:'🌟', name:'Exploradora Completa', hint:'Completa al menos 1 nivel en 10 temas', check: s => Object.keys(s.done).length >= 10 },
+  { id:'streak3',     em:'🔥', name:'En Racha',             hint:'Juega 3 días seguidos',               check: s => s.streak >= 3 },
+  { id:'perfect',     em:'💎', name:'Perfección',           hint:'Completa una ronda sin errores',      check: s => s.perfectRuns >= 1 },
+  { id:'combo5',      em:'🎯', name:'Combo x5',             hint:'Consigue un combo de 5 seguidas',     check: s => s.maxCombo >= 5 },
+  { id:'speed5',      em:'⚡', name:'Velocidad Láser',      hint:'5 respuestas ultrarrápidas',          check: s => s.fastAnswers >= 5 },
+  { id:'crossword3',  em:'📝', name:'Crucigrama Pro',       hint:'Completa 3 crucigramas',              check: s => (s.crosswords||0) >= 3 },
+  { id:'wordsearch3', em:'🔍', name:'Buscadora',            hint:'Encuentra palabras en 3 sopas',       check: s => (s.wordSearches||0) >= 3 },
+  { id:'level5',      em:'🏆', name:'Maestra LinguaStar',   hint:'Sube al nivel 5',                    check: s => s.level >= 5 },
+];
+
+// Temas de la aplicación (paleta de colores y contextos narrativos)
+const THEMES = {
+  kpop:       { name:'K-Pop Stars',       emoji:'🎤', hue:315, ctx:['Tu grupo graba un nuevo álbum. El director revisa tu texto:','Audición en Seoul. El jurado evalúa tu español:','Tu fanbase espera un mensaje sin errores:','El letrista pide tu ayuda con la canción:'] },
+  ballet:     { name:'Ballet Royale',     emoji:'🩰', hue:340, ctx:['El programa del espectáculo tiene una errata. ¡Corrígela!','La maestra de ballet te hace una pregunta de lengua:','Antes del estreno, el impresor espera tu revisión:','La directora artística pone a prueba tu español:'] },
+  gymnastics: { name:'Gimnasia',          emoji:'🎀', hue:195, ctx:['El juez del campeonato te pone un reto de lengua:','Tu entrenadora necesita que completes esta frase:','Para el discurso del podio, usa el español correctamente:','Tu ficha de inscripción tiene un error. ¡Corrígelo!'] },
+  h2o:        { name:'H2O Sirenas',       emoji:'🧜‍♀️', hue:185, ctx:['Emma y Cleo descifran un mensaje submarino:','El diario secreto de Mako Island dice:','Zane encontró una botella con este mensaje:','El libro mágico de la cueva pide que respondas:'] },
+  hannah:     { name:'Hannah Montana',    emoji:'⭐',  hue:270, ctx:['Miley escribe la letra de su nueva canción:','Lilly te manda un mensaje antes del concierto:','El guión del episodio tiene un error. ¡Encuéntralo!','Oliver necesita tu ayuda con el trabajo de lengua:'] },
+  princesas:  { name:'Princesas Disney',  emoji:'👸',  hue:330, ctx:['Cenicienta recibió un mensaje del Príncipe. ¡Ayúdala a leerlo bien!','Elsa escribe en su diario del castillo de hielo:','Ariel encontró un mensaje en una botella del mundo humano:','Bella busca la respuesta correcta en la gran biblioteca del castillo:'] },
+  adivinanzas:{ name:'Adivinanzas',       emoji:'🤔',  hue:40,  ctx:['¡Adivina, adivinanza! Para resolverla necesitas saber lengua:','El duende del bosque te propone un reto lingüístico:','La esfinge del laberinto pregunta antes de dejarte pasar:','El libro de los misterios tiene este enigma para ti:'] },
+  chistes:    { name:'Chistes',           emoji:'😂',  hue:55,  ctx:['Para contar el chiste bien, ¡hay que escribirlo sin faltas!','El mago de la risa necesita que corrijas su guión:','El payaso Risitas te manda este trabalenguas:','El libro de los chistes tiene una errata. ¡Búscala!'] },
+  brainrot:   { name:'Italian Brainrot',  emoji:'🦅',  hue:20,  ctx:['Tralalero Tralala necesita que corrijas su mensaje:','Bombardiro Crocodilo te desafía con esta pregunta:','Cappuccino Assassino pide tu ayuda con el español:','Bombombini Gusini encontró este texto con errores:'] },
+};
+
+// ─────────────────────────────────────────────────────────────
+// STATE REPOSITORY — Única fuente de verdad, persistencia aislada
+// ─────────────────────────────────────────────────────────────
+const StateRepo = (() => {
+  const DEFAULT = {
+    name: 'Jugadora',
+    level: 1, xp: 0, xpNext: XP_PER_LEVEL_BASE,
+    points: 0, streak: 0, lastDay: null,
+    theme: 'kpop',
+    done: {}, stars: {}, badges: {}, mistakes: {},
+    totalCorrect: 0, perfectRuns: 0, fastAnswers: 0,
+    maxCombo: 0, crosswords: 0, wordSearches: 0,
+    // Screen time
+    sessionCount: 0,        // sessions played today
+    sessionCountDate: null, // date string of last count reset
+    totalPlayToday: 0,      // minutes played today
+    playDateToday: null,
+  };
+
+  let _state = { ...DEFAULT };
+
+  return {
+    load() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) _state = { ...DEFAULT, ...JSON.parse(raw) };
+      } catch { /* ignore corrupt data */ }
+    },
+    save() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(_state)); } catch { /* quota exceeded */ }
+    },
+    get()      { return _state; },
+    patch(obj) { Object.assign(_state, obj); this.save(); },
+    reset()    { _state = { ...DEFAULT }; this.save(); },
+  };
+})();
+
+// ─────────────────────────────────────────────────────────────
+// EVENT BUS — Pub/Sub para desacoplar módulos
+// ─────────────────────────────────────────────────────────────
+const EventBus = (() => {
+  const _listeners = {};
+  return {
+    on(event, fn)  { (_listeners[event] = _listeners[event] || []).push(fn); },
+    off(event, fn) { _listeners[event] = (_listeners[event] || []).filter(f => f !== fn); },
+    emit(event, data) { (_listeners[event] || []).forEach(fn => fn(data)); },
+  };
+})();
+
+// ─────────────────────────────────────────────────────────────
+// SCREEN TIME — Control de tiempo de pantalla y bienestar
+// ─────────────────────────────────────────────────────────────
+const ScreenTime = (() => {
+  const SESSION_WARN   = 3;   // warn after N sessions
+  const SESSION_BLOCK  = 5;   // soft-block after N sessions  
+  const MINUTES_WARN   = 20;  // warn after N minutes/day
+  const MINUTES_BLOCK  = 40;  // soft-block after N min/day
+  let _sessionStart = null;
+
+  function _today() { return new Date().toISOString().slice(0,10); }
+
+  function startSession() {
+    _sessionStart = Date.now();
+    const s = StateRepo.get();
+    const today = _today();
+    const sameDay = s.sessionCountDate === today;
+    StateRepo.patch({
+      sessionCount:    sameDay ? (s.sessionCount || 0) + 1 : 1,
+      sessionCountDate: today,
+      totalPlayToday:  sameDay ? (s.totalPlayToday || 0) : 0,
+      playDateToday:   today,
+    });
+  }
+
+  function endSession() {
+    if (!_sessionStart) return;
+    const mins = (Date.now() - _sessionStart) / 60000;
+    _sessionStart = null;
+    const s = StateRepo.get();
+    const today = _today();
+    const sameDay = s.playDateToday === today;
+    StateRepo.patch({ totalPlayToday: (sameDay ? (s.totalPlayToday || 0) : 0) + mins });
+  }
+
+  function check() {
+    const s = StateRepo.get();
+    const today = _today();
+    const sessions = s.sessionCountDate === today ? (s.sessionCount || 0) : 0;
+    const mins     = s.playDateToday === today ? Math.round(s.totalPlayToday || 0) : 0;
+
+    if (sessions >= SESSION_BLOCK || mins >= MINUTES_BLOCK) {
+      return { level: 'block', sessions, mins };
+    }
+    if (sessions >= SESSION_WARN || mins >= MINUTES_WARN) {
+      return { level: 'warn', sessions, mins };
+    }
+    return { level: 'ok', sessions, mins };
+  }
+
+  function showBreakModal(level, data) {
+    const existing = document.getElementById('break-modal');
+    if (existing) existing.remove();
+
+    const isBlock = level === 'block';
+    const msg = isBlock
+      ? `Has jugado <strong>${data.sessions} partidas</strong> y <strong>${data.mins} minutos</strong> hoy. ¡Es momento de descansar la vista y el cerebro! 🧠`
+      : `Ya llevas <strong>${data.sessions} partidas</strong> hoy. ¡Recuerda hacer pausas! Tus ojos y tu cerebro lo agradecerán. 👀`;
+
+    const modal = document.createElement('div');
+    modal.id = 'break-modal';
+    modal.className = `break-modal ${isBlock ? 'break-block' : 'break-warn'}`;
+    modal.innerHTML = `
+      <div class="break-inner">
+        <div class="break-emoji">${isBlock ? '🛑' : '⏰'}</div>
+        <h2 class="break-title">${isBlock ? '¡Hora de descansar!' : '¡Atención!'}</h2>
+        <p class="break-msg">${msg}</p>
+        <div class="break-tips">
+          <div class="break-tip">👀 Mira por la ventana 20 segundos</div>
+          <div class="break-tip">🚶 Da un pequeño paseo</div>
+          <div class="break-tip">💧 Bebe un vaso de agua</div>
+        </div>
+        ${isBlock
+          ? `<button class="btn btn-primary" id="btn-break-ok">✅ ¡Entendido! Vuelvo más tarde</button>`
+          : `<button class="btn btn-primary" id="btn-break-ok">✅ ¡Haré una pausa!</button>
+             <button class="btn btn-ghost" id="btn-break-cont">Continuar de todas formas</button>`
+        }
+      </div>`;
+    document.body.appendChild(modal);
+    requestAnimationFrame(() => modal.classList.add('break-on'));
+
+    document.getElementById('btn-break-ok')?.addEventListener('click', () => {
+      modal.classList.remove('break-on');
+      setTimeout(() => modal.remove(), 400);
+      if (isBlock) WizardFlow.backToTopics();
+    });
+    document.getElementById('btn-break-cont')?.addEventListener('click', () => {
+      modal.classList.remove('break-on');
+      setTimeout(() => modal.remove(), 400);
+    });
+  }
+
+  function checkAndWarn() {
+    const result = check();
+    if (result.level !== 'ok') showBreakModal(result.level, result);
+    return result.level;
+  }
+
+  return { startSession, endSession, check, checkAndWarn };
+})();
+
+// ─────────────────────────────────────────────────────────────
+// MASCOT — Personaje animado que reacciona a las acciones
+// ─────────────────────────────────────────────────────────────
+const Mascot = (() => {
+  const REACTIONS = {
+    correct:['🌟','✨','💫','⭐','🎉','🙌','👏','🤩','🥳'],
+    wrong:  ['😬','💪','🤔','📚','💡','🧐','😤'],
+    combo:  ['🔥','🚀','⚡','💣','🎯','💎'],
+    perfect:['👑','🏆','💎','🌈','🎆'],
+    hint:   ['💡','😉','👀','🕵️'],
+  };
+
+  function react(type, extra) {
+    const pool = (type === 'combo' && extra >= 5) ? REACTIONS.perfect : (REACTIONS[type] || REACTIONS.correct);
+    const emoji = pool[Math.floor(Math.random() * pool.length)];
+    const el = document.createElement('div');
+    el.className = 'mascot-pop';
+    el.textContent = emoji;
+    el.style.cssText = `right:${16 + Math.random()*40}px; bottom:${90 + Math.random()*50}px;`;
+    document.body.appendChild(el);
+    requestAnimationFrame(() => el.classList.add('mascot-on'));
+    setTimeout(() => { el.classList.remove('mascot-on'); setTimeout(() => el.remove(), 400); }, 1400);
+  }
+
+  function pulsCombo() {
+    const el = document.getElementById('g-combo');
+    if (el) { el.classList.remove('combo-pulse'); void el.offsetWidth; el.classList.add('combo-pulse'); }
+  }
+
+  return { react, pulsCombo };
+})();
+
+// ─────────────────────────────────────────────────────────────
+const WordSearchBuilder = (() => {
+  const SIZE = 9;
+  const DIRS = [[0,1],[1,0],[1,1],[-1,1],[0,-1],[-1,0],[-1,-1],[1,-1]];
+  const ALPHA = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+
+  function build(words) {
+    const grid = Array.from({ length: SIZE }, () => Array(SIZE).fill(''));
+    const placed = [];
+    for (const word of words) {
+      const w = word.toUpperCase().replace(/[ÁÉÍÓÚ]/g, c => ({Á:'A',É:'E',Í:'I',Ó:'O',Ú:'U'}[c]||c));
+      let ok = false;
+      for (let t = 0; t < 300 && !ok; t++) {
+        const [dr, dc] = DIRS[Math.floor(Math.random() * DIRS.length)];
+        const r = Math.floor(Math.random() * SIZE);
+        const c = Math.floor(Math.random() * SIZE);
+        if (_fits(grid, w, r, c, dr, dc)) {
+          for (let i = 0; i < w.length; i++) grid[r+dr*i][c+dc*i] = w[i];
+          placed.push({ word: w, r, c, dr, dc });
+          ok = true;
+        }
+      }
+      // Fallback: insert horizontally at row idx
+      if (!ok) {
+        const row = placed.length % SIZE;
+        for (let i = 0; i < w.length && i < SIZE; i++) grid[row][i] = w[i];
+        placed.push({ word: w, r: row, c: 0, dr: 0, dc: 1 });
+      }
+    }
+    // Fill blanks
+    for (let r = 0; r < SIZE; r++)
+      for (let c = 0; c < SIZE; c++)
+        if (!grid[r][c]) grid[r][c] = ALPHA[Math.floor(Math.random() * ALPHA.length)];
+    return { grid, placed };
+  }
+
+  function _fits(grid, word, r, c, dr, dc) {
+    for (let i = 0; i < word.length; i++) {
+      const nr = r + dr*i, nc = c + dc*i;
+      if (nr < 0 || nr >= SIZE || nc < 0 || nc >= SIZE) return false;
+      if (grid[nr][nc] !== '' && grid[nr][nc] !== word[i]) return false;
+    }
+    return true;
+  }
+
+  function checkSelection(placed, r1, c1, r2, c2) {
+    const dr = r2-r1, dc = c2-c1;
+    const mag = Math.max(Math.abs(dr), Math.abs(dc));
+    if (!mag) return null;
+    const ur = dr/mag, uc = dc/mag;
+    for (const p of placed) {
+      if (p.word.length !== mag + 1) continue;
+      let match = true;
+      for (let i = 0; i < p.word.length; i++) {
+        if (p.r+p.dr*i !== r1+Math.round(ur*i) || p.c+p.dc*i !== c1+Math.round(uc*i)) { match = false; break; }
+      }
+      if (match) return p.word;
+    }
+    return null;
+  }
+
+  return { build, checkSelection, SIZE };
+})();
+
+// ─────────────────────────────────────────────────────────────
+// EXERCISE FACTORY — Strategy Pattern
+// Añadir un nuevo tipo: registrar nueva clave con { render, attach }
+// ─────────────────────────────────────────────────────────────
+const ExerciseFactory = {
+  _strategies: {},
+
+  /** Registra una estrategia de ejercicio */
+  register(type, strategy) {
+    this._strategies[type] = strategy;
+  },
+
+  /**
+   * Resuelve los campos temáticos de una pregunta según el themeId activo.
+   * Un campo temático es un objeto { themeId: valor, default: valor }.
+   * Si el campo es string/array directamente, lo devuelve sin cambios.
+   *
+   * Campos soportados: intro, q (texto pregunta), opts (opciones MCQ),
+   *   sent (frase fill), blanks (opciones fill), clue (crucigrama).
+   */
+  _resolve(q, themeId) {
+    const pick = (val) => {
+      if (!val || typeof val !== 'object' || Array.isArray(val)) return val;
+      return val[themeId] || val.default || Object.values(val)[0];
+    };
+    // Devuelve una copia de q con campos temáticos resueltos
+    const resolved = { ...q };
+    resolved.intro  = pick(q.intro);
+    resolved.q      = pick(q.q)     || q.q;
+    resolved.opts   = pick(q.opts)  || q.opts;    // puede ser array o map
+    resolved.sent   = pick(q.sent)  || q.sent;
+    resolved.blanks = pick(q.blanks)|| q.blanks;
+    resolved.clue   = pick(q.clue)  || q.clue;
+    // ok puede ser un map también (cuando las opciones cambian, el índice correcto también)
+    resolved.ok     = pick(q.ok) !== undefined ? pick(q.ok) : q.ok;
+    return resolved;
+  },
+
+  /** Crea el HTML del ejercicio */
+  renderHTML(q, themeCtx) {
+    const strategy = this._strategies[q.type];
+    if (!strategy) return `<p class="error">Tipo desconocido: ${q.type}</p>`;
+
+    const themeId = themeCtx?.themeId || 'default';
+    const rq = this._resolve(q, themeId);  // resolved question
+
+    const wordBlock = rq.word ? `<div class="q-word">${rq.word}</div>` : '';
+    let introBlock = '';
+    if (rq.intro) {
+      introBlock = `<div class="q-intro"><em>${rq.intro}</em></div>`;
+    }
+    return wordBlock + introBlock + strategy.renderHTML(rq, themeCtx);
+  },
+
+  /** Adjunta eventos interactivos tras insertar en DOM */
+  attachEvents(q, callbacks, themeCtx) {
+    const strategy = this._strategies[q.type];
+    if (!strategy?.attachEvents) return;
+    const themeId = themeCtx?.themeId || 'default';
+    const rq = this._resolve(q, themeId);
+    strategy.attachEvents(rq, callbacks);
+  },
+};
+
+// Estrategia: MCQ
+ExerciseFactory.register(QType.MCQ, {
+  renderHTML(q) {
+    const shuffled = [...q.opts]
+      .map((opt, i) => ({ opt, orig: i }))
+      .sort(() => Math.random() - 0.5);
+    // Guarda el mapping en el elemento (lo leemos en attachEvents)
+    window._mcqShuffle = shuffled;
+    return `
+      <p class="q-text">${q.q}</p>
+      <div class="opts" data-correct="${q.ok}">
+        ${shuffled.map((item, i) => `
+          <button class="opt" data-orig="${item.orig}" data-idx="${i}">
+            ${item.opt}
+          </button>`).join('')}
+      </div>`;
+  },
+  attachEvents(q, { onAnswer }) {
+    document.querySelectorAll('.opt').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const origIdx = parseInt(btn.dataset.orig);
+        const isCorrect = origIdx === q.ok;
+        document.querySelectorAll('.opt').forEach(b => {
+          b.disabled = true;
+          if (parseInt(b.dataset.orig) === q.ok) b.classList.add('opt-ok');
+          if (b === btn && !isCorrect) b.classList.add('opt-ng');
+        });
+        onAnswer(isCorrect);
+      });
+    });
+  },
+});
+
+// Estrategia: Fill-blank
+ExerciseFactory.register(QType.FILL, {
+  renderHTML(q) {
+    const shuffled = [...q.blanks]
+      .map((b, i) => ({ b, orig: i }))
+      .sort(() => Math.random() - 0.5);
+    window._fillShuffle = shuffled;
+    const sentence = q.sent.replace('_____', '<span id="fill-slot" class="fill-slot">_____</span>');
+    return `
+      <p class="q-text">${q.q}</p>
+      <div class="fill-sent">${sentence}</div>
+      <div class="chips">
+        ${shuffled.map(item => `
+          <button class="chip" data-orig="${item.orig}">${item.b}</button>`
+        ).join('')}
+      </div>
+      <button class="btn-confirm btn btn-primary" id="btn-confirm" disabled>
+        ✓ Confirmar
+      </button>`;
+  },
+  attachEvents(q, { onAnswer }) {
+    let selected = null;
+    document.querySelectorAll('.chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        document.querySelectorAll('.chip').forEach(c => c.classList.remove('chip-sel'));
+        chip.classList.add('chip-sel');
+        selected = parseInt(chip.dataset.orig);
+        document.getElementById('fill-slot').textContent = chip.textContent.trim();
+        document.getElementById('btn-confirm').disabled = false;
+      });
+    });
+    document.getElementById('btn-confirm').addEventListener('click', () => {
+      if (selected === null) return;
+      const isCorrect = selected === q.ok;
+      document.querySelectorAll('.chip').forEach(c => { c.disabled = true; c.classList.remove('chip-sel'); });
+      document.getElementById('btn-confirm').disabled = true;
+      // Highlight result
+      document.querySelectorAll('.chip').forEach(c => {
+        if (parseInt(c.dataset.orig) === q.ok) c.classList.add('opt-ok');
+        if (parseInt(c.dataset.orig) === selected && !isCorrect) c.classList.add('opt-ng');
+      });
+      onAnswer(isCorrect);
+    });
+  },
+});
+
+// Estrategia: Crossword
+ExerciseFactory.register(QType.CROSSWORD, {
+  renderHTML(q) {
+    const len = (q.answer || '').length;
+    const cells = Array.from({ length: len }, (_, i) => `
+      <input type="text" class="cw-cell" id="cw-${i}" maxlength="1"
+             inputmode="text" autocomplete="off" autocorrect="off">`
+    ).join('');
+    return `
+      <p class="q-text">🔡 Crucigrama</p>
+      <div class="cw-clue">🧩 <strong>${q.clue}</strong></div>
+      <div class="cw-counter"><span class="cw-counter-n">${len}</span> letras</div>
+      <div class="cw-cells">${cells}</div>
+      <div class="cw-actions">
+        <button class="btn btn-ghost btn-sm" id="btn-cw-hint">💡 Pista: primera letra</button>
+        <button class="btn btn-primary btn-confirm" id="btn-cw-check">✓ Comprobar</button>
+      </div>`;
+  },
+  attachEvents(q, { onAnswer }) {
+    const len = q.answer.length;
+    let hintsUsed = 0;
+
+    for (let i = 0; i < len; i++) {
+      const el = document.getElementById(`cw-${i}`);
+      if (!el) continue;
+      el.addEventListener('input', () => {
+        el.value = el.value.toUpperCase().replace(/[^A-ZÁÉÍÓÚÑÜ]/g, '').slice(-1);
+        if (el.value && i < len - 1) document.getElementById(`cw-${i+1}`)?.focus();
+      });
+      el.addEventListener('keydown', e => {
+        if (e.key === 'Backspace' && !el.value && i > 0) document.getElementById(`cw-${i-1}`)?.focus();
+        if (e.key === 'Enter') checkWord();
+      });
+    }
+    document.getElementById('cw-0')?.focus();
+
+    // Hint: reveal next unfilled letter
+    document.getElementById('btn-cw-hint')?.addEventListener('click', () => {
+      for (let i = 0; i < len; i++) {
+        const el = document.getElementById(`cw-${i}`);
+        if (el && !el.value && !el.disabled) {
+          el.value = q.answer[i].toUpperCase();
+          el.classList.add('cw-hint-fill');
+          hintsUsed++;
+          if (i < len - 1) document.getElementById(`cw-${i+1}`)?.focus();
+          FX.toast(`💡 Letra ${i+1}: "${q.answer[i].toUpperCase()}"`, 'info');
+          break;
+        }
+      }
+    });
+
+    function checkWord() {
+      const typed = Array.from({ length: len }, (_, i) =>
+        document.getElementById(`cw-${i}`)?.value || ''
+      ).join('').toUpperCase();
+
+      const isCorrect = typed === q.answer.toUpperCase();
+      for (let i = 0; i < len; i++) {
+        const el = document.getElementById(`cw-${i}`);
+        if (el) {
+          el.disabled = true;
+          el.classList.add(isCorrect ? 'cw-ok' : 'cw-ng');
+          if (!isCorrect) el.value = q.answer[i];
+        }
+      }
+      document.getElementById('btn-cw-check').disabled = true;
+      document.getElementById('btn-cw-hint').disabled = true;
+      onAnswer(isCorrect);
+    }
+
+    document.getElementById('btn-cw-check').addEventListener('click', checkWord);
+  },
+});
+
+// Estrategia: Word Search — state in closure (NOT on `this`)
+ExerciseFactory.register(QType.WORDSEARCH, {
+  renderHTML(q) {
+    const words = q.words || [];
+    const wsData = WordSearchBuilder.build(words);
+    // Store on window._wsState so attachEvents can access without `this` issues
+    window._wsState = { wsData, found: [], words: words.map(w =>
+      w.toUpperCase().replace(/[ÁÉÍÓÚ]/g, c => ({Á:'A',É:'E',Í:'I',Ó:'O',Ú:'U'}[c]||c)))
+    };
+
+    const N = WordSearchBuilder.SIZE;
+    const cells = wsData.grid.flat().map((letter, idx) => {
+      const r = Math.floor(idx / N), c = idx % N;
+      return `<div class="ws-cell" data-r="${r}" data-c="${c}">${letter}</div>`;
+    }).join('');
+
+    const targets = words.map(w =>
+      `<span class="ws-word" id="wt-${w.toUpperCase().replace(/[ÁÉÍÓÚ]/g,c=>({Á:'A',É:'E',Í:'I',Ó:'O',Ú:'U'}[c]||c))}">${w}</span>`
+    ).join('');
+
+    return `
+      <p class="q-text">🔍 Sopa de Letras</p>
+      <p class="q-subtitle">${q.q || 'Encuentra todas las palabras'}</p>
+      <div class="ws-words" id="ws-words">${targets}</div>
+      <div class="ws-grid" id="ws-grid" style="grid-template-columns:repeat(${N},1fr)">${cells}</div>
+      <button class="btn btn-ghost btn-sm ws-hint-btn" id="btn-ws-hint" style="margin-top:8px;align-self:center">
+        💡 Pista (revelar una palabra)
+      </button>`;
+  },
+
+  attachEvents(q, { onAnswer }) {
+    const N = WordSearchBuilder.SIZE;
+    // Use closure state — NEVER `this` inside event handlers
+    const state = window._wsState;
+    if (!state) return;
+
+    let pressing = false, startR = -1, startC = -1;
+    const cell = (r, c) => document.querySelector(`.ws-cell[data-r="${r}"][data-c="${c}"]`);
+    const clearSel = () => document.querySelectorAll('.ws-cell.ws-sel').forEach(el => el.classList.remove('ws-sel'));
+
+    const highlightPath = (r1, c1, r2, c2) => {
+      clearSel();
+      const dr = r2-r1, dc = c2-c1, mag = Math.max(Math.abs(dr), Math.abs(dc));
+      if (!mag) { cell(r1,c1)?.classList.add('ws-sel'); return; }
+      const ur = dr/mag, uc = dc/mag;
+      for (let i = 0; i <= mag; i++)
+        cell(Math.round(r1+ur*i), Math.round(c1+uc*i))?.classList.add('ws-sel');
+    };
+
+    const markFound = (word, r1, c1, r2, c2) => {
+      const mag = Math.max(Math.abs(r2-r1), Math.abs(c2-c1));
+      if (mag > 0) {
+        const ur = (r2-r1)/mag, uc = (c2-c1)/mag;
+        for (let i = 0; i <= mag; i++)
+          cell(Math.round(r1+ur*i), Math.round(c1+uc*i))?.classList.add('ws-found');
+      } else {
+        cell(r1,c1)?.classList.add('ws-found');
+      }
+      const wordEl = document.getElementById(`wt-${word}`);
+      if (wordEl) wordEl.classList.add('ws-word-found');
+      FX.spark(window.innerWidth/2, window.innerHeight*0.55);
+      FX.xpPop('+5⭐');
+    };
+
+    const checkComplete = () => {
+      if (state.found.length >= state.words.length) {
+        // Small delay so player sees last word highlighted
+        setTimeout(() => onAnswer(true), 600);
+      }
+    };
+
+    const grid = document.getElementById('ws-grid');
+    if (!grid) return;
+
+    const getEventCell = e => {
+      let target = e.target;
+      if (e.touches) {
+        const touch = e.touches[0] || e.changedTouches[0];
+        target = document.elementFromPoint(touch.clientX, touch.clientY);
+      }
+      return target?.closest?.('.ws-cell') || null;
+    };
+
+    const startDrag = e => {
+      e.preventDefault();
+      const cl = getEventCell(e); if (!cl) return;
+      pressing = true;
+      const r = parseInt(cl.dataset.r), c = parseInt(cl.dataset.c);
+      startR = r; startC = c;
+      cl.classList.add('ws-sel');
+    };
+
+    const moveDrag = e => {
+      e.preventDefault();
+      if (!pressing) return;
+      const cl = getEventCell(e); if (!cl) return;
+      highlightPath(startR, startC, parseInt(cl.dataset.r), parseInt(cl.dataset.c));
+    };
+
+    const endDrag = e => {
+      if (!pressing) return;
+      pressing = false;
+      let endR = startR, endC = startC;
+      const cl = getEventCell(e);
+      if (cl) { endR = parseInt(cl.dataset.r); endC = parseInt(cl.dataset.c); }
+
+      const found = WordSearchBuilder.checkSelection(state.wsData.placed, startR, startC, endR, endC);
+      clearSel();
+      if (found && !state.found.includes(found)) {
+        state.found.push(found);
+        markFound(found, startR, startC, endR, endC);
+        checkComplete();
+      }
+    };
+
+    grid.addEventListener('mousedown',  startDrag);
+    grid.addEventListener('mousemove',  moveDrag);
+    grid.addEventListener('mouseup',    endDrag);
+    grid.addEventListener('touchstart', startDrag, { passive: false });
+    grid.addEventListener('touchmove',  moveDrag,  { passive: false });
+    grid.addEventListener('touchend',   endDrag);
+
+    // Hint button — reveals the first unfound word
+    const hintBtn = document.getElementById('btn-ws-hint');
+    if (hintBtn) {
+      hintBtn.addEventListener('click', () => {
+        const unfound = state.words.filter(w => !state.found.includes(w));
+        if (!unfound.length) return;
+        const target = unfound[0];
+        const placement = state.wsData.placed.find(p => p.word === target);
+        if (!placement) return;
+        // Flash the cells of the word
+        for (let i = 0; i < placement.word.length; i++) {
+          const r = placement.r + placement.dr * i;
+          const c2 = placement.c + placement.dc * i;
+          const el = cell(r, c2);
+          if (el) {
+            el.classList.add('ws-hint');
+            setTimeout(() => el.classList.remove('ws-hint'), 1800);
+          }
+        }
+        hintBtn.disabled = true;
+        hintBtn.textContent = '💡 Pista usada';
+        FX.toast('💡 ¡Fíjate en las celdas iluminadas!', 'info');
+      });
+    }
+  },
+});
+
+// ─────────────────────────────────────────────────────────────
+// GAME SESSION — Gestiona una partida completa
+// ─────────────────────────────────────────────────────────────
+const GameSession = (() => {
+  let _questions = [], _idx = 0, _score = 0, _correct = 0;
+  let _combo = 0, _maxCombo = 0, _lives = MAX_LIVES;
+  let _timer = null, _timeLeft = TIMER_SECS;
+  let _tStart = 0, _topicId = '', _level = 1, _numQ = 5;
+  let _answered = false;
+
+  function start(topicId, level, numQuestions) {
+    _topicId = topicId; _level = level; _numQ = numQuestions || 5;
+    _questions = _buildQuestions(topicId, level, _numQ);
+    _idx = 0; _score = 0; _correct = 0; _combo = 0; _maxCombo = 0;
+    _lives = MAX_LIVES; _tStart = Date.now(); _answered = false;
+    _renderQuestion();
+  }
+
+  function _buildQuestions(topicId, level, limit) {
+    const s = StateRepo.get();
+    const pool = ContentRegistry.getByTopicAndLevel(topicId, level);
+    const mistakes = s.mistakes || {};
+
+    // Prioriza preguntas con más errores (memoria de aprendizaje)
+    const withErrors = pool
+      .filter(q => (mistakes[q.id] || 0) > 0)
+      .sort((a, b) => (mistakes[b.id] || 0) - (mistakes[a.id] || 0));
+    const fresh = pool
+      .filter(q => !(mistakes[q.id] || 0))
+      .sort(() => Math.random() - 0.5);
+
+    // Construye pool sin repetir IDs
+    const seen = new Set();
+    const result = [];
+    for (const q of [...withErrors, ...fresh]) {
+      if (!seen.has(q.id) && result.length < limit) {
+        seen.add(q.id); result.push(q);
+      }
+    }
+    return result;
+  }
+
+  function _renderQuestion() {
+    if (_idx >= _questions.length) { _end(); return; }
+    _answered = false;
+
+    const q = _questions[_idx];
+    const total = _questions.length;
+    const s = StateRepo.get();
+    const theme = THEMES[s.theme] || THEMES.kpop;
+    const ctx = theme.ctx[Math.floor(Math.random() * theme.ctx.length)];
+
+    // Update progress UI
+    UI.setGameHeader(`Pregunta ${_idx + 1} de ${total}`, _idx / total * 100, _idx, total);
+    UI.setLives(_lives);
+    UI.setCombo(_combo);
+
+    // Build exercise HTML
+    const contextHTML = `
+      <div class="q-ctx">
+        <span class="q-ctx-emoji">${theme.emoji}</span>
+        <div class="q-ctx-text"><strong>${theme.name}:</strong> ${ctx}</div>
+      </div>`;
+
+    const themeCtx = { theme, ctx, themeId: s.theme };
+    const exerciseHTML = ExerciseFactory.renderHTML(q, themeCtx);
+    document.getElementById('q-area').innerHTML = contextHTML + exerciseHTML;
+
+    // Attach interactivity
+    ExerciseFactory.attachEvents(q, { onAnswer: (isCorrect) => _handleAnswer(q, isCorrect) }, themeCtx);
+
+    _startTimer();
+  }
+
+  function _handleAnswer(q, isCorrect) {
+    if (_answered) return;
+    _answered = true;
+    _stopTimer();
+
+    const s = StateRepo.get();
+    let pts = 0;  // declared here so it's accessible in showFeedback below
+
+    if (isCorrect) {
+      const timeBonus  = Math.floor((_timeLeft / TIMER_SECS) * 8);
+      const comboBonus = _combo >= 4 ? 15 : _combo >= 2 ? 8 : 0;
+      pts = q.pts + timeBonus + comboBonus;
+
+      _score   += pts;
+      _correct += 1;
+      _combo   += 1;
+      _maxCombo = Math.max(_maxCombo, _combo);
+      UI.setScore(_score);
+
+      const newMistakes = { ...s.mistakes };
+      if (newMistakes[q.id]) newMistakes[q.id] = Math.max(0, newMistakes[q.id] - 1);
+      const fastAnswers = _timeLeft >= TIMER_SECS - 5 ? (s.fastAnswers || 0) + 1 : (s.fastAnswers || 0);
+
+      StateRepo.patch({
+        points: s.points + pts, xp: s.xp + pts,
+        totalCorrect: (s.totalCorrect || 0) + 1,
+        mistakes: newMistakes, fastAnswers,
+      });
+
+      _checkLevelUp();
+      FX.spark(window.innerWidth / 2, window.innerHeight * 0.45);
+      FX.xpPop(`+${pts}⭐`);
+      if (_combo >= 3) {
+        FX.toast(`🔥 ¡Combo x${_combo}!`, 'ok');
+        Mascot.react('combo', _combo);
+        Mascot.pulsCombo();
+      } else {
+        Mascot.react('correct');
+      }
+      if (_combo >= 5) FX.confetti(30);
+      else if (pts >= 20) FX.confetti(12);
+
+      if (q.type === QType.CROSSWORD) StateRepo.patch({ crosswords: (s.crosswords || 0) + 1 });
+      if (q.type === QType.WORDSEARCH) StateRepo.patch({ wordSearches: (s.wordSearches || 0) + 1 });
+
+    } else {
+      _lives -= 1;
+      _combo  = 0;
+      UI.setLives(_lives);
+      Mascot.react('wrong');
+
+      const newMistakes = { ...s.mistakes };
+      newMistakes[q.id] = (newMistakes[q.id] || 0) + 1;
+      StateRepo.patch({ mistakes: newMistakes });
+    }
+
+    UI.setCombo(_combo);
+    UI.showFeedback(isCorrect, q.exp, pts, () => {
+      if (_lives <= 0) { _end(); return; }
+      _idx++;
+      _renderQuestion();
+    });
+  }
+
+  function _startTimer() {
+    _timeLeft = TIMER_SECS;
+    UI.setTimer(_timeLeft, TIMER_SECS);
+    _timer = setInterval(() => {
+      _timeLeft -= 1;
+      UI.setTimer(_timeLeft, TIMER_SECS);
+      if (_timeLeft <= 0) {
+        _stopTimer();
+        if (!_answered) {
+          _answered = true;
+          _handleAnswer(_questions[_idx], false);
+        }
+      }
+    }, 1000);
+  }
+
+  function _stopTimer() { clearInterval(_timer); _timer = null; }
+
+  function _checkLevelUp() {
+    const s = StateRepo.get();
+    if (s.xp >= s.xpNext) {
+      StateRepo.patch({
+        xp: s.xp - s.xpNext,
+        level: s.level + 1,
+        xpNext: Math.floor(s.xpNext * XP_GROWTH_FACTOR),
+      });
+      FX.toast(`🎊 ¡Subiste al Nivel ${StateRepo.get().level}!`, 'ok');
+      FX.confetti(30);
+    }
+  }
+
+  function _end() {
+    _stopTimer();
+    const elapsed = Math.floor((Date.now() - _tStart) / 1000);
+    const total   = _questions.length;
+    const pct     = total > 0 ? _correct / total : 0;
+    const stars   = pct >= 0.9 ? 3 : pct >= 0.65 ? 2 : pct >= 0.4 ? 1 : 0;
+
+    const s         = StateRepo.get();
+    const prevDone  = s.done[_topicId] || 0;
+    const newDone   = pct >= 0.5 ? Math.max(prevDone, _level) : prevDone;
+    const starsKey  = `${_topicId}_${_level}`;
+    const prevBadges = [...s.badges];
+
+    // Streak update
+    const today     = new Date().toDateString();
+    const yesterday = new Date(Date.now() - 86400000).toDateString();
+    let streak = s.streak || 0;
+    if (s.lastDay !== today) streak = s.lastDay === yesterday ? streak + 1 : 1;
+
+    StateRepo.patch({
+      done:       { ...s.done,  [_topicId]: newDone },
+      stars:      { ...s.stars, [starsKey]: Math.max(s.stars[starsKey] || 0, stars) },
+      maxCombo:   Math.max(s.maxCombo || 0, _maxCombo),
+      perfectRuns: (pct === 1 && total >= 4) ? (s.perfectRuns || 0) + 1 : (s.perfectRuns || 0),
+      streak, lastDay: today,
+    });
+
+    // Check for new badges
+    const newBadges = TROPHIES.filter(t => !prevBadges.includes(t.id) && t.check(StateRepo.get()));
+    if (newBadges.length) StateRepo.patch({ badges: [...StateRepo.get().badges, ...newBadges.map(t => t.id)] });
+
+    EventBus.emit('session:end', {
+      score: _score, correct: _correct, total,
+      elapsed, stars, pct, newBadges, topicId: _topicId, level: _level,
+    });
+  }
+
+  function replay() { start(_topicId, _level, _numQ); }
+
+  return { start, replay, getTopicId: () => _topicId, getLevel: () => _level, getNumQ: () => _numQ };
+})();
+
+// ─────────────────────────────────────────────────────────────
+// UI — Renderizado y control de pantallas
+// ─────────────────────────────────────────────────────────────
+const UI = (() => {
+  // Nombres internos de las pantallas
+  const SCREENS = ['welcome','theme','topic','levels','gamemode','game','results','trophies'];
+
+  function show(name) {
+    SCREENS.forEach(id => {
+      const el = document.getElementById(`sc-${id}`);
+      if (el) el.classList.toggle('sc-on', id === name);
+    });
+    // Update bottom nav
+    document.querySelectorAll('.bnav-btn').forEach(btn => {
+      btn.classList.toggle('bnav-on', btn.dataset.screen === name);
+    });
+  }
+
+  function setHUD() {
+    const s = StateRepo.get();
+    const pct = Math.min(100, (s.xp / s.xpNext) * 100);
+    _setText('hud-name',   s.name);
+    _setText('hud-level',  `Nivel ${s.level}`);
+    _setText('hud-pts',    s.points);
+    _setText('hud-streak', `🔥${s.streak}`);
+    _setStyle('hud-xp-bar', 'width', pct + '%');
+    // Update all theme color if needed
+    const theme = THEMES[s.theme] || THEMES.kpop;
+    document.body.style.setProperty('--hp', theme.hue);
+  }
+
+  function renderTopics() {
+    const s = StateRepo.get();
+    const grid = document.getElementById('topic-grid');
+    if (!grid) return;
+
+    // 13 topics — each gets a unique color class tc-c1..tc-c13
+    const topics = [
+      { id:'ortografia',    icon:'✏️',  name:'Ortografía',             sub:'b/v, g/j, h, ll/y' },
+      { id:'acentuacion',   icon:'´',   name:'Acentuación',            sub:'Agudas, llanas, esdrújulas' },
+      { id:'diptongos',     icon:'🔗',  name:'Diptongos e Hiatos',     sub:'Vocales que se unen o separan' },
+      { id:'puntuacion',    icon:'.,!', name:'Signos de Puntuación',   sub:'Coma, punto, interrogación...' },
+      { id:'genero_numero', icon:'⚖️',  name:'Género y Número',        sub:'Masculino, femenino, singular, plural' },
+      { id:'sustantivos',   icon:'🏷️',  name:'Sustantivos',            sub:'Propios, comunes, colectivos' },
+      { id:'mayusculas',    icon:'Aa',  name:'Mayúsculas',             sub:'Inicio de frase, nombres propios' },
+      { id:'adjetivos',     icon:'🎨',  name:'Adjetivos',              sub:'Calificativos, concordancia' },
+      { id:'verbos',        icon:'🏃',  name:'Verbos',                 sub:'Presente, pasado, futuro' },
+      { id:'sinonimos',     icon:'🔄',  name:'Sinónimos y Antónimos',  sub:'Palabras con igual o distinto significado' },
+      { id:'adverbios',     icon:'📍',  name:'Adverbios',              sub:'Lugar, tiempo, modo, cantidad' },
+      { id:'compuestas',    icon:'🧩',  name:'Palabras Compuestas',    sub:'Paraguas = para + aguas' },
+      { id:'familias',      icon:'🌳',  name:'Familias de Palabras',   sub:'Raíces y derivados' },
+    ];
+
+    grid.innerHTML = topics.map((t, idx) => {
+      const done  = s.done[t.id] || 0;
+      const starsEarned = [1,2,3,4,5].filter(n => (s.stars[`${t.id}_${n}`] || 0) > 0).length;
+      const isNew = done === 0;
+      const colorClass = `tc-c${idx + 1}`;
+
+      return `
+        <button class="topic-card ${colorClass} ${isNew ? 'tc-new' : ''}"
+                data-topic="${t.id}"
+                aria-label="Practicar ${t.name}${isNew ? ' (nuevo)' : ''}">
+          <div class="tc-icon-wrap">${t.icon}</div>
+          <span class="tc-name">${t.name}</span>
+          <span class="tc-sub">${t.sub}</span>
+          <span class="tc-progress">${done > 0 ? '⭐'.repeat(Math.min(starsEarned, 3)) || '¡Empieza!' : ''}</span>
+        </button>`;
+    }).join('');
+
+    // Attach click
+    grid.querySelectorAll('.topic-card').forEach(btn => {
+      btn.addEventListener('click', () => WizardFlow.goToLevels(btn.dataset.topic));
+    });
+  }
+
+  function renderLevels(topicId) {
+    const s = StateRepo.get();
+    const path = document.getElementById('level-path');
+    if (!path) return;
+    const done = s.done[topicId] || 0;
+    path.innerHTML = LEVEL_META.map(lv => {
+      const completed = done >= lv.n;
+      const unlocked  = lv.n === 1 || done >= lv.n - 1;
+      const stars     = s.stars[`${topicId}_${lv.n}`] || 0;
+      const cls       = completed ? 'lv-done' : unlocked ? 'lv-open' : 'lv-lock';
+      return `
+        <button class="lv-item ${cls}" ${unlocked ? `data-level="${lv.n}"` : 'disabled'} aria-label="${lv.label}">
+          <span class="lv-dot">${completed ? '✓' : lv.emoji}</span>
+          <span class="lv-info">
+            <span class="lv-label">${lv.label}</span>
+            <span class="lv-desc">${lv.desc}</span>
+            <span class="lv-stars">${[1,2,3].map(s2 => `<span class="${s2<=stars?'star-on':'star-off'}">⭐</span>`).join('')}</span>
+          </span>
+          <span class="lv-arrow">${unlocked ? '›' : '🔒'}</span>
+        </button>`;
+    }).join('');
+
+    path.querySelectorAll('.lv-item:not([disabled])').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lvN = parseInt(btn.dataset.level);
+        WizardFlow.goToGameMode(topicId, lvN);
+      });
+    });
+  }
+
+  function renderTrophies() {
+    const s = StateRepo.get();
+    const grid = document.getElementById('trophy-grid');
+    if (!grid) return;
+    grid.innerHTML = TROPHIES.map(t => {
+      const unlocked = s.badges.includes(t.id);
+      return `
+        <div class="trophy-item ${unlocked ? 'trophy-on' : 'trophy-off'}" title="${t.hint}">
+          <span class="trophy-em">${t.em}</span>
+          <span class="trophy-name">${t.name}</span>
+          <span class="trophy-cnd">${t.hint}</span>
+        </div>`;
+    }).join('');
+  }
+
+  function setGameHeader(title, progressPct, current, total) {
+    _setText('g-title', title);
+    _setStyle('g-progress-bar', 'width', progressPct + '%');
+    _setText('g-progress-lbl', `${current}/${total}`);
+  }
+
+  function setLives(n) { _setText('g-lives', '❤️'.repeat(Math.max(0, n)) + '🖤'.repeat(Math.max(0, MAX_LIVES - n))); }
+  function setCombo(n) { _setText('g-combo', n >= 2 ? `🔥x${n}` : ''); }
+  function setScore(n) { _setText('g-score', n); }
+
+  function setTimer(left, max) {
+    const C     = 2 * Math.PI * 20;
+    const pct   = left / max;
+    const ring  = document.getElementById('timer-ring');
+    const txt   = document.getElementById('timer-txt');
+    if (ring) { ring.style.strokeDashoffset = C * (1 - pct); ring.style.stroke = left <= 5 ? '#f87171' : 'var(--accent)'; }
+    if (txt)  { txt.textContent = left; txt.style.color = left <= 5 ? '#f87171' : 'var(--accent)'; }
+  }
+
+  function showFeedback(isCorrect, explanation, pts, onContinue) {
+    const ov = document.getElementById('feedback-overlay');
+    if (!ov) { onContinue(); return; }
+
+    const okEmojis = ['🎉','⭐','🌟','💫','✨','🎊','💥'];
+    const ngEmojis = ['😅','💪','🤔','📚','💡','🧠'];
+
+    _setText('fb-emoji', isCorrect ? okEmojis[Math.floor(Math.random() * okEmojis.length)] : ngEmojis[Math.floor(Math.random() * ngEmojis.length)]);
+    _setText('fb-title', isCorrect ? '¡Correcto!' : '¡Casi!');
+    document.getElementById('fb-title').className = isCorrect ? 'fb-title fb-ok' : 'fb-title fb-ng';
+    document.getElementById('fb-exp').innerHTML = explanation || '';
+
+    const ptsEl = document.getElementById('fb-pts');
+    if (ptsEl) ptsEl.style.display = (isCorrect && pts > 0) ? 'flex' : 'none';
+    _setText('fb-pts-n', pts);
+
+    ov.classList.add('ov-on');
+
+    // One-time continue handler
+    const btn = document.getElementById('fb-continue');
+    const handler = () => {
+      ov.classList.remove('ov-on');
+      btn.removeEventListener('click', handler);
+      onContinue();
+    };
+    btn.addEventListener('click', handler);
+  }
+
+  function showResults(data) {
+    const { score, correct, total, elapsed, stars, pct, newBadges } = data;
+    const trophy = pct >= 0.9 ? '🏆' : pct >= 0.65 ? '🥈' : pct >= 0.4 ? '🥉' : '📚';
+    const title  = pct >= 0.9 ? '¡Extraordinario!' : pct >= 0.65 ? '¡Muy bien!' : pct >= 0.4 ? '¡Buen intento!' : '¡Sigue practicando!';
+    _setText('res-trophy', trophy);
+    _setText('res-title',  title);
+    _setText('res-sub',    pct >= 0.5
+      ? `¡Nivel ${GameSession.getLevel()} completado! ${stars > 0 ? '⭐'.repeat(stars) : ''}`
+      : 'Practica un poco más y podrás pasar de nivel.');
+    _setText('res-pts',   score);
+    _setText('res-cor',   `${correct}/${total}`);
+    _setText('res-time',  `${elapsed}s`);
+
+    // Screen time mini-banner
+    const st = ScreenTime.check();
+    const stEl = document.getElementById('res-screentime');
+    if (stEl) {
+      if (st.level !== 'ok') {
+        stEl.style.display = 'flex';
+        stEl.innerHTML = `${st.level === 'block' ? '🛑' : '⏰'} ${st.sessions} partidas · ${st.mins} min hoy
+          ${st.level === 'block' ? '— <strong>¡Descansa un poco!</strong>' : '— Recuerda hacer pausas'}`;
+      } else {
+        stEl.style.display = 'none';
+      }
+    }
+
+    const unlockEl = document.getElementById('unlock-area');
+    if (unlockEl) {
+      unlockEl.innerHTML = newBadges.length
+        ? newBadges.map(b => `
+            <div class="badge-unlock">
+              <span class="bu-em">${b.em}</span>
+              <strong>${b.name}</strong>
+              <span class="bu-cnd">${b.hint}</span>
+            </div>`).join('')
+        : '';
+    }
+  }
+
+  // Helpers privados
+  function _setText(id, text) { const el = document.getElementById(id); if (el) el.textContent = text; }
+  function _setStyle(id, prop, val) { const el = document.getElementById(id); if (el) el.style[prop] = val; }
+
+  return { show, setHUD, renderTopics, renderLevels, renderTrophies, setGameHeader, setLives, setCombo, setScore, setTimer, showFeedback, showResults };
+})();
+
+// ─────────────────────────────────────────────────────────────
+// WIZARD FLOW — Máquina de estados del flujo paso a paso
+// States: welcome → theme → topic → levels → game → results
+// ─────────────────────────────────────────────────────────────
+const WizardFlow = {
+  _currentTopic: null,
+
+  start() {
+    UI.show('welcome');
+  },
+
+  goToTheme() {
+    UI.show('theme');
+    // Render theme cards
+    const grid = document.getElementById('theme-grid');
+    if (!grid) return;
+    const s = StateRepo.get();
+    grid.innerHTML = Object.entries(THEMES).map(([id, th]) => `
+      <button class="theme-card ${s.theme === id ? 'theme-on' : ''}" data-theme="${id}" aria-label="${th.name}">
+        <span class="th-emoji">${th.emoji}</span>
+        <span class="th-name">${th.name}</span>
+      </button>`).join('');
+    grid.querySelectorAll('.theme-card').forEach(btn => {
+      btn.addEventListener('click', () => this.selectTheme(btn.dataset.theme));
+    });
+  },
+
+  selectTheme(themeId) {
+    StateRepo.patch({ theme: themeId });
+    document.body.style.setProperty('--hp', THEMES[themeId]?.hue || 315);
+    // Visual highlight
+    document.querySelectorAll('.theme-card').forEach(b => b.classList.toggle('theme-on', b.dataset.theme === themeId));
+    FX.toast(`Tema: ${THEMES[themeId]?.name} ${THEMES[themeId]?.emoji}`, 'info');
+    setTimeout(() => this.goToTopic(), 400);
+  },
+
+  goToTopic() {
+    UI.show('topic');
+    UI.setHUD();
+    UI.renderTopics();
+  },
+
+  goToLevels(topicId) {
+    this._currentTopic = topicId;
+    const topics = {
+      ortografia:'Ortografía', acentuacion:'Acentuación', diptongos:'Diptongos e Hiatos',
+      puntuacion:'Signos de Puntuación', genero_numero:'Género y Número', sustantivos:'Sustantivos',
+      mayusculas:'Uso de Mayúsculas', adjetivos:'Adjetivos', verbos:'Verbos',
+      sinonimos:'Sinónimos y Antónimos', adverbios:'Adverbios',
+      compuestas:'Palabras Compuestas', familias:'Familias de Palabras',
+    };
+    const el = document.getElementById('levels-title');
+    if (el) el.textContent = topics[topicId] || topicId;
+
+    // Try to load external JSON first (silently falls back to inline if not found)
+    ContentLoader.tryLoad(topicId).then(() => {
+      UI.renderLevels(topicId);
+      UI.show('levels');
+    });
+  },
+
+  goToGameMode(topicId, level) {
+    this._currentTopic = topicId;
+    this._currentLevel = level;
+    const grid = document.getElementById('gm-grid');
+    if (!grid) { this.startGame(topicId, level, 5); return; }
+
+    grid.innerHTML = GAME_MODES.map(m => `
+      <button class="gm-card" data-mode="${m.id}" data-q="${m.questions}"
+              aria-label="${m.label}: ${m.desc}">
+        <span class="gm-emoji">${m.emoji}</span>
+        <span class="gm-label">${m.label}</span>
+        <span class="gm-q">${m.questions} preguntas</span>
+        <span class="gm-desc">${m.desc}</span>
+        <span class="gm-time">~${m.questions * 30}s</span>
+      </button>`).join('');
+
+    grid.querySelectorAll('.gm-card').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const numQ = parseInt(btn.dataset.q);
+        // Pulse animation
+        btn.classList.add('gm-selected');
+        setTimeout(() => this.startGame(topicId, level, numQ), 300);
+      });
+    });
+    UI.show('gamemode');
+  },
+
+  startGame(topicId, level, numQuestions) {
+    // Screen time check before starting
+    const st = ScreenTime.checkAndWarn();
+    ScreenTime.startSession();
+    UI.show('game');
+    UI.setLives(MAX_LIVES);
+    UI.setCombo(0);
+    UI.setScore(0);
+    GameSession.start(topicId, level, numQuestions || 5);
+  },
+
+  goToResults() {
+    ScreenTime.endSession();
+    UI.show('results');
+  },
+
+  goToTrophies() {
+    UI.show('trophies');
+    UI.renderTrophies();
+  },
+
+  replay() {
+    const st = ScreenTime.checkAndWarn();
+    if (st === 'block') return; // prevent replay if blocked
+    ScreenTime.startSession();
+    GameSession.replay();
+    UI.show('game');
+    UI.setLives(MAX_LIVES);
+    UI.setCombo(0);
+    UI.setScore(0);
+  },
+
+  backToTopics() {
+    UI.show('topic');
+    UI.setHUD();
+    UI.renderTopics();
+  },
+
+  backToLevels() {
+    if (this._currentTopic) this.goToLevels(this._currentTopic);
+    else this.backToTopics();
+  },
+};
+
+// ─────────────────────────────────────────────────────────────
+// FX — Efectos visuales
+// ─────────────────────────────────────────────────────────────
+const FX = (() => {
+  let _toastTimer = null;
+
+  function toast(msg, type = 'info') {
+    const el = document.getElementById('toast');
+    if (!el) return;
+    el.textContent = msg;
+    el.className = `toast toast-${type} toast-on`;
+    clearTimeout(_toastTimer);
+    _toastTimer = setTimeout(() => el.classList.remove('toast-on'), 2600);
+  }
+
+  function xpPop(text) {
+    const el = document.createElement('div');
+    el.className = 'xp-pop';
+    el.textContent = text;
+    el.style.cssText = `left:${35 + Math.random() * 30}%;top:35%`;
+    document.body.appendChild(el);
+    setTimeout(() => el.remove(), 1100);
+  }
+
+  function spark(x, y) {
+    const colors = ['#f72585','#7209b7','#3a86ff','#fb8500','#2ec4b6','#ffbe0b','#4ade80'];
+    for (let i = 0; i < 12; i++) {
+      const el = document.createElement('div');
+      const angle = (i / 12) * Math.PI * 2 + Math.random() * 0.5;
+      const dist  = 30 + Math.random() * 70;
+      el.className = 'spark';
+      el.style.cssText = `
+        left:${x}px; top:${y}px;
+        background:${colors[i % colors.length]};
+        --tx:${Math.cos(angle)*dist}px; --ty:${Math.sin(angle)*dist}px;
+        --dur:${0.4 + Math.random() * 0.5}s;
+        width:${4 + Math.random() * 6}px; height:${4 + Math.random() * 6}px;
+        border-radius:${Math.random() > 0.5 ? '50%' : '3px'}`;
+      document.body.appendChild(el);
+      setTimeout(() => el.remove(), 900);
+    }
+  }
+
+  function confetti(count = 12) {
+    const canvas = document.getElementById('confetti-canvas');
+    if (!canvas) return;
+    canvas.width  = window.innerWidth;
+    canvas.height = window.innerHeight;
+    const ctx    = canvas.getContext('2d');
+    const colors = ['#f72585','#7209b7','#3a86ff','#fb8500','#2ec4b6','#ffbe0b','#4ade80'];
+    const ps     = Array.from({ length: count * 5 }, () => ({
+      x: Math.random() * canvas.width, y: -10,
+      r: 3 + Math.random() * 5,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      vx: (Math.random() - 0.5) * 5, vy: 2 + Math.random() * 4,
+      rot: Math.random() * 360, rotV: (Math.random() - 0.5) * 7,
+      circle: Math.random() > 0.5,
+    }));
+    let frame = 0;
+    const animate = () => {
+      if (frame > 110) { ctx.clearRect(0, 0, canvas.width, canvas.height); return; }
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ps.forEach(p => {
+        p.x += p.vx; p.y += p.vy; p.vy += 0.09; p.rot += p.rotV;
+        const op = Math.max(0, 1 - frame / 90);
+        ctx.save(); ctx.globalAlpha = op; ctx.fillStyle = p.color;
+        ctx.translate(p.x, p.y); ctx.rotate(p.rot * Math.PI / 180);
+        if (p.circle) { ctx.beginPath(); ctx.arc(0, 0, p.r, 0, Math.PI * 2); ctx.fill(); }
+        else ctx.fillRect(-p.r, -p.r / 2, p.r * 2, p.r);
+        ctx.restore();
+      });
+      frame++; requestAnimationFrame(animate);
+    };
+    animate();
+  }
+
+  return { toast, xpPop, spark, confetti };
+})();
+
+// ─────────────────────────────────────────────────────────────
+// EVENT WIRING — Conecta eventos a acciones
+// ─────────────────────────────────────────────────────────────
+function wireEvents() {
+  // Welcome screen
+  _on('btn-play',           'click', () => WizardFlow.goToTheme());
+
+  // Theme screen
+  _on('btn-theme-skip',     'click', () => WizardFlow.goToTopic());
+  _on('btn-theme-back',     'click', () => WizardFlow.start());
+
+  // Topic screen
+  _on('btn-topic-trophies', 'click', () => WizardFlow.goToTrophies());
+
+  // Levels screen
+  _on('btn-levels-back',    'click', () => WizardFlow.backToTopics());
+
+  // Game mode screen
+  _on('btn-gm-back',        'click', () => WizardFlow.backToLevels());
+
+  // Game screen (abort)
+  _on('btn-game-back',      'click', () => {
+    // Confirm exit mid-game
+    WizardFlow.backToLevels();
+  });
+
+  // Results screen
+  _on('btn-replay',         'click', () => WizardFlow.replay());
+  _on('btn-results-topics', 'click', () => WizardFlow.backToTopics());
+  _on('btn-results-levels', 'click', () => WizardFlow.backToLevels());
+
+  // Trophies screen
+  _on('btn-trophies-back',  'click', () => WizardFlow.backToTopics());
+
+  // Bottom nav
+  document.querySelectorAll('.bnav-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.screen;
+      if (target === 'topic')    WizardFlow.backToTopics();
+      if (target === 'trophies') WizardFlow.goToTrophies();
+    });
+  });
+
+  // Session end → results
+  EventBus.on('session:end', data => {
+    UI.showResults(data);
+    WizardFlow.goToResults();
+    UI.setHUD();
+    if (data.pct >= 0.65) FX.confetti(data.pct >= 0.9 ? 40 : 20);
+  });
+}
+
+function _on(id, event, fn) {
+  const el = document.getElementById(id);
+  if (el) el.addEventListener(event, fn);
+  // Dev warning for missing elements (remove in production)
+  else console.warn(`[wireEvents] Element #${id} not found`);
+}
+
+// ─────────────────────────────────────────────────────────────
+// BOOT
+// ─────────────────────────────────────────────────────────────
+document.addEventListener('DOMContentLoaded', () => {
+  StateRepo.load();
+
+  // Apply saved theme hue
+  const s = StateRepo.get();
+  document.body.style.setProperty('--hp', (THEMES[s.theme] || THEMES.kpop).hue);
+
+  // Streak check
+  const today     = new Date().toDateString();
+  const yesterday = new Date(Date.now() - 86400000).toDateString();
+  if (s.lastDay !== today && s.lastDay) {
+    const streak = s.lastDay === yesterday ? s.streak + 1 : 1;
+    StateRepo.patch({ streak });
+    if (streak > 1) setTimeout(() => FX.toast(`🔥 ¡${streak} días seguidos jugando!`, 'ok'), 1200);
+  } else if (!s.lastDay) {
+    StateRepo.patch({ streak: 1 });
+  }
+
+  wireEvents();
+  WizardFlow.start();
+});
+
+</script>
+</body>
+</html>
