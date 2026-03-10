@@ -3241,10 +3241,18 @@ const GameSession = (() => {
 
   function _buildQuestions(topicId, level, limit) {
     const s = StateRepo.get();
-    const pool = ContentRegistry.getByTopicAndLevel(topicId, level);
     const mistakes = s.mistakes || {};
 
-    // Prioriza preguntas con más errores (memoria de aprendizaje)
+    // Get questions: first try exact level, then expand to levels <= requested
+    let pool = ContentRegistry.getByTopicAndLevel(topicId, level);
+
+    // If pool is empty, grab everything available
+    if (pool.length === 0) {
+      pool = ContentRegistry.getByTopicAndLevel(topicId, 99);
+    }
+    if (pool.length === 0) return [];
+
+    // Sort: questions with most mistakes first (spaced repetition), rest shuffled
     const withErrors = pool
       .filter(q => (mistakes[q.id] || 0) > 0)
       .sort((a, b) => (mistakes[b.id] || 0) - (mistakes[a.id] || 0));
@@ -3252,13 +3260,23 @@ const GameSession = (() => {
       .filter(q => !(mistakes[q.id] || 0))
       .sort(() => Math.random() - 0.5);
 
-    // Construye pool sin repetir IDs
-    const seen = new Set();
+    const ordered = [...withErrors, ...fresh];
+
+    // If pool has enough unique questions, use them directly
+    if (ordered.length >= limit) {
+      return ordered.slice(0, limit);
+    }
+
+    // Pool is smaller than limit: cycle through questions (shuffle each pass)
+    // This ensures "partida larga" always delivers the requested number
     const result = [];
-    for (const q of [...withErrors, ...fresh]) {
-      if (!seen.has(q.id) && result.length < limit) {
-        seen.add(q.id); result.push(q);
+    let pass = [...ordered];
+    while (result.length < limit) {
+      if (pass.length === 0) {
+        // Reshuffle pool for next cycle
+        pass = [...ordered].sort(() => Math.random() - 0.5);
       }
+      result.push(pass.shift());
     }
     return result;
   }
@@ -3393,7 +3411,7 @@ const GameSession = (() => {
   function _end() {
     _stopTimer();
     const elapsed = Math.floor((Date.now() - _tStart) / 1000);
-    const total   = _questions.length;
+    const total   = _numQ;   // always the requested count, not actual array length
     const pct     = total > 0 ? _correct / total : 0;
     const stars   = pct >= 0.9 ? 3 : pct >= 0.65 ? 2 : pct >= 0.4 ? 1 : 0;
 
@@ -3590,14 +3608,17 @@ const UI = (() => {
 
     ov.classList.add('ov-on');
 
-    // One-time continue handler
-    const btn = document.getElementById('fb-continue');
-    const handler = () => {
+    // CRITICAL FIX: Remove ALL previous handlers by replacing the button with a clone
+    // This prevents stacked handlers from firing onContinue multiple times
+    const oldBtn = document.getElementById('fb-continue');
+    if (!oldBtn) { setTimeout(onContinue, 300); return; }
+    const btn = oldBtn.cloneNode(true);
+    oldBtn.parentNode.replaceChild(btn, oldBtn);
+
+    btn.addEventListener('click', () => {
       ov.classList.remove('ov-on');
-      btn.removeEventListener('click', handler);
       onContinue();
-    };
-    btn.addEventListener('click', handler);
+    }, { once: true });
   }
 
   function showResults(data) {
