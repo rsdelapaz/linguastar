@@ -3,7 +3,7 @@
     "id": "diptongos",
     "name": "Diptongos e Hiatos",
     "icon": "🔗",
-    "version": "1.0"
+    "version": "2.0"
   },
   "questions": [
     {
@@ -210,6 +210,803 @@
       "answer": "HIATO",
       "pts": 30,
       "exp": "El <b>hiato</b> ocurre cuando dos vocales juntas van en sílabas distintas: poema (po-e-ma), día (dí-a)."
+    },
+    {
+      "id": "di10",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Qué es un diptongo?",
+      "opts": [
+        "Dos vocales en sílabas distintas",
+        "Dos vocales en la misma sílaba",
+        "Una vocal sola",
+        "Tres vocales juntas"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "Un <b>diptongo</b> es la unión de dos vocales en la misma sílaba.",
+      "intro": {
+        "kpop": "BTS te explica: \"Bai-lar\" tiene un diptongo. ¿Qué es un diptongo?",
+        "ballet": "La maestra dice: \"bai-la\" tiene diptongo. ¿Qué es?",
+        "princesas": "Cenicienta dice \"bai-la\" con diptongo. ¿Qué es un diptongo?",
+        "brainrot": "Tralalero pregunta: ¿qué es un diptongo?",
+        "default": "¿Qué es un diptongo?"
+      }
+    },
+    {
+      "id": "di11",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuáles son las vocales \"fuertes\" o \"abiertas\"?",
+      "opts": [
+        "i, u",
+        "a, e, o",
+        "a, e, i",
+        "e, i, u"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "Las vocales <b>fuertes o abiertas</b> son A, E, O. Las débiles son I, U.",
+      "intro": {
+        "kpop": "Para entender los diptongos hay que saber cuáles son las vocales fuertes. ¿Cuáles son?",
+        "default": "¿Cuáles son las vocales \"fuertes\" o \"abiertas\"?"
+      }
+    },
+    {
+      "id": "di12",
+      "lv": 1,
+      "type": "fill",
+      "q": "Completa la regla.",
+      "sent": "Las vocales débiles o cerradas son _____ y _____.",
+      "blanks": [
+        "I y U",
+        "A y E",
+        "A y O",
+        "E y O"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "Las vocales <b>débiles</b> son I y U. Las fuertes son A, E, O.",
+      "intro": {
+        "kpop": "Para los diptongos, ¿cuáles son las vocales débiles?",
+        "default": "¿Cuáles son las vocales débiles o cerradas?"
+      }
+    },
+    {
+      "id": "di13",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras tiene diptongo?",
+      "opts": [
+        "mariposa",
+        "teatro",
+        "poema",
+        "cielo"
+      ],
+      "ok": 3,
+      "pts": 10,
+      "exp": "\"<b>Cielo</b>\": ie forma diptongo (vocal débil I + vocal fuerte E). Tiene 2 sílabas: cie-lo.",
+      "intro": {
+        "kpop": "En la letra de BTS aparece \"cielo\". ¿Tiene diptongo?",
+        "ballet": "El cielo en el decorado tiene diptongo. ¿Cuál es?",
+        "princesas": "Elsa mira el cielo. ¿Tiene diptongo la palabra \"cielo\"?",
+        "default": "¿Cuál de estas palabras tiene diptongo?"
+      }
+    },
+    {
+      "id": "di14",
+      "lv": 2,
+      "type": "fill",
+      "q": "Cuenta las sílabas.",
+      "sent": "La palabra \"piano\" tiene _____ sílabas.",
+      "blanks": [
+        "2: pia-no",
+        "3: pi-a-no",
+        "4: p-i-a-no",
+        "1: piano"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Piano</b>\" tiene 2 sílabas: pia-no. La IA forma diptongo.",
+      "intro": {
+        "kpop": "BTS toca el piano en el estudio. ¿Cuántas sílabas tiene \"piano\"?",
+        "ballet": "La bailarina toca el piano. ¿Cuántas sílabas tiene \"piano\"?",
+        "default": "¿Cuántas sílabas tiene \"piano\"?"
+      }
+    },
+    {
+      "id": "di15",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"Europa\"?",
+      "opts": [
+        "2: Eu-ro-pa no",
+        "3: Eu-ro-pa",
+        "4: E-u-ro-pa",
+        "5 sílabas"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "\"<b>Europa</b>\" tiene 3 sílabas: Eu-ro-pa. La EU forma diptongo.",
+      "intro": {
+        "kpop": "BTS hace una gira por Europa. ¿Cuántas sílabas tiene \"Europa\"?",
+        "default": "¿Cuántas sílabas tiene \"Europa\"?"
+      }
+    },
+    {
+      "id": "di16",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"ciudad\"?",
+      "opts": [
+        "2: ciu-dad",
+        "3: ci-u-dad",
+        "4 sílabas",
+        "1 sílaba"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Ciudad</b>\" tiene 2 sílabas: ciu-dad. La IU forma diptongo.",
+      "intro": {
+        "kpop": "BTS vive en la ciudad de Seúl. ¿Cuántas sílabas tiene \"ciudad\"?",
+        "ballet": "La bailarina viaja a la ciudad para su actuación. ¿Cuántas sílabas tiene?",
+        "princesas": "Cenicienta quería ir a la ciudad para el baile. ¿Cuántas sílabas tiene \"ciudad\"?",
+        "brainrot": "Tralalero recorre la ciudad. ¿Cuántas sílabas tiene \"ciudad\"?",
+        "default": "¿Cuántas sílabas tiene \"ciudad\"?"
+      }
+    },
+    {
+      "id": "di17",
+      "lv": 3,
+      "type": "fill",
+      "q": "Elige la separación correcta.",
+      "sent": "La separación silábica de \"viaje\" es _____.",
+      "blanks": [
+        "via-je",
+        "vi-a-je",
+        "via-aje",
+        "v-ia-je"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Viaje</b>\" tiene 2 sílabas: via-je. La IA forma diptongo.",
+      "intro": {
+        "kpop": "BTS va de viaje. ¿Cuál es la separación correcta de \"viaje\"?",
+        "ballet": "La bailarina hace un viaje. ¿Cuál es la separación correcta?",
+        "princesas": "La princesa hizo un viaje. ¿Cuál es la separación de \"viaje\"?",
+        "default": "¿Cuál es la separación silábica de \"viaje\"?"
+      }
+    },
+    {
+      "id": "di18",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"guión\"?",
+      "opts": [
+        "1: guión",
+        "2: gui-ón",
+        "3: gu-i-ón",
+        "4 sílabas"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"<b>Guión</b>\" tiene 2 sílabas: gui-ón. La UI sería diptongo, pero la tilde lo puede hacer hiato.",
+      "intro": {
+        "kpop": "El guión del videoclip de BTS. ¿Cuántas sílabas tiene?",
+        "ballet": "El guión del espectáculo de ballet. ¿Cuántas sílabas tiene?",
+        "default": "¿Cuántas sílabas tiene \"guión\"?"
+      }
+    },
+    {
+      "id": "di19",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"héroe\"?",
+      "opts": [
+        "1: héroe",
+        "2: hé-roe",
+        "3: hé-ro-e",
+        "4 sílabas"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "\"<b>Héroe</b>\" tiene 3 sílabas: hé-ro-e. La OE es hiato (dos vocales fuertes).",
+      "intro": {
+        "kpop": "BTS son los héroes de ARMY. ¿Cuántas sílabas tiene \"héroe\"?",
+        "ballet": "La bailarina es una heroína. ¿Cuántas sílabas tiene \"héroe\"?",
+        "brainrot": "Tralalero es el héroe del meme. ¿Cuántas sílabas tiene \"héroe\"?",
+        "default": "¿Cuántas sílabas tiene \"héroe\"?"
+      }
+    },
+    {
+      "id": "di20",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige la separación correcta.",
+      "sent": "La separación de \"farmacia\" es _____.",
+      "blanks": [
+        "far-ma-cia",
+        "far-ma-ci-a",
+        "far-maci-a",
+        "farm-a-cia"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Farmacia</b>\" tiene 3 sílabas: far-ma-cia. La IA al final forma diptongo.",
+      "intro": {
+        "default": "¿Cuál es la separación silábica de \"farmacia\"?"
+      }
+    },
+    {
+      "id": "di21",
+      "lv": 4,
+      "type": "wordsearch",
+      "q": "Busca estas palabras con diptongo:",
+      "words": [
+        "CIELO",
+        "PIANO",
+        "VIAJE",
+        "CIUDAD",
+        "FUEGO"
+      ],
+      "pts": 20,
+      "exp": "Todas tienen diptongo: cie, ia, ia, iu, ue."
+    },
+    {
+      "id": "di22",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿La UA en \"cuatro\" forma diptongo?",
+      "opts": [
+        "No, es hiato",
+        "Sí, vocal débil U + fuerte A forman diptongo",
+        "Depende del acento",
+        "No hay vocales juntas"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "En \"<b>cuatro</b>\", la UA forma diptongo: cua-tro. La U débil + A fuerte se unen en la misma sílaba.",
+      "intro": {
+        "kpop": "BTS tiene cuatro discos de platino. ¿\"cuatro\" tiene diptongo?",
+        "default": "¿La UA en \"cuatro\" forma diptongo?"
+      }
+    },
+    {
+      "id": "di23",
+      "lv": 5,
+      "type": "crossword",
+      "clue": "Fenómeno opuesto al diptongo: dos vocales en sílabas distintas (5 letras)",
+      "answer": "HIATO",
+      "pts": 25,
+      "exp": "El <b>hiato</b> ocurre cuando dos vocales juntas van en sílabas distintas: poema (po-e-ma), día (dí-a)."
+    },
+    {
+      "id": "di24",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"pie\"?",
+      "opts": [
+        "1",
+        "2: pi-e",
+        "3: p-i-e",
+        "4"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Pie</b>\" tiene solo 1 sílaba: la IE forma diptongo y todo es una sola sílaba.",
+      "intro": {
+        "kpop": "El pie de baile de BTS. ¿Cuántas sílabas tiene \"pie\"?",
+        "ballet": "Los pies de la bailarina. ¿Cuántas sílabas tiene \"pie\"?",
+        "default": "¿Cuántas sílabas tiene \"pie\"?"
+      }
+    },
+    {
+      "id": "di25",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Qué combinación forma diptongo?",
+      "opts": [
+        "A + E",
+        "O + A",
+        "I + A",
+        "A + A"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "<b>I + A</b>: vocal débil + vocal fuerte forman diptongo: \"piano\", \"viaje\".",
+      "intro": {
+        "kpop": "¿Qué combinación de vocales forma diptongo?",
+        "default": "¿Qué combinación de vocales forma diptongo?"
+      }
+    },
+    {
+      "id": "di26",
+      "lv": 2,
+      "type": "fill",
+      "q": "Cuenta las sílabas.",
+      "sent": "La palabra \"siete\" tiene _____ sílabas.",
+      "blanks": [
+        "2: sie-te",
+        "3: si-e-te",
+        "1: siete",
+        "4 sílabas"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Siete</b>\" tiene 2 sílabas: sie-te. La IE forma diptongo.",
+      "intro": {
+        "kpop": "BTS tiene siete miembros. ¿Cuántas sílabas tiene \"siete\"?",
+        "ballet": "Las siete notas musicales. ¿Cuántas sílabas tiene \"siete\"?",
+        "princesas": "Los siete enanitos. ¿Cuántas sílabas tiene \"siete\"?",
+        "default": "¿Cuántas sílabas tiene \"siete\"?"
+      }
+    },
+    {
+      "id": "di27",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"bueno\"?",
+      "opts": [
+        "2: bue-no",
+        "3: bu-e-no",
+        "4 sílabas",
+        "1 sílaba"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Bueno</b>\" tiene 2 sílabas: bue-no. La UE forma diptongo.",
+      "intro": {
+        "kpop": "BTS tiene un bueno ambiente en el grupo. ¿Cuántas sílabas tiene \"bueno\"?",
+        "default": "¿Cuántas sílabas tiene \"bueno\"?"
+      }
+    },
+    {
+      "id": "di28",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"feo\"?",
+      "opts": [
+        "1: feo",
+        "2: fe-o",
+        "3: f-e-o",
+        "4"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"<b>Feo</b>\" tiene 2 sílabas: fe-o. La EO es hiato (dos fuertes = sílabas distintas).",
+      "intro": {
+        "kpop": "El capítulo feo de la historia de BTS. ¿Cuántas sílabas tiene \"feo\"?",
+        "default": "¿Cuántas sílabas tiene \"feo\"?"
+      }
+    },
+    {
+      "id": "di29",
+      "lv": 3,
+      "type": "fill",
+      "q": "Elige la separación correcta.",
+      "sent": "La separación de \"lluvia\" es _____.",
+      "blanks": [
+        "llu-via",
+        "llo-vi-a",
+        "lluvi-a",
+        "ll-uv-ia"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Lluvia</b>\" tiene 2 sílabas: llu-via. La IA al final forma diptongo.",
+      "intro": {
+        "kpop": "La lluvia en el videoclip de BTS. ¿Cuál es la separación correcta de \"lluvia\"?",
+        "ballet": "La bailarina bailó bajo la lluvia. ¿Cuál es la separación?",
+        "princesas": "La lluvia en el bosque de Cenicienta. ¿Cuál es la separación?",
+        "default": "¿Cuál es la separación silábica de \"lluvia\"?"
+      }
+    },
+    {
+      "id": "di30",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"boa\"?",
+      "opts": [
+        "1: boa",
+        "2: bo-a",
+        "3: b-o-a",
+        "4"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "\"<b>Boa</b>\" tiene 2 sílabas: bo-a. La OA es hiato (dos vocales fuertes).",
+      "intro": {
+        "default": "¿Cuántas sílabas tiene \"boa\"?"
+      }
+    },
+    {
+      "id": "di31",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"cuento\"?",
+      "opts": [
+        "2: cuen-to",
+        "3: cu-en-to",
+        "4 sílabas",
+        "1 sílaba"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Cuento</b>\" tiene 2 sílabas: cuen-to. La UE forma diptongo.",
+      "intro": {
+        "kpop": "El cuento favorito de BTS. ¿Cuántas sílabas tiene \"cuento\"?",
+        "princesas": "El cuento de Cenicienta. ¿Cuántas sílabas tiene \"cuento\"?",
+        "brainrot": "Tralalero cuenta un cuento. ¿Cuántas sílabas tiene \"cuento\"?",
+        "default": "¿Cuántas sílabas tiene \"cuento\"?"
+      }
+    },
+    {
+      "id": "di32",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige la separación.",
+      "sent": "La separación de \"caución\" es _____.",
+      "blanks": [
+        "cau-ción",
+        "ca-u-ción",
+        "c-au-ción",
+        "cau-ci-ón"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Caución</b>\" tiene 2 sílabas: cau-ción. La AU forma diptongo.",
+      "intro": {
+        "default": "¿Cuál es la separación silábica de \"caución\"?"
+      }
+    },
+    {
+      "id": "di33",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"lío\"?",
+      "opts": [
+        "1: lío",
+        "2: lí-o",
+        "3: l-í-o",
+        "4"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "\"<b>Lío</b>\" tiene 2 sílabas: lí-o. La tilde sobre la I rompe el diptongo → hiato.",
+      "intro": {
+        "kpop": "¡Menudo lío! ¿Cuántas sílabas tiene \"lío\"?",
+        "brainrot": "Tralalero creó un lío. ¿Cuántas sílabas tiene \"lío\"?",
+        "default": "¿Cuántas sílabas tiene \"lío\"?"
+      }
+    },
+    {
+      "id": "di34",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"hoy\"?",
+      "opts": [
+        "1",
+        "2: ho-y",
+        "3: h-o-y",
+        "4"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Hoy</b>\" tiene 1 sílaba. La OY forma diptongo.",
+      "intro": {
+        "kpop": "Hoy BTS actúa. ¿Cuántas sílabas tiene \"hoy\"?",
+        "default": "¿Cuántas sílabas tiene \"hoy\"?"
+      }
+    },
+    {
+      "id": "di35",
+      "lv": 2,
+      "type": "fill",
+      "q": "Cuenta las sílabas.",
+      "sent": "La palabra \"cuaderno\" tiene _____ sílabas.",
+      "blanks": [
+        "3: cua-der-no",
+        "4: cu-a-der-no",
+        "2: cuader-no",
+        "5"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Cuaderno</b>\" tiene 3 sílabas: cua-der-no. La UA forma diptongo.",
+      "intro": {
+        "kpop": "BTS escribe en el cuaderno. ¿Cuántas sílabas tiene \"cuaderno\"?",
+        "ballet": "La bailarina lleva un cuaderno de apuntes. ¿Cuántas sílabas tiene?",
+        "princesas": "Bella escribe en su cuaderno. ¿Cuántas sílabas tiene \"cuaderno\"?",
+        "default": "¿Cuántas sílabas tiene \"cuaderno\"?"
+      }
+    },
+    {
+      "id": "di36",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"peine\"?",
+      "opts": [
+        "2: pei-ne",
+        "3: pe-i-ne",
+        "1 sílaba",
+        "4"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Peine</b>\" tiene 2 sílabas: pei-ne. La EI forma diptongo.",
+      "intro": {
+        "kpop": "El peine de estilismo de BTS. ¿Cuántas sílabas tiene \"peine\"?",
+        "princesas": "El peine de la princesa. ¿Cuántas sílabas tiene \"peine\"?",
+        "default": "¿Cuántas sílabas tiene \"peine\"?"
+      }
+    },
+    {
+      "id": "di37",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"océano\"?",
+      "opts": [
+        "3: o-cé-a-no no son 3",
+        "4: o-cé-a-no",
+        "2: océ-ano",
+        "5"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"<b>Océano</b>\" tiene 4 sílabas: o-cé-a-no. La EA es hiato (dos fuertes en sílabas distintas).",
+      "intro": {
+        "h2o": "Las sirenas viven en el océano. ¿Cuántas sílabas tiene \"océano\"?",
+        "kpop": "BTS grabó en el océano. ¿Cuántas sílabas tiene \"océano\"?",
+        "default": "¿Cuántas sílabas tiene \"océano\"?"
+      }
+    },
+    {
+      "id": "di38",
+      "lv": 3,
+      "type": "fill",
+      "q": "Elige la separación correcta.",
+      "sent": "La separación de \"nueve\" es _____.",
+      "blanks": [
+        "nue-ve",
+        "nu-e-ve",
+        "nuev-e",
+        "n-ue-ve"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Nueve</b>\" tiene 2 sílabas: nue-ve. La UE forma diptongo.",
+      "intro": {
+        "kpop": "BTS tiene nueve canciones en el álbum. ¿Cuántas sílabas tiene \"nueve\"?",
+        "default": "¿Cuál es la separación silábica de \"nueve\"?"
+      }
+    },
+    {
+      "id": "di39",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"radio\"?",
+      "opts": [
+        "2: ra-dio",
+        "3: ra-di-o",
+        "1 sílaba",
+        "4"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Radio</b>\" tiene 2 sílabas: ra-dio. La IO al final forma diptongo.",
+      "intro": {
+        "kpop": "BTS salió en la radio. ¿Cuántas sílabas tiene \"radio\"?",
+        "default": "¿Cuántas sílabas tiene \"radio\"?"
+      }
+    },
+    {
+      "id": "di40",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"fluido\"?",
+      "opts": [
+        "2: flui-do",
+        "3: flu-i-do",
+        "4 sílabas",
+        "1"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "\"<b>Fluido</b>\" tiene 3 sílabas: flu-i-do. La UI es hiato porque la U lleva acento implícito.",
+      "intro": {
+        "default": "¿Cuántas sílabas tiene \"fluido\"?"
+      }
+    },
+    {
+      "id": "di41",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿La OI en \"boina\" forma diptongo?",
+      "opts": [
+        "No, es hiato",
+        "Sí, vocal fuerte O + débil I forman diptongo",
+        "Depende del acento",
+        "No hay vocales juntas"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "En \"<b>boina</b>\", la OI forma diptongo: boi-na. Vocal fuerte O + débil I átonas.",
+      "intro": {
+        "default": "¿La OI en \"boina\" forma diptongo?"
+      }
+    },
+    {
+      "id": "di42",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"reina\"?",
+      "opts": [
+        "1",
+        "2: rei-na",
+        "3: re-i-na",
+        "4"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "\"<b>Reina</b>\" tiene 2 sílabas: rei-na. La EI forma diptongo.",
+      "intro": {
+        "kpop": "La reina de K-Pop. ¿Cuántas sílabas tiene \"reina\"?",
+        "princesas": "La reina del ballet. ¿Cuántas sílabas tiene \"reina\"?",
+        "brainrot": "La reina de las princesas. ¿Cuántas sílabas tiene \"reina\"?",
+        "default": "¿Cuántas sílabas tiene \"reina\"?"
+      }
+    },
+    {
+      "id": "di43",
+      "lv": 3,
+      "type": "fill",
+      "q": "Cuenta las sílabas.",
+      "sent": "La palabra \"diario\" tiene _____ sílabas.",
+      "blanks": [
+        "3: dia-rio no, son 3",
+        "3: dia-ri-o no, son 2 ¡ojo!",
+        "2: dia-rio",
+        "4 sílabas"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Diario</b>\" tiene 2 sílabas: dia-rio. La IA y la IO son diptongos.",
+      "intro": {
+        "kpop": "El diario de BTS. ¿Cuántas sílabas tiene \"diario\"?",
+        "princesas": "El diario de la bailarina. ¿Cuántas sílabas tiene \"diario\"?",
+        "brainrot": "El diario del reino. ¿Cuántas sílabas tiene \"diario\"?",
+        "default": "¿Cuántas sílabas tiene \"diario\"?"
+      }
+    },
+    {
+      "id": "di44",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"hacia\"?",
+      "opts": [
+        "1",
+        "2: ha-cia",
+        "3: ha-ci-a",
+        "4"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"<b>Hacia</b>\" tiene 2 sílabas: ha-cia. La IA al final forma diptongo.",
+      "intro": {
+        "kpop": "BTS camina hacia el escenario. ¿Cuántas sílabas tiene \"hacia\"?",
+        "default": "¿Cuántas sílabas tiene \"hacia\"?"
+      }
+    },
+    {
+      "id": "di45",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"patio\"?",
+      "opts": [
+        "2: pa-tio",
+        "3: pa-ti-o",
+        "1",
+        "4"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Patio</b>\" tiene 2 sílabas: pa-tio. La IO al final forma diptongo.",
+      "intro": {
+        "kpop": "El patio del estudio de BTS. ¿Cuántas sílabas tiene \"patio\"?",
+        "default": "¿Cuántas sílabas tiene \"patio\"?"
+      }
+    },
+    {
+      "id": "di46",
+      "lv": 4,
+      "type": "fill",
+      "q": "Cuenta las sílabas.",
+      "sent": "La palabra \"labio\" tiene _____ sílabas.",
+      "blanks": [
+        "2: la-bio",
+        "3: la-bi-o",
+        "1",
+        "4 sílabas"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Labio</b>\" tiene 2 sílabas: la-bio. La IO al final forma diptongo.",
+      "intro": {
+        "kpop": "El labial de BTS. ¿Cuántas sílabas tiene \"labio\"?",
+        "default": "¿Cuántas sílabas tiene \"labio\"?"
+      }
+    },
+    {
+      "id": "di47",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿\"ie\" en \"miel\" forma diptongo?",
+      "opts": [
+        "No, es hiato",
+        "Sí, vocal débil I + fuerte E",
+        "Sí, las dos son débiles",
+        "Depende del contexto"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "En \"<b>miel</b>\", la IE forma diptongo: vocal débil I + fuerte E.",
+      "intro": {
+        "kpop": "La miel del camerino de BTS. ¿\"ie\" forma diptongo en \"miel\"?",
+        "default": "¿\"ie\" en \"miel\" forma diptongo?"
+      }
+    },
+    {
+      "id": "di48",
+      "lv": 4,
+      "type": "wordsearch",
+      "q": "Busca estas palabras con diptongo:",
+      "words": [
+        "CIELO",
+        "PIANO",
+        "VIAJE",
+        "CIUDAD",
+        "FUEGO"
+      ],
+      "pts": 20,
+      "exp": "Todas tienen diptongo: cie, ia, ia, iu, ue."
+    },
+    {
+      "id": "di49",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuántas sílabas tiene \"residuo\"?",
+      "opts": [
+        "3: re-si-duo",
+        "4: re-si-du-o",
+        "2: resi-duo",
+        "5"
+      ],
+      "ok": 0,
+      "pts": 25,
+      "exp": "\"<b>Residuo</b>\" tiene 3 sílabas: re-si-duo. La UO al final forma diptongo.",
+      "intro": {
+        "default": "¿Cuántas sílabas tiene \"residuo\"?"
+      }
+    },
+    {
+      "id": "di50",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige la separación silábica correcta.",
+      "sent": "La separación de \"viuda\" es _____.",
+      "blanks": [
+        "viu-da",
+        "vi-u-da",
+        "viu-da",
+        "v-iu-da"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Viuda</b>\" tiene 2 sílabas: viu-da. La IU forma diptongo.",
+      "intro": {
+        "kpop": "La historia de la viuda en el videoclip de BTS. ¿Cuál es la separación de \"viuda\"?",
+        "default": "¿Cuál es la separación silábica de \"viuda\"?"
+      }
     }
   ]
 }

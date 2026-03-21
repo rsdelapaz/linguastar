@@ -3,7 +3,7 @@
     "id": "sinonimos",
     "name": "Sinónimos y Antónimos",
     "icon": "🔄",
-    "version": "1.0"
+    "version": "2.0"
   },
   "questions": [
     {
@@ -11,11 +11,11 @@
       "lv": 1,
       "type": "mcq",
       "intro": {
-        "kpop": "En la letra de BTS, \"bonito\" y _____ significan lo mismo. ¿Cuál es el sinónimo?",
-        "ballet": "El crítico describió la actuación como bonita. ¿Cuál es un sinónimo de \"bonito\"?",
-        "princesas": "El príncipe dijo que Cenicienta era bonita. ¿Cuál es un sinónimo de \"bonito\"?",
-        "h2o": "El océano es bonito. ¿Cuál es un sinónimo de \"bonito\"?",
-        "brainrot": "El meme es bonito. ¿Cuál es un sinónimo de \"bonito\"?",
+        "kpop": "¿Cuál de estas palabras significa lo mismo que \"bonito\" en una canción de BTS?",
+        "ballet": "¿Cuál de estas palabras es sinónimo de \"bonito\" en danza?",
+        "princesas": "¿Cuál de estas palabras significa lo mismo que \"bonito\" en el cuento?",
+        "h2o": "¿Cuál de estas palabras es sinónimo de \"bonito\" en el mar?",
+        "brainrot": "¿Cuál de estas palabras es sinónimo de \"bonito\" en los memes?",
         "default": "¿Cuál es un sinónimo de \"bonito\"?"
       },
       "q": "¿Cuál es un sinónimo de \"bonito\"?",
@@ -27,19 +27,19 @@
       ],
       "ok": 2,
       "pts": 10,
-      "exp": "\"<b>Hermoso</b>\" es sinónimo de \"bonito\". Los sinónimos son palabras con significado igual o muy parecido."
+      "exp": "\"<b>Hermoso</b>\" es sinónimo de \"bonito\". Los sinónimos tienen significado igual o muy parecido."
     },
     {
       "id": "si02",
       "lv": 1,
       "type": "mcq",
       "intro": {
-        "kpop": "En la canción triste de BTS aparece \"alegre\". ¿Cuál es el antónimo de \"alegre\"?",
+        "kpop": "En la canción triste de BTS aparece \"alegre\". ¿Cuál es su antónimo?",
         "ballet": "El personaje alegre baila. ¿Cuál es el antónimo de \"alegre\"?",
         "princesas": "La princesa alegre cantó. ¿Cuál es el antónimo de \"alegre\"?",
         "h2o": "Emma estaba alegre. ¿Cuál es el antónimo de \"alegre\"?",
         "brainrot": "Tralalero estaba alegre. ¿Cuál es el antónimo de \"alegre\"?",
-        "default": "¿Cuál es el antónimo (contrario) de \"alegre\"?"
+        "default": "¿Cuál es el antónimo de \"alegre\"?"
       },
       "q": "¿Cuál es el antónimo de \"alegre\"?",
       "opts": [
@@ -50,18 +50,18 @@
       ],
       "ok": 2,
       "pts": 10,
-      "exp": "\"<b>Triste</b>\" es el antónimo de \"alegre\". Los antónimos son palabras con significado opuesto."
+      "exp": "\"<b>Triste</b>\" es el antónimo de \"alegre\". Los antónimos tienen significado opuesto."
     },
     {
       "id": "si03",
-      "lv": 2,
+      "lv": 1,
       "type": "fill",
       "intro": {
-        "kpop": "BTS canta de forma rápida. ¿Cuál es el antónimo de \"rápido\"?",
-        "ballet": "El ritmo es rápido. ¿Cuál es el antónimo de \"rápido\"?",
-        "princesas": "El carruaje de Cenicienta iba muy rápido. ¿Cuál es el antónimo?",
-        "h2o": "La corriente del océano es rápida. ¿Cuál es el antónimo de \"rápido\"?",
-        "brainrot": "Tralalero vuela muy rápido. ¿Cuál es el antónimo?",
+        "kpop": "BTS canta rápido. El antónimo es _____. ¿Cuál es?",
+        "ballet": "La bailarina gira rápido. El antónimo es _____. ¿Cuál es?",
+        "princesas": "El carruaje va rápido. El antónimo es _____. ¿Cuál es?",
+        "h2o": "La corriente va rápido. El antónimo es _____. ¿Cuál es?",
+        "brainrot": "Tralalero vuela rápido. El antónimo es _____. ¿Cuál es?",
         "default": "¿Cuál es el antónimo de \"rápido\"?"
       },
       "q": "¿Cuál es el antónimo de \"rápido\"?",
@@ -73,19 +73,19 @@
         "ligero"
       ],
       "ok": 0,
-      "pts": 15,
-      "exp": "\"<b>Lento</b>\" es el antónimo de \"rápido\". Los antónimos expresan conceptos opuestos."
+      "pts": 10,
+      "exp": "\"<b>Lento</b>\" es el antónimo de \"rápido\". Significados opuestos."
     },
     {
       "id": "si04",
-      "lv": 2,
+      "lv": 1,
       "type": "mcq",
       "intro": {
-        "kpop": "En la letra: \"estar presente\" y \"_____ ausente\" son lo mismo. ¿Cuál es el sinónimo de \"estar presente\"?",
-        "ballet": "\"Actuar\" y \"___\" son sinónimos en el mundo del teatro. ¿Cuál es?",
-        "princesas": "\"Valiente\" y \"_____\" son sinónimos. ¿Cuál es?",
-        "h2o": "\"Nadar\" y \"_____\" son sinónimos en el mundo marino. ¿Cuál es?",
-        "brainrot": "¿Cuál es un sinónimo de \"valiente\"?",
+        "kpop": "BTS es valiente. ¿Cuál de estas palabras significa lo mismo?",
+        "ballet": "La bailarina es valiente. ¿Cuál es sinónimo?",
+        "princesas": "La princesa es valiente. ¿Cuál es sinónimo de \"valiente\"?",
+        "h2o": "Emma es valiente. ¿Cuál es sinónimo de \"valiente\"?",
+        "brainrot": "Tralalero es valiente. ¿Cuál es sinónimo?",
         "default": "¿Cuál es un sinónimo de \"valiente\"?"
       },
       "q": "¿Cuál es un sinónimo de \"valiente\"?",
@@ -96,12 +96,152 @@
         "tímido"
       ],
       "ok": 2,
-      "pts": 15,
-      "exp": "\"<b>Audaz</b>\" es sinónimo de \"valiente\": los dos significan que no se tiene miedo."
+      "pts": 10,
+      "exp": "\"<b>Audaz</b>\" es sinónimo de \"valiente\". Los dos significan que no se tiene miedo."
     },
     {
       "id": "si05",
-      "lv": 3,
+      "lv": 1,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Qué son los sinónimos en las canciones de BTS?",
+        "ballet": "¿Qué son los sinónimos en el vocabulario de ballet?",
+        "princesas": "¿Qué son los sinónimos en los cuentos?",
+        "h2o": "¿Qué son los sinónimos en el vocabulario marino?",
+        "brainrot": "¿Qué son los sinónimos en los memes?",
+        "default": "¿Qué son los sinónimos?"
+      },
+      "q": "¿Qué son los sinónimos?",
+      "opts": [
+        "Palabras de significado opuesto",
+        "Palabras con el mismo significado",
+        "Palabras que riman",
+        "Palabras del mismo origen"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "Los <b>sinónimos</b> son palabras distintas con significado igual o parecido: bonito/hermoso, triste/melancólico."
+    },
+    {
+      "id": "si06",
+      "lv": 1,
+      "type": "fill",
+      "intro": {
+        "kpop": "BTS habla en entrevistas. Un sinónimo de \"hablar\" es _____. ¿Cuál?",
+        "ballet": "La bailarina habla con la maestra. Un sinónimo de \"hablar\" es _____. ¿Cuál?",
+        "princesas": "La princesa habla con el hada. Un sinónimo de \"hablar\" es _____. ¿Cuál?",
+        "h2o": "Emma habla con Zane. Un sinónimo de \"hablar\" es _____. ¿Cuál?",
+        "brainrot": "Tralalero habla con sus aliados. Un sinónimo de \"hablar\" es _____. ¿Cuál?",
+        "default": "¿Cuál es un sinónimo de \"hablar\"?"
+      },
+      "q": "¿Cuál es un sinónimo de \"hablar\"?",
+      "sent": "Un sinónimo de \"hablar\" es \"_____\".",
+      "blanks": [
+        "charlar",
+        "callar",
+        "escuchar",
+        "leer"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Charlar</b>\" es sinónimo de \"hablar\". Los dos significan comunicarse oralmente."
+    },
+    {
+      "id": "si07",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS comenzó el concierto. El antónimo de \"comenzar\" es _____. ¿Cuál?",
+        "ballet": "La bailarina comenzó a practicar. El antónimo es _____. ¿Cuál?",
+        "princesas": "Cenicienta comenzó a bailar. El antónimo es _____. ¿Cuál?",
+        "h2o": "Emma comenzó a nadar. El antónimo es _____. ¿Cuál?",
+        "brainrot": "Tralalero comenzó la batalla. El antónimo es _____. ¿Cuál?",
+        "default": "¿Cuál es el antónimo de \"comenzar\"?"
+      },
+      "q": "¿Cuál es el antónimo de \"comenzar\"?",
+      "opts": [
+        "iniciar",
+        "empezar",
+        "terminar",
+        "arrancar"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Terminar</b>\" es el antónimo de \"comenzar\". Los dos son acciones opuestas."
+    },
+    {
+      "id": "si08",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS miró al público. Un sinónimo de \"mirar\" es _____. ¿Cuál?",
+        "ballet": "La bailarina miró al jurado. Un sinónimo de \"mirar\" es _____. ¿Cuál?",
+        "princesas": "La princesa miró en el espejo. Un sinónimo de \"mirar\" es _____. ¿Cuál?",
+        "h2o": "Emma miró el fondo del mar. Un sinónimo de \"mirar\" es _____. ¿Cuál?",
+        "brainrot": "Tralalero miró al enemigo. Un sinónimo de \"mirar\" es _____. ¿Cuál?",
+        "default": "¿Cuál es un sinónimo de \"mirar\"?"
+      },
+      "q": "¿Cuál es un sinónimo de \"mirar\"?",
+      "opts": [
+        "escuchar",
+        "observar",
+        "oler",
+        "tocar"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"<b>Observar</b>\" es sinónimo de \"mirar\". Los dos significan dirigir la vista a algo."
+    },
+    {
+      "id": "si09",
+      "lv": 2,
+      "type": "fill",
+      "intro": {
+        "kpop": "El escenario de BTS era oscuro. El antónimo es _____. ¿Cuál?",
+        "ballet": "El teatro estaba oscuro. El antónimo de \"oscuro\" es _____. ¿Cuál?",
+        "princesas": "El castillo estaba oscuro. El antónimo es _____. ¿Cuál?",
+        "h2o": "El fondo del mar era oscuro. El antónimo es _____. ¿Cuál?",
+        "brainrot": "El campo de batalla era oscuro. El antónimo es _____. ¿Cuál?",
+        "default": "¿Cuál es el antónimo de \"oscuro\"?"
+      },
+      "q": "¿Cuál es el antónimo de \"oscuro\"?",
+      "sent": "\"El antónimo de oscuro es _____\".",
+      "blanks": [
+        "claro",
+        "negro",
+        "gris",
+        "apagado"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Claro</b>\" es el antónimo de \"oscuro\". Contrarios de luz y oscuridad."
+    },
+    {
+      "id": "si10",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Cuál de estas palabras NO es sinónimo de \"grande\" en el contexto de BTS?",
+        "ballet": "¿Cuál de estas palabras NO es sinónimo de \"grande\" en el ballet?",
+        "princesas": "¿Cuál de estas palabras NO es sinónimo de \"grande\" en el cuento?",
+        "h2o": "¿Cuál de estas palabras NO es sinónimo de \"grande\" en el océano?",
+        "brainrot": "¿Cuál de estas palabras NO es sinónimo de \"grande\" en los memes?",
+        "default": "¿Cuál de estas palabras NO es sinónimo de \"grande\"?"
+      },
+      "q": "¿Cuál de estas palabras NO es sinónimo de \"grande\"?",
+      "opts": [
+        "enorme",
+        "inmenso",
+        "diminuto",
+        "gigante"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Diminuto</b>\" significa pequeño, es el <b>antónimo</b> de \"grande\". Enorme, inmenso y gigante son sinónimos."
+    },
+    {
+      "id": "si11",
+      "lv": 2,
       "type": "wordsearch",
       "q": "Busca estos antónimos de palabras comunes:",
       "words": [
@@ -111,19 +251,19 @@
         "TRISTE",
         "FEO"
       ],
-      "pts": 20,
-      "exp": "Estos son antónimos: frío (≠ caliente), oscuro (≠ claro), lento (≠ rápido)..."
+      "pts": 15,
+      "exp": "Estos son antónimos: frío (≠caliente), oscuro (≠claro), lento (≠rápido), triste (≠alegre), feo (≠bonito)."
     },
     {
-      "id": "si06",
-      "lv": 4,
+      "id": "si12",
+      "lv": 3,
       "type": "mcq",
       "intro": {
-        "kpop": "BTS dejó de cantar. \"Abandonar\" y \"___\" son sinónimos de \"dejar\". ¿Cuál?",
-        "ballet": "La bailarina dejó de practicar. ¿Cuál es un sinónimo de \"dejar\"?",
-        "princesas": "La bruja abandonó el castillo. ¿Cuál es un sinónimo de \"abandonar\"?",
-        "h2o": "Emma tuvo que dejar el océano. ¿Cuál es un sinónimo de \"dejar\"?",
-        "brainrot": "Tralalero abandonó la batalla. ¿Cuál es un sinónimo de \"abandonar\"?",
+        "kpop": "BTS abandonó el estudio por un día. Un sinónimo de \"abandonar\" es _____. ¿Cuál?",
+        "ballet": "La bailarina abandonó la academia. Un sinónimo de \"abandonar\" es _____. ¿Cuál?",
+        "princesas": "La princesa abandonó el castillo. Un sinónimo de \"abandonar\" es _____. ¿Cuál?",
+        "h2o": "Emma abandonó sus poderes temporalmente. Un sinónimo es _____. ¿Cuál?",
+        "brainrot": "Tralalero abandonó la batalla. Un sinónimo de \"abandonar\" es _____. ¿Cuál?",
         "default": "¿Cuál es un sinónimo de \"abandonar\"?"
       },
       "q": "¿Cuál es un sinónimo de \"abandonar\"?",
@@ -134,8 +274,778 @@
         "empezar"
       ],
       "ok": 2,
-      "pts": 25,
+      "pts": 20,
       "exp": "\"<b>Renunciar</b>\" es sinónimo de \"abandonar\". Ambos expresan la idea de dejar algo."
+    },
+    {
+      "id": "si13",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "El estudio de BTS es silencioso. El antónimo es _____. ¿Cuál?",
+        "ballet": "El teatro silencioso. El antónimo de \"silencioso\" es _____. ¿Cuál?",
+        "princesas": "El castillo es silencioso. El antónimo es _____. ¿Cuál?",
+        "h2o": "El fondo del mar es silencioso. El antónimo es _____. ¿Cuál?",
+        "brainrot": "Tralalero es silencioso en la batalla. El antónimo es _____. ¿Cuál?",
+        "default": "¿Cuál es el antónimo de \"silencioso\"?"
+      },
+      "q": "¿Cuál es el antónimo de \"silencioso\"?",
+      "opts": [
+        "tranquilo",
+        "ruidoso",
+        "callado",
+        "quieto"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "\"<b>Ruidoso</b>\" es el antónimo de \"silencioso\". Contrarios en cuanto al nivel de ruido."
+    },
+    {
+      "id": "si14",
+      "lv": 3,
+      "type": "fill",
+      "intro": {
+        "kpop": "BTS es inteligente. Un sinónimo de \"inteligente\" es _____. ¿Cuál?",
+        "ballet": "La bailarina es inteligente. Un sinónimo es _____. ¿Cuál?",
+        "princesas": "La princesa es inteligente. Un sinónimo es _____. ¿Cuál?",
+        "h2o": "Emma es inteligente. Un sinónimo de \"inteligente\" es _____. ¿Cuál?",
+        "brainrot": "Tralalero es inteligente. Un sinónimo es _____. ¿Cuál?",
+        "default": "¿Cuál es un sinónimo de \"inteligente\"?"
+      },
+      "q": "¿Cuál es un sinónimo de \"inteligente\"?",
+      "sent": "Un sinónimo de \"inteligente\" es \"_____\".",
+      "blanks": [
+        "listo",
+        "tonto",
+        "perezoso",
+        "distraído"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Listo</b>\" es sinónimo de \"inteligente\". Los dos expresan capacidad mental superior."
+    },
+    {
+      "id": "si15",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Cuántos sinónimos puede tener una palabra en el español de BTS?",
+        "ballet": "¿Cuántos sinónimos puede tener un término de ballet?",
+        "princesas": "¿Cuántos sinónimos puede tener una palabra del cuento?",
+        "h2o": "¿Cuántos sinónimos puede tener una palabra del océano?",
+        "brainrot": "¿Cuántos sinónimos puede tener una palabra de los memes?",
+        "default": "¿Cuántos sinónimos puede tener una palabra?"
+      },
+      "q": "¿Cuántos sinónimos puede tener una palabra?",
+      "opts": [
+        "Solo uno",
+        "Exactamente dos",
+        "Varios, dependiendo del contexto",
+        "Ninguno, son únicos"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "Una palabra puede tener <b>varios sinónimos</b>. Ej: \"bonito\" → hermoso, bello, precioso, lindo, guapo..."
+    },
+    {
+      "id": "si16",
+      "lv": 4,
+      "type": "crossword",
+      "intro": {
+        "default": "Rellena el crucigrama."
+      },
+      "clue": "Sinónimo de \"cansado\" (8 letras)",
+      "answer": "AGOTADO",
+      "pts": 25,
+      "exp": "\"<b>Agotado</b>\" es sinónimo de \"cansado\". Indica un mayor grado de fatiga."
+    },
+    {
+      "id": "si17",
+      "lv": 4,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Cuál expresa con más matiz lo que hace BTS al cantar?",
+        "ballet": "¿Cuál expresa con más matiz lo que hace la bailarina?",
+        "princesas": "¿Cuál expresa con más matiz lo que hace la princesa al hablar?",
+        "h2o": "¿Cuál expresa con más matiz lo que hace Emma?",
+        "brainrot": "¿Cuál expresa con más matiz lo que hace Tralalero?",
+        "default": "¿Cuál de estas palabras tiene más matices que \"decir\"?"
+      },
+      "q": "¿Cuál de estas palabras tiene más matices que \"decir\"?",
+      "opts": [
+        "afirmar",
+        "decir",
+        "expresar",
+        "todas las anteriores"
+      ],
+      "ok": 3,
+      "pts": 25,
+      "exp": "Las palabras más específicas (<b>afirmar, susurrar, gritar, anunciar</b>...) añaden matices al significado de \"decir\"."
+    },
+    {
+      "id": "si18",
+      "lv": 4,
+      "type": "fill",
+      "intro": {
+        "kpop": "BTS es generoso con sus fans. El antónimo de \"generoso\" es _____. ¿Cuál?",
+        "ballet": "La bailarina es generosa. El antónimo es _____. ¿Cuál?",
+        "princesas": "La princesa es generosa. El antónimo de \"generoso\" es _____. ¿Cuál?",
+        "h2o": "Emma es generosa. El antónimo de \"generoso\" es _____. ¿Cuál?",
+        "brainrot": "Tralalero no es generoso. El antónimo es _____. ¿Cuál?",
+        "default": "¿Cuál es un antónimo de \"generoso\"?"
+      },
+      "q": "¿Cuál es un antónimo de \"generoso\"?",
+      "sent": "Un antónimo de \"generoso\" es \"_____\".",
+      "blanks": [
+        "tacaño",
+        "amable",
+        "solidario",
+        "bondadoso"
+      ],
+      "ok": 0,
+      "pts": 25,
+      "exp": "\"<b>Tacaño</b>\" es el antónimo de \"generoso\". Alguien tacaño no quiere compartir; alguien generoso sí."
+    },
+    {
+      "id": "si19",
+      "lv": 4,
+      "type": "wordsearch",
+      "q": "Busca estos sinónimos de \"bonito\":",
+      "words": [
+        "HERMOSO",
+        "BELLO",
+        "LINDO",
+        "GUAPO",
+        "PRECIOSO"
+      ],
+      "pts": 25,
+      "exp": "Todos son sinónimos de \"bonito\". El español es rico en palabras con significados parecidos."
+    },
+    {
+      "id": "si20",
+      "lv": 5,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Cuál es sinónimo de \"perspicaz\" en el vocabulario avanzado de BTS?",
+        "ballet": "¿Cuál es sinónimo de \"perspicaz\" en el vocabulario de ballet?",
+        "princesas": "¿Cuál es sinónimo de \"perspicaz\" en el vocabulario del cuento?",
+        "h2o": "¿Cuál es sinónimo de \"perspicaz\" en el vocabulario marino?",
+        "brainrot": "¿Cuál es sinónimo de \"perspicaz\" en el vocabulario de los memes?",
+        "default": "¿Cuál es sinónimo de \"perspicaz\"?"
+      },
+      "q": "¿Cuál de estas palabras es sinónima de \"perspicaz\" (para personas inteligentes)?",
+      "opts": [
+        "torpe",
+        "sagaz",
+        "distraído",
+        "olvidadizo"
+      ],
+      "ok": 1,
+      "pts": 30,
+      "exp": "\"<b>Sagaz</b>\" es sinónimo de \"perspicaz\". Ambos significan que alguien tiene mucha habilidad para comprender."
+    },
+    {
+      "id": "si21",
+      "lv": 5,
+      "type": "crossword",
+      "intro": {
+        "default": "Rellena el crucigrama."
+      },
+      "clue": "Antónimo de \"oscuridad\" (3 letras)",
+      "answer": "LUZ",
+      "pts": 30,
+      "exp": "\"<b>Luz</b>\" es el antónimo de \"oscuridad\". Son conceptos físicos y también simbólicos opuestos."
+    },
+    {
+      "id": "si22",
+      "lv": 5,
+      "type": "fill",
+      "intro": {
+        "kpop": "¿Son los sinónimos de BTS perfectos o parciales?",
+        "ballet": "¿Son los sinónimos de ballet perfectos o parciales?",
+        "princesas": "¿Son los sinónimos del cuento perfectos o parciales?",
+        "h2o": "¿Son los sinónimos del océano perfectos o parciales?",
+        "brainrot": "¿Son los sinónimos de los memes perfectos o parciales?",
+        "default": "¿Son la mayoría de sinónimos perfectos o parciales?"
+      },
+      "q": "¿Cuál es la diferencia entre \"sinónimo perfecto\" y \"sinónimo parcial\"?",
+      "sent": "En español, la mayoría de los sinónimos son _____: tienen matices distintos.",
+      "blanks": [
+        "parciales",
+        "perfectos",
+        "iguales",
+        "idénticos"
+      ],
+      "ok": 0,
+      "pts": 30,
+      "exp": "Los <b>sinónimos perfectos</b> son raros. La mayoría son <b>parciales</b>: \"casa/hogar\", \"comer/degustar\"."
+    },
+    {
+      "id": "si23",
+      "lv": 4,
+      "type": "wordsearch",
+      "q": "Busca estos sinónimos de \"grande\":",
+      "words": [
+        "ENORME",
+        "GIGANTE",
+        "INMENSO",
+        "VASTO",
+        "COLOSAL"
+      ],
+      "pts": 20,
+      "exp": "Todos son sinónimos de \"grande\": expresan tamaño muy superior a lo normal."
+    },
+    {
+      "id": "si24",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál es un sinónimo de \"melancólico\"?",
+      "opts": [
+        "alegre",
+        "triste",
+        "eufórico",
+        "contento"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "\"<b>Triste</b>\" es sinónimo de \"melancólico\": los dos expresan tristeza o pena.",
+      "intro": {
+        "kpop": "Una canción melancólica de BTS. ¿Cuál es sinónimo de \"melancólico\"?",
+        "ballet": "La danza melancólica del ballet. ¿Cuál es sinónimo?",
+        "default": "¿Cuál es un sinónimo de \"melancólico\"?"
+      }
+    },
+    {
+      "id": "si25",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige el antónimo.",
+      "sent": "El antónimo de \"generosidad\" es \"_____\".",
+      "blanks": [
+        "tacañería",
+        "bondad",
+        "esplendidez",
+        "filantropía"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Tacañería</b>\" es el antónimo de \"generosidad\": la cualidad de no querer dar.",
+      "intro": {
+        "kpop": "¿Cuál es el antónimo de \"generosidad\"?",
+        "default": "¿Cuál es el antónimo de \"generosidad\"?"
+      }
+    },
+    {
+      "id": "si26",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál es el sinónimo más preciso de \"perspicaz\"?",
+      "opts": [
+        "inteligente",
+        "astuto",
+        "listo",
+        "sagaz"
+      ],
+      "ok": 3,
+      "pts": 25,
+      "exp": "\"<b>Sagaz</b>\" es el sinónimo más preciso: los dos significan que se percibe y comprende con agudeza e inteligencia.",
+      "intro": {
+        "kpop": "BTS es perspicaz en sus letras. ¿Cuál es el sinónimo más preciso?",
+        "default": "¿Cuál es el sinónimo más preciso de \"perspicaz\"?"
+      }
+    },
+    {
+      "id": "si27",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuál es un sinónimo de \"casa\"?",
+      "opts": [
+        "coche",
+        "hogar",
+        "calle",
+        "jardín"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "\"<b>Hogar</b>\" es sinónimo de \"casa\": el lugar donde vivimos.",
+      "intro": {
+        "kpop": "BTS tiene un hogar en Seúl. ¿Cuál es sinónimo de \"casa\"?",
+        "ballet": "El hogar de la bailarina está cerca del teatro. ¿Cuál es sinónimo de \"casa\"?",
+        "princesas": "El hogar de la princesa es el castillo. ¿Cuál es sinónimo de \"casa\"?",
+        "default": "¿Cuál es un sinónimo de \"casa\"?"
+      }
+    },
+    {
+      "id": "si28",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál es el antónimo de \"dulce\"?",
+      "opts": [
+        "suave",
+        "amargo",
+        "salado",
+        "agrio"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "\"<b>Amargo</b>\" es el antónimo de \"dulce\": son sabores opuestos.",
+      "intro": {
+        "kpop": "La canción dulce de BTS vs la letra amarga. ¿Cuál es el antónimo de \"dulce\"?",
+        "ballet": "El caramelo dulce vs el chocolate amargo. ¿Cuál es el antónimo?",
+        "default": "¿Cuál es el antónimo de \"dulce\"?"
+      }
+    },
+    {
+      "id": "si29",
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige el sinónimo.",
+      "sent": "Un sinónimo de \"mirar\" es \"_____\".",
+      "blanks": [
+        "observar",
+        "escuchar",
+        "hablar",
+        "correr"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Observar</b>\" es sinónimo de \"mirar\": los dos significan usar la vista para ver.",
+      "intro": {
+        "kpop": "BTS observa el público desde el escenario. ¿Cuál es sinónimo de \"mirar\"?",
+        "ballet": "La bailarina observa el espejo. ¿Cuál es sinónimo de \"mirar\"?",
+        "default": "¿Cuál es un sinónimo de \"mirar\"?"
+      }
+    },
+    {
+      "id": "si30",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál es un sinónimo de \"antiguo\"?",
+      "opts": [
+        "moderno",
+        "nuevo",
+        "viejo",
+        "reciente"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Viejo</b>\" es sinónimo de \"antiguo\": los dos se refieren a algo de hace mucho tiempo.",
+      "intro": {
+        "kpop": "Un instrumento antiguo en el videoclip de BTS. ¿Cuál es sinónimo de \"antiguo\"?",
+        "princesas": "El castillo antiguo de la princesa. ¿Cuál es sinónimo de \"antiguo\"?",
+        "default": "¿Cuál es un sinónimo de \"antiguo\"?"
+      }
+    },
+    {
+      "id": "si31",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál es el antónimo de \"paciente\"?",
+      "opts": [
+        "tranquilo",
+        "sereno",
+        "impaciente",
+        "calmado"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Impaciente</b>\" es el antónimo de \"paciente\": uno espera con calma, el otro no puede esperar.",
+      "intro": {
+        "kpop": "ARMY es paciente esperando a BTS. ¿Cuál es el antónimo de \"paciente\"?",
+        "princesas": "La princesa era paciente. ¿Cuál es el antónimo?",
+        "default": "¿Cuál es el antónimo de \"paciente\"?"
+      }
+    },
+    {
+      "id": "si32",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige el sinónimo.",
+      "sent": "Un sinónimo de \"gracioso\" es \"_____\".",
+      "blanks": [
+        "divertido",
+        "aburrido",
+        "serio",
+        "triste"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Divertido</b>\" es sinónimo de \"gracioso\": los dos expresan que hace reír.",
+      "intro": {
+        "kpop": "BTS es muy gracioso en los programas de TV. ¿Cuál es sinónimo de \"gracioso\"?",
+        "brainrot": "Tralalero es muy gracioso. ¿Cuál es sinónimo de \"gracioso\"?",
+        "default": "¿Cuál es un sinónimo de \"gracioso\"?"
+      }
+    },
+    {
+      "id": "si33",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál es el antónimo de \"ruidoso\"?",
+      "opts": [
+        "tranquilo",
+        "silencioso",
+        "callado",
+        "todos son antónimos"
+      ],
+      "ok": 3,
+      "pts": 20,
+      "exp": "\"<b>Tranquilo, silencioso y callado</b>\" son todos antónimos de \"ruidoso\".",
+      "intro": {
+        "kpop": "El concierto de BTS es ruidoso. ¿Cuáles son antónimos de \"ruidoso\"?",
+        "default": "¿Cuál es el antónimo de \"ruidoso\"?"
+      }
+    },
+    {
+      "id": "si34",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál es el sinónimo más culto de \"miedo\"?",
+      "opts": [
+        "temor",
+        "pánico",
+        "terror",
+        "pavor"
+      ],
+      "ok": 0,
+      "pts": 25,
+      "exp": "\"<b>Temor</b>\" es el más cercano en registro formal. Pánico, terror y pavor expresan un miedo más intenso.",
+      "intro": {
+        "kpop": "BTS canta sobre el temor. ¿Cuál es el sinónimo más preciso de \"miedo\"?",
+        "default": "¿Cuál es el sinónimo más formal de \"miedo\"?"
+      }
+    },
+    {
+      "id": "si35",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige el antónimo más preciso.",
+      "sent": "El antónimo más preciso de \"claridad\" es \"_____\".",
+      "blanks": [
+        "oscuridad",
+        "penumbra",
+        "sombra",
+        "tiniebla"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Oscuridad</b>\" es el antónimo más preciso de \"claridad\". Penumbra, sombra y tiniebla son parciales.",
+      "intro": {
+        "kpop": "BTS canta sobre la oscuridad y la claridad. ¿Cuál es el antónimo de \"claridad\"?",
+        "default": "¿Cuál es el antónimo más preciso de \"claridad\"?"
+      }
+    },
+    {
+      "id": "si36",
+      "lv": 5,
+      "type": "crossword",
+      "clue": "Antónimo de \"amor\" (5 letras)",
+      "answer": "ODIO",
+      "pts": 25,
+      "exp": "\"<b>Odio</b>\" es el antónimo de \"amor\": el sentimiento contrario, de rechazo y aversión.",
+      "intro": {
+        "kpop": "BTS canta sobre el amor. ¿Cuál es el antónimo de 5 letras?",
+        "default": "Antónimo de \"amor\" (4 letras)"
+      }
+    },
+    {
+      "id": "si37",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuál es un sinónimo de \"casa\"?",
+      "opts": [
+        "coche",
+        "hogar",
+        "calle",
+        "jardín"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "\"<b>Hogar</b>\" es sinónimo de \"casa\".",
+      "intro": {
+        "kpop": "BTS tiene un hogar en Seúl. ¿Cuál es sinónimo de \"casa\"?",
+        "princesas": "El hogar de la bailarina. ¿Cuál es sinónimo de \"casa\"?",
+        "brainrot": "El hogar de la princesa es el castillo. ¿Cuál es sinónimo de \"casa\"?",
+        "default": "¿Cuál es un sinónimo de \"casa\"?"
+      }
+    },
+    {
+      "id": "si38",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuál es el antónimo de \"dulce\"?",
+      "opts": [
+        "suave",
+        "amargo",
+        "salado",
+        "tibio"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "\"<b>Amargo</b>\" es el antónimo de \"dulce\".",
+      "intro": {
+        "kpop": "La canción dulce vs la letra amarga. ¿Cuál es el antónimo de \"dulce\"?",
+        "princesas": "El caramelo dulce vs el limón amargo. ¿Cuál es el antónimo?",
+        "brainrot": "¿Cuál es el antónimo de \"dulce\"?",
+        "default": "¿Cuál es el antónimo de \"dulce\"?"
+      }
+    },
+    {
+      "id": "si39",
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige el sinónimo.",
+      "sent": "Un sinónimo de \"mirar\" es \"_____\".",
+      "blanks": [
+        "observar",
+        "escuchar",
+        "hablar",
+        "correr"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Observar</b>\" es sinónimo de \"mirar\".",
+      "intro": {
+        "kpop": "BTS observa el público. ¿Cuál es sinónimo de \"mirar\"?",
+        "princesas": "La bailarina se observa en el espejo. ¿Cuál es sinónimo de \"mirar\"?",
+        "brainrot": "¿Cuál es un sinónimo de \"mirar\"?",
+        "default": "¿Cuál es un sinónimo de \"mirar\"?"
+      }
+    },
+    {
+      "id": "si40",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál es un sinónimo de \"contento\"?",
+      "opts": [
+        "triste",
+        "aburrido",
+        "feliz",
+        "serio"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "\"<b>Feliz</b>\" es sinónimo de \"contento\".",
+      "intro": {
+        "kpop": "ARMY está contento con BTS. ¿Cuál es sinónimo?",
+        "princesas": "La bailarina está contenta tras actuar. ¿Cuál es sinónimo?",
+        "brainrot": "La princesa está contenta. ¿Cuál es sinónimo de \"contento\"?",
+        "default": "¿Cuál es un sinónimo de \"contento\"?"
+      }
+    },
+    {
+      "id": "si41",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál es un sinónimo de \"antiguo\"?",
+      "opts": [
+        "moderno",
+        "nuevo",
+        "viejo",
+        "reciente"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Viejo</b>\" es sinónimo de \"antiguo\".",
+      "intro": {
+        "kpop": "Un instrumento antiguo en el videoclip de BTS. ¿Cuál es sinónimo?",
+        "princesas": "El teatro antiguo de ballet. ¿Cuál es sinónimo de \"antiguo\"?",
+        "brainrot": "El castillo antiguo. ¿Cuál es sinónimo de \"antiguo\"?",
+        "default": "¿Cuál es un sinónimo de \"antiguo\"?"
+      }
+    },
+    {
+      "id": "si42",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál es el antónimo de \"paciente\"?",
+      "opts": [
+        "tranquilo",
+        "sereno",
+        "impaciente",
+        "calmado"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Impaciente</b>\" es el antónimo de \"paciente\".",
+      "intro": {
+        "kpop": "ARMY es paciente esperando a BTS. ¿Cuál es el antónimo?",
+        "princesas": "La bailarina es paciente en los ensayos. ¿Cuál es el antónimo?",
+        "brainrot": "La princesa fue paciente. ¿Cuál es el antónimo de \"paciente\"?",
+        "default": "¿Cuál es el antónimo de \"paciente\"?"
+      }
+    },
+    {
+      "id": "si43",
+      "lv": 3,
+      "type": "fill",
+      "q": "Elige el sinónimo.",
+      "sent": "Un sinónimo de \"gracioso\" es \"_____\".",
+      "blanks": [
+        "divertido",
+        "aburrido",
+        "serio",
+        "triste"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Divertido</b>\" es sinónimo de \"gracioso\".",
+      "intro": {
+        "kpop": "BTS es muy gracioso en los programas de TV. ¿Cuál es sinónimo?",
+        "princesas": "Tralalero es muy gracioso. ¿Cuál es sinónimo de \"gracioso\"?",
+        "brainrot": "¿Cuál es un sinónimo de \"gracioso\"?",
+        "default": "¿Cuál es un sinónimo de \"gracioso\"?"
+      }
+    },
+    {
+      "id": "si44",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál es el antónimo de \"generoso\"?",
+      "opts": [
+        "tacaño",
+        "dadivoso",
+        "espléndido",
+        "liberal"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Tacaño</b>\" es el antónimo de \"generoso\".",
+      "intro": {
+        "kpop": "BTS es generoso con ARMY. ¿Cuál es el antónimo de \"generoso\"?",
+        "princesas": "La bruja es tacaña y la princesa generosa. ¿Cuál es el antónimo?",
+        "brainrot": "¿Cuál es el antónimo de \"generoso\"?",
+        "default": "¿Cuál es el antónimo de \"generoso\"?"
+      }
+    },
+    {
+      "id": "si45",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál es el antónimo de \"recordar\"?",
+      "opts": [
+        "memorizar",
+        "aprender",
+        "olvidar",
+        "estudiar"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "\"<b>Olvidar</b>\" es el antónimo de \"recordar\".",
+      "intro": {
+        "kpop": "BTS recuerda sus comienzos. ¿Cuál es el antónimo de \"recordar\"?",
+        "princesas": "La bailarina recuerda los pasos. ¿Cuál es el antónimo?",
+        "brainrot": "¿Cuál es el antónimo de \"recordar\"?",
+        "default": "¿Cuál es el antónimo de \"recordar\"?"
+      }
+    },
+    {
+      "id": "si46",
+      "lv": 4,
+      "type": "wordsearch",
+      "q": "Busca estos sinónimos de \"grande\":",
+      "words": [
+        "ENORME",
+        "GIGANTE",
+        "INMENSO",
+        "VASTO",
+        "COLOSAL"
+      ],
+      "pts": 20,
+      "exp": "Todos son sinónimos de \"grande\": expresan tamaño muy superior a lo normal."
+    },
+    {
+      "id": "si47",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál es un sinónimo de \"melancólico\"?",
+      "opts": [
+        "alegre",
+        "triste",
+        "eufórico",
+        "optimista"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "\"<b>Triste</b>\" es sinónimo de \"melancólico\".",
+      "intro": {
+        "kpop": "Una canción melancólica de BTS. ¿Cuál es sinónimo de \"melancólico\"?",
+        "princesas": "El ballet melancólico. ¿Cuál es sinónimo?",
+        "brainrot": "¿Cuál es un sinónimo de \"melancólico\"?",
+        "default": "¿Cuál es un sinónimo de \"melancólico\"?"
+      }
+    },
+    {
+      "id": "si48",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige el antónimo.",
+      "sent": "El antónimo de \"generosidad\" es \"_____\".",
+      "blanks": [
+        "tacañería",
+        "bondad",
+        "esplendidez",
+        "filantropía"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Tacañería</b>\" es el antónimo de \"generosidad\".",
+      "intro": {
+        "kpop": "¿Cuál es el antónimo de \"generosidad\"?",
+        "default": "¿Cuál es el antónimo de \"generosidad\"?"
+      }
+    },
+    {
+      "id": "si49",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál es el sinónimo más preciso de \"perspicaz\"?",
+      "opts": [
+        "listo",
+        "inteligente",
+        "astuto",
+        "sagaz"
+      ],
+      "ok": 3,
+      "pts": 25,
+      "exp": "\"<b>Sagaz</b>\" es el más preciso: percepción aguda e inteligencia práctica.",
+      "intro": {
+        "kpop": "BTS es perspicaz en sus letras. ¿Cuál es el sinónimo más preciso?",
+        "default": "¿Cuál es el sinónimo más preciso de \"perspicaz\"?"
+      }
+    },
+    {
+      "id": "si50",
+      "lv": 5,
+      "type": "crossword",
+      "clue": "Antónimo de \"amor\" (4 letras)",
+      "answer": "ODIO",
+      "pts": 25,
+      "exp": "\"<b>Odio</b>\" es el antónimo de \"amor\": el sentimiento contrario.",
+      "intro": {
+        "kpop": "BTS canta sobre el amor. ¿Cuál es el antónimo de 4 letras?",
+        "princesas": "La bruja siente odio. ¿Cuál es el antónimo de \"amor\" de 4 letras?",
+        "brainrot": "Tralalero pregunta: ¿cuál es el antónimo de \"amor\"? (4 letras)",
+        "default": "Antónimo de \"amor\" (4 letras)"
+      }
+    },
+    {
+      "id": "si51",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál de estos NO es antónimo de \"alegre\"?",
+      "opts": [
+        "triste",
+        "melancólico",
+        "eufórico",
+        "apesadumbrado"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "\"<b>Eufórico</b>\" NO es antónimo de \"alegre\": la euforia es alegría intensa. Los demás sí son antónimos.",
+      "intro": {
+        "default": "¿Cuál de estos NO es antónimo de \"alegre\"?"
+      }
     }
   ]
 }

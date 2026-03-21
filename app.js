@@ -79,7 +79,7 @@ const StateRepo = (() => {
     level: 1, xp: 0, xpNext: XP_PER_LEVEL_BASE,
     points: 0, streak: 0, lastDay: null,
     theme: 'kpop',
-    done: {}, stars: {}, badges: {}, mistakes: {},
+    done: {}, stars: {}, badges: [], mistakes: {},
     totalCorrect: 0, perfectRuns: 0, fastAnswers: 0,
     maxCombo: 0, crosswords: 0, wordSearches: 0,
     // Screen time
@@ -95,8 +95,15 @@ const StateRepo = (() => {
     load() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
-        if (raw) _state = { ...DEFAULT, ...JSON.parse(raw) };
-      } catch { /* ignore corrupt data */ }
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          // Normalize badges: old versions stored as object {}, new version is array []
+          if (parsed.badges && !Array.isArray(parsed.badges)) {
+            parsed.badges = Object.keys(parsed.badges);
+          }
+          _state = { ...DEFAULT, ...parsed };
+        }
+      } catch { _state = { ...DEFAULT }; }
     },
     save() {
       try { localStorage.setItem(STORAGE_KEY, JSON.stringify(_state)); } catch { /* quota exceeded */ }
@@ -692,8 +699,14 @@ const GameSession = (() => {
   let _tStart = 0, _topicId = '', _level = 1, _numQ = 5;
   let _answered = false;
 
+  // ── No-repeat tracking ───────────────────────────────────
+  // _seenIds tracks all question IDs shown in this session.
+  // Questions are only repeated once every unique ID has been seen.
+  let _seenIds = new Set();
+
   function start(topicId, level, numQuestions) {
     _topicId = topicId; _level = level; _numQ = numQuestions || 5;
+    _seenIds = new Set();  // reset no-repeat tracker per session
     _questions = _buildQuestions(topicId, level, _numQ);
     _idx = 0; _score = 0; _correct = 0; _combo = 0; _maxCombo = 0;
     _lives = MAX_LIVES; _tStart = Date.now(); _answered = false;
@@ -704,40 +717,61 @@ const GameSession = (() => {
     const s = StateRepo.get();
     const mistakes = s.mistakes || {};
 
-    // Get questions: first try exact level, then expand to levels <= requested
+    // Get pool for this level (fallback: expand to all levels if needed)
     let pool = ContentRegistry.getByTopicAndLevel(topicId, level);
-
-    // If pool is empty, grab everything available
-    if (pool.length === 0) {
-      pool = ContentRegistry.getByTopicAndLevel(topicId, 99);
-    }
+    if (pool.length === 0) pool = (ContentRegistry._questions[topicId] || []);
     if (pool.length === 0) return [];
 
-    // Sort: questions with most mistakes first (spaced repetition), rest shuffled
-    const withErrors = pool
-      .filter(q => (mistakes[q.id] || 0) > 0)
-      .sort((a, b) => (mistakes[b.id] || 0) - (mistakes[a.id] || 0));
-    const fresh = pool
-      .filter(q => !(mistakes[q.id] || 0))
-      .sort(() => Math.random() - 0.5);
+    // Split: unseen first (no-repeat guarantee), then seen
+    const unseen = pool.filter(q => !_seenIds.has(q.id));
+    const seen   = pool.filter(q =>  _seenIds.has(q.id));
 
-    const ordered = [...withErrors, ...fresh];
+    // Within each group: prioritise questions the player got wrong, then shuffle
+    const sortByMistakes = arr => {
+      const withErr = arr.filter(q => (mistakes[q.id] || 0) > 0)
+                         .sort((a, b) => (mistakes[b.id]||0) - (mistakes[a.id]||0));
+      const fresh   = arr.filter(q => !(mistakes[q.id] || 0))
+                         .sort(() => Math.random() - 0.5);
+      return [...withErr, ...fresh];
+    };
 
-    // If pool has enough unique questions, use them directly
-    if (ordered.length >= limit) {
-      return ordered.slice(0, limit);
-    }
+    const ordered = [...sortByMistakes(unseen), ...sortByMistakes(seen)];
 
-    // Pool is smaller than limit: cycle through questions (shuffle each pass)
-    // This ensures "partida larga" always delivers the requested number
+    // Build the session list, cycling if pool < limit
+    // Anti-consecutive-duplicate: if the next question would repeat the last one,
+    // swap it with the one after (or skip to the next cycle pass).
     const result = [];
-    let pass = [...ordered];
+    const pass   = [...ordered];
+    let lastId   = null;
+
     while (result.length < limit) {
       if (pass.length === 0) {
-        // Reshuffle pool for next cycle
-        pass = [...ordered].sort(() => Math.random() - 0.5);
+        // All questions exhausted: start a new shuffled cycle
+        _seenIds.clear();
+        pass.push(...[...pool].sort(() => Math.random() - 0.5));
       }
-      result.push(pass.shift());
+
+      // If only one question left in pool and it would repeat, just use it
+      if (pool.length === 1) {
+        const q = pass.shift();
+        _seenIds.add(q.id);
+        result.push(q);
+        lastId = q.id;
+        continue;
+      }
+
+      // Avoid placing the same question consecutively
+      if (pass[0]?.id === lastId && pass.length > 1) {
+        // Swap with the next available question
+        const tmp = pass[0];
+        pass[0] = pass[1];
+        pass[1] = tmp;
+      }
+
+      const q = pass.shift();
+      _seenIds.add(q.id);
+      result.push(q);
+      lastId = q.id;
     }
     return result;
   }
@@ -880,7 +914,7 @@ const GameSession = (() => {
     const prevDone  = s.done[_topicId] || 0;
     const newDone   = pct >= 0.5 ? Math.max(prevDone, _level) : prevDone;
     const starsKey  = `${_topicId}_${_level}`;
-    const prevBadges = [...s.badges];
+    const prevBadges = Array.isArray(s.badges) ? [...s.badges] : [];
 
     // Streak update
     const today     = new Date().toDateString();
@@ -898,7 +932,10 @@ const GameSession = (() => {
 
     // Check for new badges
     const newBadges = TROPHIES.filter(t => !prevBadges.includes(t.id) && t.check(StateRepo.get()));
-    if (newBadges.length) StateRepo.patch({ badges: [...StateRepo.get().badges, ...newBadges.map(t => t.id)] });
+    if (newBadges.length) {
+      const cur = Array.isArray(StateRepo.get().badges) ? StateRepo.get().badges : [];
+      StateRepo.patch({ badges: [...cur, ...newBadges.map(t => t.id)] });
+    }
 
     EventBus.emit('session:end', {
       score: _score, correct: _correct, total,
@@ -1022,7 +1059,8 @@ const UI = (() => {
     const grid = document.getElementById('trophy-grid');
     if (!grid) return;
     grid.innerHTML = TROPHIES.map(t => {
-      const unlocked = s.badges.includes(t.id);
+      const badgeList = Array.isArray(s.badges) ? s.badges : [];
+      const unlocked = badgeList.includes(t.id);
       return `
         <div class="trophy-item ${unlocked ? 'trophy-on' : 'trophy-off'}" title="${t.hint}">
           <span class="trophy-em">${t.em}</span>

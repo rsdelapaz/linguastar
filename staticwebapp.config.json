@@ -1,0 +1,16 @@
+{
+  "mimeTypes": {
+    ".json": "application/json"
+  },
+  "globalHeaders": {
+    "Cache-Control": "public, max-age=86400"
+  },
+  "routes": [
+    {
+      "route": "/topics/*.json",
+      "headers": {
+        "Cache-Control": "public, max-age=3600"
+      }
+    }
+  ]
+}

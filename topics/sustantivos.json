@@ -3,146 +3,58 @@
     "id": "sustantivos",
     "name": "Sustantivos",
     "icon": "🏷️",
-    "version": "1.0"
+    "version": "1.1"
   },
   "questions": [
     {
       "id": "su01",
       "lv": 1,
       "type": "mcq",
-      "intro": {
-        "kpop": "Seúl es la ciudad de BTS. ¿Qué tipo de sustantivo es \"Seúl\"?",
-        "ballet": "El Bolshoi es un teatro famoso. ¿Qué tipo de sustantivo es \"Bolshoi\"?",
-        "princesas": "Arendelle es el reino de Elsa. ¿Qué tipo de sustantivo es \"Arendelle\"?",
-        "h2o": "Mako Island es la isla de las sirenas. ¿Qué tipo de sustantivo es \"Mako\"?",
-        "brainrot": "Italia es la patria de Tralalero. ¿Qué tipo de sustantivo es \"Italia\"?",
-        "default": "¿Cuál de estas palabras es un sustantivo PROPIO?"
-      },
       "q": "¿Cuál de estas palabras es un sustantivo PROPIO?",
-      "opts": {
-        "kpop": [
-          "ciudad",
-          "música",
-          "Seúl",
-          "canción"
-        ],
-        "ballet": [
-          "teatro",
-          "danza",
-          "Bolshoi",
-          "bailarina"
-        ],
-        "princesas": [
-          "castillo",
-          "magia",
-          "Arendelle",
-          "princesa"
-        ],
-        "h2o": [
-          "océano",
-          "magia",
-          "Mako",
-          "sirena"
-        ],
-        "brainrot": [
-          "canción",
-          "baile",
-          "Italia",
-          "meme"
-        ],
-        "default": [
-          "ciudad",
-          "perro",
-          "Madrid",
-          "libro"
-        ]
-      },
-      "ok": {
-        "kpop": 2,
-        "ballet": 2,
-        "princesas": 2,
-        "h2o": 2,
-        "brainrot": 2,
-        "default": 2
-      },
+      "opts": [
+        "ciudad",
+        "música",
+        "Madrid",
+        "canción"
+      ],
+      "ok": 2,
       "pts": 10,
-      "exp": "Los sustantivos <b>propios</b> nombran algo único y específico. Se escriben con mayúscula."
+      "exp": "Los sustantivos <b>propios</b> nombran algo único y específico. Se escriben con mayúscula.",
+      "intro": {
+        "kpop": "¿Cuál de estas palabras es nombre propio de ciudad de BTS?",
+        "ballet": "¿Cuál es el nombre propio del teatro más famoso de Rusia?",
+        "princesas": "¿Cuál es el nombre propio del reino de Elsa?",
+        "brainrot": "¿Cuál de estas palabras es nombre propio del país de Tralalero?",
+        "default": "¿Cuál de estas palabras es un sustantivo PROPIO?"
+      }
     },
     {
       "id": "su02",
       "lv": 1,
       "type": "mcq",
-      "intro": {
-        "kpop": "BTS escucha música. ¿Qué tipo de sustantivo es \"música\"?",
-        "ballet": "La bailarina practica danza. ¿Qué tipo de sustantivo es \"danza\"?",
-        "princesas": "Cenicienta vive en un castillo. ¿Qué tipo de sustantivo es \"castillo\"?",
-        "h2o": "Emma nada en el océano. ¿Qué tipo de sustantivo es \"océano\"?",
-        "brainrot": "Tralalero canta una canción. ¿Qué tipo de sustantivo es \"canción\"?",
-        "default": "¿Cuál de estas palabras es un sustantivo COMÚN?"
-      },
       "q": "¿Cuál de estas palabras es un sustantivo COMÚN?",
-      "opts": {
-        "kpop": [
-          "Seúl",
-          "BTS",
-          "música",
-          "Jimin"
-        ],
-        "ballet": [
-          "Bolshoi",
-          "María",
-          "danza",
-          "París"
-        ],
-        "princesas": [
-          "Arendelle",
-          "Elsa",
-          "castillo",
-          "Disney"
-        ],
-        "h2o": [
-          "Mako",
-          "Emma",
-          "océano",
-          "Australia"
-        ],
-        "brainrot": [
-          "Italia",
-          "Tralalero",
-          "canción",
-          "Roma"
-        ],
-        "default": [
-          "Lucía",
-          "España",
-          "río",
-          "Amazonas"
-        ]
-      },
-      "ok": {
-        "kpop": 2,
-        "ballet": 2,
-        "princesas": 2,
-        "h2o": 2,
-        "brainrot": 2,
-        "default": 2
-      },
+      "opts": [
+        "Seúl",
+        "BTS",
+        "música",
+        "Jimin"
+      ],
+      "ok": 2,
       "pts": 10,
-      "exp": "Los sustantivos <b>comunes</b> nombran cosas genéricas. Se escriben en minúscula."
+      "exp": "Los sustantivos <b>comunes</b> nombran cosas genéricas. Se escriben en minúscula.",
+      "intro": {
+        "kpop": "¿Cuál de estas palabras no es un nombre propio de BTS?",
+        "ballet": "¿Cuál de estas palabras es sustantivo común, no nombre propio?",
+        "princesas": "¿Cuál es sustantivo común en el cuento de Cenicienta?",
+        "brainrot": "¿Cuál de estas palabras del mundo brainrot es sustantivo común?",
+        "default": "¿Cuál de estas palabras es un sustantivo COMÚN?"
+      }
     },
     {
       "id": "su03",
       "lv": 1,
       "type": "fill",
-      "intro": {
-        "kpop": "BTS canta sobre el amor. ¿Qué tipo de sustantivo es \"amor\"?",
-        "ballet": "Las bailarinas sienten pasión por la danza. ¿Qué tipo de sustantivo es \"pasión\"?",
-        "princesas": "Cenicienta tiene mucha esperanza. ¿Qué tipo de sustantivo es \"esperanza\"?",
-        "h2o": "Las sirenas tienen libertad en el océano. ¿Qué tipo de sustantivo es \"libertad\"?",
-        "brainrot": "Tralalero transmite alegría. ¿Qué tipo de sustantivo es \"alegría\"?",
-        "default": "¿Qué tipo de sustantivo es \"amor\"?"
-      },
-      "q": "¿Qué tipo de sustantivo es \"amor\"?",
+      "q": "Elige el tipo correcto.",
       "sent": "El sustantivo \"amor\" es _____ porque no lo puedes tocar.",
       "blanks": [
         "abstracto",
@@ -152,20 +64,17 @@
       ],
       "ok": 0,
       "pts": 10,
-      "exp": "<b>Abstracto</b>: el amor no se puede tocar ni ver. Nombra sentimientos, ideas y cualidades."
+      "exp": "<b>Abstracto</b>: el amor no se puede tocar ni ver. Nombra sentimientos e ideas.",
+      "intro": {
+        "kpop": "BTS canta sobre el amor. ¿Qué tipo de sustantivo es \"amor\"?",
+        "ballet": "Las bailarinas sienten pasión. ¿Qué tipo es \"pasión\"?",
+        "default": "¿Qué tipo de sustantivo es \"amor\"?"
+      }
     },
     {
       "id": "su04",
-      "lv": 2,
+      "lv": 1,
       "type": "mcq",
-      "intro": {
-        "kpop": "BTS se sienta en una silla en la entrevista. ¿Qué tipo de sustantivo es \"silla\"?",
-        "ballet": "La bailarina se sienta en la silla antes del ensayo. ¿Qué tipo es \"silla\"?",
-        "princesas": "Cenicienta se sentó en la silla de la cocina. ¿Qué tipo de sustantivo es?",
-        "h2o": "Emma se sentó en una silla. ¿Qué tipo de sustantivo es \"silla\"?",
-        "brainrot": "Cappuccino se sientan en una silla. ¿Qué tipo de sustantivo es?",
-        "default": "¿Cuál de estas es un sustantivo CONCRETO?"
-      },
       "q": "¿Cuál de estas es un sustantivo CONCRETO?",
       "opts": [
         "libertad",
@@ -174,21 +83,13 @@
         "bondad"
       ],
       "ok": 2,
-      "pts": 15,
-      "exp": "\"<b>Silla</b>\" es concreto: la puedes tocar y ver. Los concretos nombran cosas físicas."
+      "pts": 10,
+      "exp": "\"<b>Silla</b>\" es concreto: la puedes tocar y ver."
     },
     {
       "id": "su05",
-      "lv": 2,
+      "lv": 1,
       "type": "mcq",
-      "intro": {
-        "kpop": "BTS hizo un concierto en el bosque. ¿Qué tipo de sustantivo es \"bosque\"?",
-        "ballet": "La función es en el teatro. ¿Qué tipo de sustantivo es \"teatro\" en este contexto?",
-        "princesas": "Blancanieves vive en el bosque. ¿Qué tipo de sustantivo es \"bosque\"?",
-        "h2o": "Las sirenas nadan en un cardumen de peces. ¿Qué tipo es \"cardumen\"?",
-        "brainrot": "Tralalero voló sobre el bosque. ¿Qué tipo de sustantivo es \"bosque\"?",
-        "default": "¿Cuál de estas es un sustantivo COLECTIVO?"
-      },
       "q": "¿Cuál de estas es un sustantivo COLECTIVO?",
       "opts": [
         "árbol",
@@ -197,70 +98,845 @@
         "rama"
       ],
       "ok": 1,
-      "pts": 15,
-      "exp": "\"<b>Bosque</b>\" es colectivo: en singular nombra un conjunto de árboles."
+      "pts": 10,
+      "exp": "\"<b>Bosque</b>\" es colectivo: en singular nombra un conjunto de árboles.",
+      "intro": {
+        "kpop": "En el videoclip grabado en el bosque, ¿qué sustantivo es colectivo?",
+        "princesas": "Blancanieves vive en el bosque. ¿Cuál es sustantivo colectivo?",
+        "default": "¿Cuál de estas es un sustantivo COLECTIVO?"
+      }
     },
     {
       "id": "su06",
-      "lv": 3,
+      "lv": 2,
       "type": "mcq",
-      "intro": {
-        "kpop": "BTS filmó un videoclip bajo el mar con un \"cardumen\". ¿Qué es un \"cardumen\"?",
-        "h2o": "Las sirenas nadan entre un cardumen. ¿De qué animal es el colectivo \"cardumen\"?",
-        "princesas": "Ariel nadó junto a un cardumen. ¿De qué animal es ese colectivo?",
-        "brainrot": "Cappuccino vio un cardumen. ¿De qué animal es el colectivo \"cardumen\"?",
-        "default": "\"Cardumen\" es el nombre colectivo de:"
-      },
-      "q": "\"Cardumen\" es el nombre colectivo de:",
+      "q": "¿Cuál es el sustantivo colectivo de \"abejas\"?",
       "opts": [
-        "pájaros",
-        "peces",
-        "abejas",
-        "lobos"
+        "rebaño",
+        "enjambre",
+        "manada",
+        "bandada"
       ],
       "ok": 1,
-      "pts": 20,
-      "exp": "\"<b>Cardumen</b>\" = conjunto de peces. Otros: bandada (pájaros), enjambre (abejas), manada (lobos)."
+      "pts": 10,
+      "exp": "\"<b>Enjambre</b>\" = conjunto de abejas. Rebaño = ovejas, manada = lobos.",
+      "intro": {
+        "kpop": "En el jardín del camerino había un _____ de abejas. ¿Cuál es el colectivo?",
+        "ballet": "En el jardín del teatro había un _____ de abejas. ¿Cuál es?",
+        "princesas": "En el jardín del castillo de Bella había un _____ de abejas. ¿Cuál es?",
+        "brainrot": "Bombardiro pasó junto a un _____ de abejas. ¿Cuál es el colectivo?",
+        "default": "¿Cuál es el sustantivo colectivo de \"abejas\"?"
+      }
     },
     {
       "id": "su07",
-      "lv": 3,
-      "type": "fill",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál es el colectivo de \"peces\"?",
+      "opts": [
+        "bandada",
+        "jauría",
+        "cardumen",
+        "rebaño"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "\"<b>Cardumen</b>\" = conjunto de peces. Bandada = pájaros, jauría = lobos.",
       "intro": {
-        "kpop": "En el jardín del camerino de BTS había un enjambre. ¿Cuál es el colectivo de abejas?",
-        "ballet": "En el jardín del teatro había un enjambre de abejas. ¿Cómo se llama ese colectivo?",
-        "princesas": "En el jardín del castillo de Bella había un enjambre. ¿Cuál es el colectivo de abejas?",
-        "h2o": "Cerca de Mako Island había un enjambre de abejas. ¿Cómo se llama ese colectivo?",
-        "brainrot": "Bombardiro pasó junto a un enjambre. ¿Cuál es el colectivo de abejas?",
-        "default": "¿Cómo se llama el colectivo de abejas?"
-      },
-      "q": "¿Cómo se llama el colectivo de abejas?",
-      "sent": "El colectivo de abejas es \"_____\".",
+        "kpop": "En el videoclip submarino de BTS había un _____ de peces. ¿Cuál es?",
+        "h2o": "Las sirenas nadan entre un _____ de peces. ¿Cuál es el colectivo?",
+        "default": "¿Cuál es el sustantivo colectivo de \"peces\"?"
+      }
+    },
+    {
+      "id": "su08",
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige el colectivo correcto.",
+      "sent": "El colectivo de ovejas es \"_____\".",
       "blanks": [
-        "enjambre",
         "rebaño",
+        "enjambre",
         "manada",
         "bandada"
       ],
       "ok": 0,
-      "pts": 20,
-      "exp": "<b>Enjambre</b> = abejas. Rebaño = ovejas, manada = lobos, bandada = pájaros."
+      "pts": 10,
+      "exp": "\"<b>Rebaño</b>\" = conjunto de ovejas. Es concreto y colectivo.",
+      "intro": {
+        "kpop": "En el campo hay un _____ de ovejas. ¿Cuál es el colectivo?",
+        "default": "¿Cómo se llama el colectivo de ovejas?"
+      }
     },
     {
-      "id": "su08",
+      "id": "su09",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál es el colectivo de \"pájaros\"?",
+      "opts": [
+        "jauría",
+        "cardumen",
+        "enjambre",
+        "bandada"
+      ],
+      "ok": 3,
+      "pts": 10,
+      "exp": "\"<b>Bandada</b>\" = conjunto de pájaros. Jauría = perros, cardumen = peces.",
+      "intro": {
+        "kpop": "En el parque de Seúl vuelan los pájaros en _____. ¿Cuál es el colectivo?",
+        "ballet": "El decorado tiene una _____ de palomas. ¿Cuál es el colectivo?",
+        "default": "¿Cuál es el sustantivo colectivo de \"pájaros\"?"
+      }
+    },
+    {
+      "id": "su10",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál es la diferencia entre sustantivo individual y colectivo?",
+      "opts": [
+        "El individual nombra un conjunto, el colectivo uno solo",
+        "El colectivo nombra un conjunto en singular, el individual nombra uno",
+        "Son exactamente iguales",
+        "El colectivo siempre lleva plural"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "<b>Colectivo</b>: en singular ya nombra un grupo (bosque, rebaño). <b>Individual</b>: nombra un ser (árbol, oveja)."
+    },
+    {
+      "id": "su11",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras es un sustantivo ABSTRACTO?",
+      "opts": [
+        "mesa",
+        "perro",
+        "amistad",
+        "cielo"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Amistad</b>\" es abstracto: no se puede tocar, es un sentimiento o valor.",
+      "intro": {
+        "kpop": "BTS canta sobre la amistad de sus fans. ¿Cuál de estas es sustantivo abstracto?",
+        "ballet": "Las bailarinas sienten la emoción del escenario. ¿Cuál es abstracto?",
+        "princesas": "Cenicienta tiene esperanza. ¿Cuál de estas es sustantivo abstracto?",
+        "default": "¿Cuál de estas palabras es un sustantivo ABSTRACTO?"
+      }
+    },
+    {
+      "id": "su12",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál es el colectivo de \"estrellas\"?",
+      "opts": [
+        "galaxia",
+        "constelación",
+        "planetas",
+        "universo"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"<b>Constelación</b>\" = grupo de estrellas con una figura reconocible.",
+      "intro": {
+        "kpop": "BTS es una constelación de talentos. En astronomía, ¿qué es una \"constelación\"?",
+        "default": "¿Cuál es el sustantivo colectivo de \"estrellas\"?"
+      }
+    },
+    {
+      "id": "su13",
+      "lv": 3,
+      "type": "fill",
+      "q": "Elige el colectivo correcto.",
+      "sent": "Un _____ de lobos atacó al rebaño.",
+      "blanks": [
+        "manada",
+        "enjambre",
+        "bandada",
+        "cardumen"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Manada</b>\" = conjunto de lobos (u otros mamíferos que van en grupo).",
+      "intro": {
+        "kpop": "En el videoclip de BTS aparece una _____ de lobos. ¿Cuál es el colectivo?",
+        "princesas": "En el bosque de Blancanieves había una _____ de lobos. ¿Cuál es?",
+        "default": "¿Cuál es el sustantivo colectivo de \"lobos\"?"
+      }
+    },
+    {
+      "id": "su14",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Qué tipo de sustantivo es \"biblioteca\"?",
+      "opts": [
+        "Abstracto y colectivo",
+        "Concreto y colectivo",
+        "Abstracto e individual",
+        "Concreto e individual"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"<b>Biblioteca</b>\" es concreto (existe físicamente) y colectivo (contiene muchos libros).",
+      "intro": {
+        "kpop": "La biblioteca donde BTS va a leer. ¿Qué tipo de sustantivo es?",
+        "princesas": "La biblioteca del castillo de Bella. ¿Qué tipo de sustantivo es?",
+        "default": "¿Qué tipo de sustantivo es \"biblioteca\"?"
+      }
+    },
+    {
+      "id": "su15",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál es la característica de los sustantivos propios?",
+      "opts": [
+        "Van en minúscula",
+        "Nombran cosas únicas y van con mayúscula",
+        "Son siempre abstractos",
+        "Solo son nombres de personas"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "Los sustantivos <b>propios</b> nombran algo único e irrepetible, y siempre llevan mayúscula."
+    },
+    {
+      "id": "su16",
+      "lv": 4,
+      "type": "wordsearch",
+      "q": "Busca estos sustantivos colectivos:",
+      "words": [
+        "MANADA",
+        "ENJAMBRE",
+        "REBANHO",
+        "CARDUMEN",
+        "BANDADA"
+      ],
+      "pts": 20,
+      "exp": "Cada animal tiene su propio nombre colectivo. ¡Apréndelos!"
+    },
+    {
+      "id": "su17",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Qué tipo de sustantivo es \"equipo\"?",
+      "opts": [
+        "Individual y abstracto",
+        "Colectivo y concreto",
+        "Individual y concreto",
+        "Abstracto y colectivo"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "\"<b>Equipo</b>\" = grupo de personas que trabajan juntas. Concreto y colectivo.",
+      "intro": {
+        "kpop": "El equipo de BTS tiene muchos miembros. ¿Qué tipo de sustantivo es \"equipo\"?",
+        "ballet": "El equipo de la academia de ballet. ¿Qué tipo de sustantivo es?",
+        "default": "¿Qué tipo de sustantivo es \"equipo\"?"
+      }
+    },
+    {
+      "id": "su18",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige el tipo de sustantivo correcto.",
+      "sent": "La palabra \"tristeza\" es un sustantivo _____.",
+      "blanks": [
+        "abstracto",
+        "concreto",
+        "colectivo",
+        "propio"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Tristeza</b>\" es abstracto: es un sentimiento, no se puede tocar ni ver.",
+      "intro": {
+        "kpop": "BTS canta sobre la tristeza en algunas canciones. ¿Qué tipo de sustantivo es \"tristeza\"?",
+        "default": "¿Qué tipo de sustantivo es \"tristeza\"?"
+      }
+    },
+    {
+      "id": "su19",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál es el colectivo de \"perros\"?",
+      "opts": [
+        "manada",
+        "jauría",
+        "perrera",
+        "colmena"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "\"<b>Jauría</b>\" = conjunto de perros de caza. También se usa para grupos de perros en general.",
+      "intro": {
+        "kpop": "En la película de perros de BTS, ¿cuál es el colectivo?",
+        "princesas": "Los perros del castillo formaron una _____. ¿Cuál es el colectivo?",
+        "default": "¿Cuál es el sustantivo colectivo de \"perros\"?"
+      }
+    },
+    {
+      "id": "su20",
+      "lv": 4,
+      "type": "crossword",
+      "clue": "Sustantivo colectivo de árboles (6 letras)",
+      "answer": "BOSQUE",
+      "pts": 25,
+      "exp": "<b>Bosque</b>: conjunto de muchos árboles. Es concreto y colectivo.",
+      "intro": {
+        "kpop": "El lugar donde grabaron el videoclip de BTS rodeados de árboles (6 letras).",
+        "princesas": "El lugar donde vive Blancanieves, rodeado de árboles (6 letras).",
+        "default": "Sustantivo colectivo de árboles (6 letras)"
+      }
+    },
+    {
+      "id": "su21",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál es el colectivo de \"barcos\"?",
+      "opts": [
+        "flota",
+        "escuadra",
+        "armada",
+        "todas son correctas"
+      ],
+      "ok": 3,
+      "pts": 25,
+      "exp": "<b>Flota</b>, <b>escuadra</b> y <b>armada</b> son todos colectivos de barcos. Flota es el más general.",
+      "intro": {
+        "kpop": "¿Cuál es el colectivo de barcos? (¡hay más de uno correcto!)",
+        "default": "¿Cuál es el sustantivo colectivo de \"barcos\"?"
+      }
+    },
+    {
+      "id": "su22",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige el tipo correcto.",
+      "sent": "La palabra \"riqueza\" es un sustantivo _____ .",
+      "blanks": [
+        "abstracto",
+        "concreto",
+        "propio",
+        "colectivo"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Riqueza</b>\" es abstracto: es una cualidad o estado, no algo tangible.",
+      "intro": {
+        "kpop": "BTS canta sobre la riqueza del alma. ¿Qué tipo de sustantivo es \"riqueza\"?",
+        "default": "¿Qué tipo de sustantivo es \"riqueza\"?"
+      }
+    },
+    {
+      "id": "su23",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estos sustantivos puede ser propio Y común?",
+      "opts": [
+        "Madrid",
+        "mesa",
+        "luna",
+        "amor"
+      ],
+      "ok": 2,
+      "pts": 25,
+      "exp": "\"<b>Luna</b>\" es común cuando hablamos del satélite genérico, pero \"<b>la Luna</b>\" con mayúscula es el nombre propio del satélite de la Tierra.",
+      "intro": {
+        "kpop": "¿Cuál de estos sustantivos puede ser propio (nombre del astro) o común?",
+        "default": "¿Cuál de estos sustantivos puede ser propio Y común?"
+      }
+    },
+    {
+      "id": "su24",
+      "lv": 5,
+      "type": "wordsearch",
+      "q": "Busca estos sustantivos abstractos:",
+      "words": [
+        "AMOR",
+        "PAZ",
+        "LIBERTAD",
+        "JUSTICIA",
+        "ALEGRIA"
+      ],
+      "pts": 20,
+      "exp": "Los sustantivos abstractos nombran sentimientos, ideas o valores que no se pueden tocar."
+    },
+    {
+      "id": "su25",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál es el colectivo de \"islas\"?",
+      "opts": [
+        "archipiélago",
+        "cadena",
+        "isla",
+        "islario"
+      ],
+      "ok": 0,
+      "pts": 25,
+      "exp": "\"<b>Archipiélago</b>\" = conjunto de islas. Canarias es un archipiélago.",
+      "intro": {
+        "kpop": "Las Islas Canarias forman un _____. ¿Cuál es el colectivo de islas?",
+        "h2o": "Cerca de Mako hay un _____  de islas. ¿Cuál es el colectivo?",
+        "default": "¿Cuál es el sustantivo colectivo de \"islas\"?"
+      }
+    },
+    {
+      "id": "su26",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Qué es un sustantivo?",
+      "opts": [
+        "Una palabra que describe",
+        "Una palabra que nombra personas, animales o cosas",
+        "Una palabra de acción",
+        "Una palabra que modifica"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "El <b>sustantivo</b> es la palabra que nombra personas, animales, cosas, lugares o ideas."
+    },
+    {
+      "id": "su27",
+      "lv": 1,
+      "type": "fill",
+      "q": "Elige el sustantivo de la frase.",
+      "sent": "En \"el perro corre rápido\", el sustantivo es _____.",
+      "blanks": [
+        "perro",
+        "corre",
+        "rápido",
+        "el"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Perro</b>\" es el sustantivo: nombra un animal."
+    },
+    {
+      "id": "su28",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras es un sustantivo?",
+      "opts": [
+        "correr",
+        "grande",
+        "mesa",
+        "siempre"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "\"<b>Mesa</b>\" es un sustantivo: nombra un objeto. \"Correr\" es verbo, \"grande\" es adjetivo."
+    },
+    {
+      "id": "su29",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál de estos es un sustantivo abstracto?",
+      "opts": [
+        "silla",
+        "perro",
+        "libertad",
+        "montaña"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "\"<b>Libertad</b>\" es abstracto: no se puede tocar. Es un valor."
+    },
+    {
+      "id": "su30",
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige el sustantivo colectivo.",
+      "sent": "Un _____ de flores adornaba la mesa.",
+      "blanks": [
+        "ramo",
+        "flor",
+        "flores",
+        "florería"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Ramo</b>\" es el colectivo de flores. Un ramo contiene varias flores.",
+      "intro": {
+        "kpop": "El fan le regaló a BTS un _____ de flores. ¿Cuál es el colectivo?",
+        "ballet": "El bailarín recibió un _____ de flores. ¿Cuál es el colectivo?",
+        "default": "¿Cuál es el colectivo de flores?"
+      }
+    },
+    {
+      "id": "su31",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál es el colectivo de \"libros\"?",
+      "opts": [
+        "librería",
+        "biblioteca",
+        "libro",
+        "libreto"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "\"<b>Biblioteca</b>\" es el colectivo de libros: el lugar donde se guardan y el conjunto.",
+      "intro": {
+        "kpop": "En la biblioteca de BTS hay muchos libros. ¿Cuál es el colectivo de libros?",
+        "princesas": "La biblioteca de Bella tiene muchísimos libros. ¿Cuál es el colectivo?",
+        "default": "¿Cuál es el colectivo de \"libros\"?"
+      }
+    },
+    {
+      "id": "su32",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál de estos es un sustantivo individual?",
+      "opts": [
+        "rebaño",
+        "jauría",
+        "oveja",
+        "bandada"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Oveja</b>\" es individual: nombra un solo animal. Los demás son colectivos.",
+      "intro": {
+        "default": "¿Cuál de estos es un sustantivo individual (no colectivo)?"
+      }
+    },
+    {
+      "id": "su33",
+      "lv": 3,
+      "type": "fill",
+      "q": "Elige el tipo de sustantivo.",
+      "sent": "La palabra \"panadería\" es un sustantivo _____ .",
+      "blanks": [
+        "concreto",
+        "abstracto",
+        "propio",
+        "neutro"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Panadería</b>\" es concreto: es un lugar físico que existe y se puede ver.",
+      "intro": {
+        "kpop": "La panadería donde compra BTS. ¿Qué tipo de sustantivo es \"panadería\"?",
+        "default": "¿Qué tipo de sustantivo es \"panadería\"?"
+      }
+    },
+    {
+      "id": "su34",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál es el colectivo de \"hormigas\"?",
+      "opts": [
+        "hormiguero",
+        "colmena",
+        "nido",
+        "enjambre"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Hormiguero</b>\" = lugar y conjunto de hormigas. La colmena es de abejas.",
+      "intro": {
+        "brainrot": "Hormiga Capitalista tiene un _____ enorme. ¿Cuál es el colectivo de hormigas?",
+        "default": "¿Cuál es el colectivo de \"hormigas\"?"
+      }
+    },
+    {
+      "id": "su35",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Qué tipo de sustantivo es \"esperanza\"?",
+      "opts": [
+        "Concreto",
+        "Abstracto",
+        "Propio",
+        "Colectivo"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "\"<b>Esperanza</b>\" es abstracto: es un sentimiento o estado mental.",
+      "intro": {
+        "kpop": "BTS canta sobre la esperanza. ¿Qué tipo de sustantivo es \"esperanza\"?",
+        "princesas": "Cenicienta tenía esperanza. ¿Qué tipo de sustantivo es \"esperanza\"?",
+        "default": "¿Qué tipo de sustantivo es \"esperanza\"?"
+      }
+    },
+    {
+      "id": "su36",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige el colectivo.",
+      "sent": "Un _____ de uvas cuelga de la vid.",
+      "blanks": [
+        "racimo",
+        "ramo",
+        "grupo",
+        "retal"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Racimo</b>\" = conjunto de uvas (o de otras frutas que crecen agrupadas).",
+      "intro": {
+        "default": "¿Cuál es el colectivo de uvas?"
+      }
+    },
+    {
+      "id": "su37",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál de estos NO es un sustantivo abstracto?",
+      "opts": [
+        "paz",
+        "silla",
+        "libertad",
+        "esperanza"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "\"<b>Silla</b>\" no es abstracto: es un objeto físico que se puede tocar y ver.",
+      "intro": {
+        "default": "¿Cuál de estos NO es un sustantivo abstracto?"
+      }
+    },
+    {
+      "id": "su38",
       "lv": 5,
       "type": "crossword",
+      "clue": "Sustantivo colectivo de barcos de guerra (6 letras)",
+      "answer": "FLOTA",
+      "pts": 25,
+      "exp": "<b>Flota</b> = conjunto de barcos, especialmente militares o de pesca.",
       "intro": {
-        "kpop": "El colectivo de ovejas tiene 6 letras. ¿Lo sabes?",
-        "ballet": "¿Cómo se llama el colectivo de ovejas? 6 letras.",
-        "princesas": "En el campo del castillo hay un _____. ¿Cuál es el colectivo de ovejas? (6 letras)",
-        "brainrot": "Tralalero pregunta: ¿cuál es el colectivo de ovejas? (6 letras)",
-        "default": "Rellena el crucigrama."
-      },
-      "clue": "Sustantivo colectivo de ovejas (6 letras)",
-      "answer": "REBANO",
-      "pts": 30,
-      "exp": "<b>Rebaño</b> = conjunto de ovejas. Es concreto (puedes verlo) y colectivo (un grupo)."
+        "default": "Sustantivo colectivo de barcos (5 letras)"
+      }
+    },
+    {
+      "id": "su39",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál es el colectivo de \"montañas\"?",
+      "opts": [
+        "cordillera",
+        "sierra",
+        "montañas",
+        "monte"
+      ],
+      "ok": 0,
+      "pts": 25,
+      "exp": "\"<b>Cordillera</b>\" = conjunto de montañas enlazadas. Los Pirineos son una cordillera.",
+      "intro": {
+        "kpop": "Los Pirineos forman una _____. ¿Cuál es el colectivo de montañas?",
+        "default": "¿Cuál es el colectivo de \"montañas\"?"
+      }
+    },
+    {
+      "id": "su40",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige el tipo de sustantivo.",
+      "sent": "La palabra \"velocidad\" es un sustantivo _____.",
+      "blanks": [
+        "abstracto",
+        "concreto",
+        "propio",
+        "colectivo"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Velocidad</b>\" es abstracto: es una cualidad, no un objeto tangible.",
+      "intro": {
+        "kpop": "BTS baila con velocidad. ¿Qué tipo de sustantivo es \"velocidad\"?",
+        "default": "¿Qué tipo de sustantivo es \"velocidad\"?"
+      }
+    },
+    {
+      "id": "su41",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuál de estos no es un sustantivo?",
+      "opts": [
+        "amor",
+        "mesa",
+        "bonito",
+        "canción"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "\"<b>Bonito</b>\" es un adjetivo, no un sustantivo. Los adjetivos describen cualidades.",
+      "intro": {
+        "default": "¿Cuál de estos no es un sustantivo?"
+      }
+    },
+    {
+      "id": "su42",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿\"Madrid\" es un sustantivo propio o común?",
+      "opts": [
+        "Común",
+        "Propio",
+        "Abstracto",
+        "Colectivo"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "\"<b>Madrid</b>\" es propio: es el nombre único de una ciudad específica.",
+      "intro": {
+        "default": "¿\"Madrid\" es sustantivo propio o común?"
+      }
+    },
+    {
+      "id": "su43",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál es el colectivo de \"flores\"?",
+      "opts": [
+        "jardín",
+        "ramo",
+        "floral",
+        "florero"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "\"<b>Ramo</b>\" = conjunto de flores. El jardín puede contener flores pero no es exclusivamente colectivo de flores.",
+      "intro": {
+        "kpop": "El fan trajo un _____ de flores. ¿Cuál es el colectivo?",
+        "ballet": "El bailarín recibió un _____ de flores. ¿Cuál es el colectivo?",
+        "default": "¿Cuál es el colectivo de \"flores\"?"
+      }
+    },
+    {
+      "id": "su44",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál es el colectivo de \"estrellas de cine\"?",
+      "opts": [
+        "reparto",
+        "elenco",
+        "ambos son correctos",
+        "ninguno"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Reparto</b>\" y \"<b>elenco</b>\" son ambos colectivos para el conjunto de actores de una película o obra.",
+      "intro": {
+        "kpop": "El _____ de actores del videoclip de BTS es increíble. ¿Cuál es el colectivo?",
+        "default": "¿Cuál es el colectivo de actores de una película?"
+      }
+    },
+    {
+      "id": "su45",
+      "lv": 3,
+      "type": "fill",
+      "q": "Elige el sustantivo colectivo correcto.",
+      "sent": "Un _____ de soldados marchaba hacia el castillo.",
+      "blanks": [
+        "ejército",
+        "soldadería",
+        "soldadesca",
+        "soldadada"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Ejército</b>\" = conjunto organizado de soldados.",
+      "intro": {
+        "princesas": "Los soldados del rey marchaban. ¿Cuál es el colectivo de soldados?",
+        "default": "¿Cuál es el colectivo de \"soldados\"?"
+      }
+    },
+    {
+      "id": "su46",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál es el colectivo de \"lobos\"?",
+      "opts": [
+        "manada",
+        "jauría",
+        "cardumen",
+        "rebaño"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Manada</b>\" = conjunto de lobos (u otros mamíferos salvajes). La jauría es de perros de caza.",
+      "intro": {
+        "kpop": "En el videoclip de BTS aparece una _____ de lobos. ¿Cuál es el colectivo?",
+        "princesas": "En el bosque de los tres cerditos había una _____ de lobos. ¿Cuál es?",
+        "default": "¿Cuál es el colectivo de \"lobos\"?"
+      }
+    },
+    {
+      "id": "su47",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Qué tipo de sustantivo es \"juventud\"?",
+      "opts": [
+        "Concreto",
+        "Abstracto",
+        "Colectivo",
+        "Propio"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "\"<b>Juventud</b>\" es abstracto: es una etapa de la vida, un concepto.",
+      "intro": {
+        "kpop": "BTS canta sobre la juventud en \"Youth\". ¿Qué tipo de sustantivo es \"juventud\"?",
+        "default": "¿Qué tipo de sustantivo es \"juventud\"?"
+      }
+    },
+    {
+      "id": "su48",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige el colectivo.",
+      "sent": "Un _____ de caballos galopaba por la llanura.",
+      "blanks": [
+        "manada",
+        "yeguada",
+        "caballería",
+        "todas son correctas"
+      ],
+      "ok": 3,
+      "pts": 20,
+      "exp": "\"<b>Manada</b>\", \"<b>yeguada</b>\" y \"<b>caballería</b>\" son todos colectivos de caballos. Depende del contexto.",
+      "intro": {
+        "default": "¿Cuál es el colectivo de caballos? (puede haber varios)"
+      }
+    },
+    {
+      "id": "su49",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál es el colectivo de \"palabras\"?",
+      "opts": [
+        "vocabulario",
+        "texto",
+        "diccionario",
+        "glosario"
+      ],
+      "ok": 0,
+      "pts": 25,
+      "exp": "\"<b>Vocabulario</b>\" = conjunto de palabras de un idioma o persona. El diccionario las recoge en orden.",
+      "intro": {
+        "kpop": "BTS tiene un gran _____ de palabras en coreano e inglés. ¿Cuál es el colectivo?",
+        "default": "¿Cuál es el colectivo de \"palabras\"?"
+      }
+    },
+    {
+      "id": "su50",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estos es un sustantivo de \"doble género\"?",
+      "opts": [
+        "el mar",
+        "la mar",
+        "ambas formas son correctas",
+        "ninguna es correcta"
+      ],
+      "ok": 2,
+      "pts": 25,
+      "exp": "\"<b>El mar</b>\" (masculino general) y \"<b>la mar</b>\" (en lenguaje marinero o poético) son ambas correctas según la RAE.",
+      "intro": {
+        "default": "¿Cuál de estos es un sustantivo de doble género?"
+      }
     }
   ]
 }

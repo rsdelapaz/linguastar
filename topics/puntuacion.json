@@ -3,21 +3,13 @@
     "id": "puntuacion",
     "name": "Signos de Puntuación",
     "icon": ".,!",
-    "version": "1.0"
+    "version": "1.1"
   },
   "questions": [
     {
       "id": "pu01",
       "lv": 1,
       "type": "mcq",
-      "intro": {
-        "kpop": "En la letra de BTS falta un signo. ¿Cuál va al final de esta pregunta: \"¿Cuándo actúas__\"?",
-        "ballet": "El programa tiene un error. ¿Qué signo va al final de una pregunta?",
-        "princesas": "En la carta del príncipe falta un signo. ¿Cuál cierra una pregunta en español?",
-        "h2o": "En el diario de Emma falta un signo. ¿Cuál cierra una pregunta?",
-        "brainrot": "Tralalero pregunta: ¿qué signo cierra una interrogación en español?",
-        "default": "¿Qué signo de puntuación cierra una pregunta en español?"
-      },
       "q": "¿Qué signo cierra una pregunta en español?",
       "opts": [
         "Punto .",
@@ -27,20 +19,18 @@
       ],
       "ok": 2,
       "pts": 10,
-      "exp": "Las preguntas en español se cierran con <b>?</b> y se abren con <b>¿</b>. ¡Es especial del español!"
+      "exp": "Las preguntas en español cierran con <b>?</b> y abren con <b>¿</b>.",
+      "intro": {
+        "kpop": "En el tweet de BTS falta un signo. ¿Cuál cierra una pregunta?",
+        "princesas": "En la carta del príncipe falta algo. ¿Cuál cierra una pregunta en español?",
+        "brainrot": "Tralalero pregunta algo. ¿Qué signo cierra una pregunta en español?",
+        "default": "¿Qué signo de puntuación cierra una pregunta en español?"
+      }
     },
     {
       "id": "pu02",
       "lv": 1,
       "type": "mcq",
-      "intro": {
-        "kpop": "BTS hizo una lista de canciones: \"DNA, Fire, Dynamite___\". ¿Qué signo falta entre los elementos?",
-        "ballet": "El programa lista ejercicios: \"Arabesque, Pirouette, Plié___\". ¿Qué signo los separa?",
-        "princesas": "La lista de invitados dice: \"Cenicienta, Elsa, Bella___\". ¿Qué signo los separa?",
-        "h2o": "Las sirenas son: \"Emma, Cleo, Rikki___\". ¿Qué signo los separa?",
-        "brainrot": "Los personajes son: \"Tralalero, Bombardiro, Cappuccino___\". ¿Qué signo los separa?",
-        "default": "¿Qué signo se usa para separar elementos en una lista?"
-      },
       "q": "¿Qué signo separa los elementos de una lista?",
       "opts": [
         "Punto .",
@@ -50,21 +40,19 @@
       ],
       "ok": 1,
       "pts": 10,
-      "exp": "La <b>coma (,)</b> separa los elementos de una enumeración. El último elemento suele ir con \"y\" o \"e\"."
+      "exp": "La <b>coma (,)</b> separa los elementos de una enumeración.",
+      "intro": {
+        "kpop": "BTS tiene canciones: \"DNA, Fire, Dynamite___\". ¿Qué signo los separa?",
+        "princesas": "Las princesas son: \"Elsa, Bella, Cenicienta___\". ¿Qué las separa?",
+        "brainrot": "Los personajes son: \"Tralalero, Bombardiro, Cappuccino___\". ¿Qué los separa?",
+        "default": "¿Qué signo se usa para separar elementos en una lista?"
+      }
     },
     {
       "id": "pu03",
       "lv": 1,
       "type": "fill",
-      "intro": {
-        "kpop": "BTS cantó en Madrid, Barcelona___ Sevilla. ¿Qué signo va en el hueco?",
-        "ballet": "La academía tiene clases en lunes, miércoles___ viernes. ¿Qué signo va?",
-        "princesas": "El castillo tiene torretas, mazmorras___ jardines. ¿Qué signo va en el hueco?",
-        "h2o": "Las sirenas nadan, bucean___ saltan. ¿Qué signo va entre las acciones?",
-        "brainrot": "Tralalero canta, baila___ vuela. ¿Qué signo va en el hueco?",
-        "default": "¿Qué signo de puntuación va en el hueco?"
-      },
-      "q": "¿Qué signo va en el hueco?",
+      "q": "Elige la puntuación correcta.",
       "sent": "Me gustan las fresas, las naranjas _____ los melocotones.",
       "blanks": [
         "y (sin coma)",
@@ -74,20 +62,12 @@
       ],
       "ok": 0,
       "pts": 10,
-      "exp": "Antes de <b>\"y\"</b> que cierra una lista <b>NO</b> se pone coma. \"Me gustan las fresas, las naranjas <b>y</b> los melocotones.\""
+      "exp": "Antes de <b>\"y\"</b> que cierra una lista <b>NO</b> se pone coma en español."
     },
     {
       "id": "pu04",
-      "lv": 2,
+      "lv": 1,
       "type": "mcq",
-      "intro": {
-        "kpop": "BTS dijo: \"¡Bienvenidos a nuestro concierto___\". ¿Qué signo abre la exclamación?",
-        "ballet": "¡Bravo___ gritó el público. ¿Qué signo abre esta exclamación?",
-        "princesas": "¡Bibbidi-Bobbidi-Boo___ dijo el hada. ¿Qué signo abre la exclamación?",
-        "h2o": "¡Somos sirenas___ dijeron. ¿Qué signo abre esta exclamación?",
-        "brainrot": "¡Tralalero Tralala___ ¿Qué signo abre esta exclamación?",
-        "default": "¿Qué signo ABRE una exclamación en español?"
-      },
       "q": "¿Qué signo ABRE una exclamación en español?",
       "opts": [
         "!",
@@ -96,57 +76,122 @@
         "?"
       ],
       "ok": 1,
-      "pts": 15,
-      "exp": "En español las exclamaciones se abren con <b>¡</b> y se cierran con <b>!</b>. ¡Es exclusivo del español!"
+      "pts": 10,
+      "exp": "En español las exclamaciones se abren con <b>¡</b> y se cierran con <b>!</b>.",
+      "intro": {
+        "kpop": "BTS gritó \"¡Bienvenidos___\". ¿Qué signo abre la exclamación?",
+        "princesas": "El hada dijo \"¡Bibbidi-Bobbidi-Boo___\". ¿Qué signo abre eso?",
+        "default": "¿Qué signo ABRE una exclamación en español?"
+      }
     },
     {
       "id": "pu05",
-      "lv": 2,
+      "lv": 1,
       "type": "mcq",
-      "intro": {
-        "kpop": "En la nota de BTS: \"Querido ARMY: gracias por todo.\" ¿Para qué sirven los dos puntos?",
-        "ballet": "El programa dice: \"Artistas: Emma, Lucia, Clara.\" ¿Para qué sirven los dos puntos?",
-        "princesas": "El edicto dice: \"Aviso: el baile es mañana.\" ¿Para qué sirven los dos puntos aquí?",
-        "h2o": "El diario dice: \"Nota: luna llena esta noche.\" ¿Para qué sirven los dos puntos?",
-        "brainrot": "El meme dice: \"Tralalero Tralala: aquí voy.\" ¿Para qué sirven los dos puntos?",
-        "default": "¿Para qué se usan los dos puntos (:)?"
-      },
-      "q": "¿Para qué se usan los dos puntos (:)?",
+      "q": "¿Para qué sirven los dos puntos (:)?",
       "opts": [
         "Para pausar entre frases",
         "Para introducir una enumeración o explicación",
         "Para cerrar una pregunta",
-        "Para separar palabras en una lista"
+        "Para separar palabras"
       ],
       "ok": 1,
-      "pts": 15,
-      "exp": "Los <b>dos puntos (:)</b> introducen enumeraciones, explicaciones o citas. También tras el saludo en cartas."
+      "pts": 10,
+      "exp": "Los <b>dos puntos (:)</b> introducen enumeraciones, explicaciones o citas.",
+      "intro": {
+        "kpop": "El tweet de BTS dice: \"Querido ARMY: gracias.\" ¿Para qué son los dos puntos?",
+        "princesas": "El edicto dice: \"Aviso: el baile es mañana.\" ¿Para qué son los dos puntos?",
+        "default": "¿Para qué se usan los dos puntos (:)?"
+      }
     },
     {
       "id": "pu06",
-      "lv": 3,
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige la opción correcta.",
+      "sent": "La frase termina con _____ cuando es una afirmación normal.",
+      "blanks": [
+        "punto",
+        "coma",
+        "dos puntos",
+        "punto y coma"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "El <b>punto (.)</b> cierra una oración afirmativa o declarativa normal."
+    },
+    {
+      "id": "pu07",
+      "lv": 2,
       "type": "mcq",
-      "intro": {
-        "kpop": "En el tweet de BTS: \"Gracias ARMY... pronto volvemos.\" ¿Qué indica los tres puntos?",
-        "ballet": "En el diario de la bailarina: \"Hoy bailé... fue mágico.\" ¿Qué indican los tres puntos?",
-        "princesas": "En el cuento: \"Y vivieron felices... ¿para siempre?\" ¿Qué indican los puntos suspensivos?",
-        "h2o": "En el diario de Emma: \"Y entonces vi la luna...\" ¿Qué indican los tres puntos?",
-        "brainrot": "El meme dice: \"Tralalero...\" ¿Qué indican los tres puntos?",
-        "default": "¿Qué indican los puntos suspensivos (...)?"
-      },
       "q": "¿Qué indican los puntos suspensivos (...)?",
       "opts": [
         "Fin de la frase",
-        "Pausa o texto omitido o incertidumbre",
+        "Pausa, texto omitido o incertidumbre",
         "Error ortográfico",
         "Separar elementos"
       ],
       "ok": 1,
-      "pts": 20,
-      "exp": "Los <b>puntos suspensivos (...)</b> indican pausa dramática, texto omitido o que algo queda incompleto o en el aire."
+      "pts": 10,
+      "exp": "Los <b>puntos suspensivos (...)</b> indican pausa dramática o que algo queda incompleto.",
+      "intro": {
+        "kpop": "BTS tuiteó: \"Pronto volvemos...\" ¿Qué indican los tres puntos?",
+        "brainrot": "Tralalero dice: \"Y entonces...\" ¿Qué indican los tres puntos?",
+        "default": "¿Qué indican los puntos suspensivos (...)?"
+      }
     },
     {
-      "id": "pu07",
+      "id": "pu08",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuántos puntos tienen los puntos suspensivos?",
+      "opts": [
+        "2",
+        "3",
+        "4",
+        "Los que quieras"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "Los puntos suspensivos son <b>siempre 3 puntos</b>, ni más ni menos."
+    },
+    {
+      "id": "pu09",
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige la puntuación correcta de la frase.",
+      "sent": "El perro, el gato _____ el conejo son mascotas.",
+      "blanks": [
+        "y",
+        "y,",
+        "y;",
+        "y:"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "El último elemento de la lista va unido con <b>y</b> sin coma previa."
+    },
+    {
+      "id": "pu10",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Qué signo se usa para citar palabras textuales?",
+      "opts": [
+        "Paréntesis ()",
+        "Coma ,",
+        "Comillas «»",
+        "Guion -"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "Las <b>comillas</b> (« » o \" \") se usan para citas textuales o palabras especiales.",
+      "intro": {
+        "kpop": "En el artículo: BTS dijo «gracias». ¿Qué signo enmarca la cita?",
+        "default": "¿Qué signo se usa para citar palabras textuales?"
+      }
+    },
+    {
+      "id": "pu11",
       "lv": 3,
       "type": "wordsearch",
       "q": "Busca los nombres de estos signos de puntuación:",
@@ -161,18 +206,10 @@
       "exp": "Los signos de puntuación tienen nombre propio. ¡Apréndelos todos!"
     },
     {
-      "id": "pu08",
-      "lv": 4,
+      "id": "pu12",
+      "lv": 3,
       "type": "mcq",
-      "intro": {
-        "kpop": "BTS dijo —según su manager— que actuarían en Madrid. ¿Para qué sirven los guiones?",
-        "ballet": "La directora —muy emocionada— aplaudió. ¿Para qué sirven los guiones largos?",
-        "princesas": "El hada —con su varita— transformó el vestido. ¿Para qué sirven los guiones?",
-        "h2o": "Emma —nerviosa— se zambulló en el lago. ¿Para qué sirven los guiones?",
-        "brainrot": "Tralalero —cantando fuerte— cruzó el puente. ¿Para qué sirven los guiones?",
-        "default": "¿Para qué se usan los guiones largos (—) en parejas?"
-      },
-      "q": "¿Para qué se usan los guiones largos en parejas?",
+      "q": "¿Para qué se usan los guiones largos (—) en parejas?",
       "opts": [
         "Para dividir palabras al final de línea",
         "Para encerrar aclaraciones dentro de una frase",
@@ -180,8 +217,586 @@
         "Para separar listas"
       ],
       "ok": 1,
+      "pts": 15,
+      "exp": "Los <b>guiones largos (—)</b> en parejas encierran incisos o aclaraciones.",
+      "intro": {
+        "kpop": "BTS dijo —según su manager— que actuarían. ¿Para qué sirven los guiones?",
+        "brainrot": "Tralalero —cantando fuerte— cruzó el puente. ¿Para qué sirven?",
+        "default": "¿Para qué se usan los guiones largos (—) en parejas?"
+      }
+    },
+    {
+      "id": "pu13",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Qué signo se usa en los diálogos para indicar quién habla?",
+      "opts": [
+        "Comillas « »",
+        "Punto .",
+        "Guion largo —",
+        "Dos puntos :"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "El <b>guion largo (—)</b> introduce lo que dice cada personaje en un diálogo."
+    },
+    {
+      "id": "pu14",
+      "lv": 3,
+      "type": "fill",
+      "q": "Elige la puntuación correcta.",
+      "sent": "¡Qué bonito día _____ hace sol y todo brilla.",
+      "blanks": [
+        "! Hace",
+        "! hace",
+        "! Hace",
+        "!hace"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "Después de <b>¡...!</b> empieza una nueva oración con mayúscula."
+    },
+    {
+      "id": "pu15",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Dónde va la coma vocativa?",
+      "opts": [
+        "Antes del nombre propio en apelaciones",
+        "Después de todos los verbos",
+        "Al inicio de la frase siempre",
+        "No existe la coma vocativa"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "La coma <b>vocativa</b> separa el nombre cuando llamamos a alguien: \"María, ven aquí.\""
+    },
+    {
+      "id": "pu16",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuándo se usa el punto y coma (;)?",
+      "opts": [
+        "Para separar listas con comas internas o unir frases relacionadas",
+        "Solo en listas numéricas",
+        "Para abrir preguntas",
+        "Para citas textuales"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "El <b>punto y coma (;)</b> separa partes de listas que ya tienen comas, o une oraciones relacionadas.",
+      "intro": {
+        "kpop": "BTS tiene fans en Asia, Europa; su música llega a todo el mundo. ¿Para qué sirve el ;?",
+        "default": "¿Cuándo se usa el punto y coma (;)?"
+      }
+    },
+    {
+      "id": "pu17",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige la opción correcta.",
+      "sent": "Después de \"Estimado señor\" en una carta formal se escribe _____.",
+      "blanks": [
+        "dos puntos :",
+        "coma ,",
+        "punto .",
+        "punto y coma ;"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "En cartas formales, el saludo va seguido de <b>dos puntos (:)</b>."
+    },
+    {
+      "id": "pu18",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Se pone punto después de los signos ¿? y ¡!?",
+      "opts": [
+        "Sí, siempre",
+        "No, nunca: el signo ya cierra la frase",
+        "A veces",
+        "Solo con ¡!"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "Tras <b>? y !</b> NO se pone punto: el signo ya cierra la oración."
+    },
+    {
+      "id": "pu19",
+      "lv": 4,
+      "type": "crossword",
+      "clue": "Signo que indica una aclaración: ( ) (11 letras)",
+      "answer": "PARENTESIS",
       "pts": 25,
-      "exp": "Los <b>guiones largos (—)</b> en parejas encierran incisos o aclaraciones dentro de una oración."
+      "exp": "Los <b>paréntesis</b> encierran aclaraciones o información secundaria."
+    },
+    {
+      "id": "pu20",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Qué signo se usa para separar el título del subtítulo?",
+      "opts": [
+        "Coma",
+        "Dos puntos",
+        "Punto y coma",
+        "Guion"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "Los <b>dos puntos (:)</b> separan título y subtítulo: \"LinguaStar: aprende jugando\"."
+    },
+    {
+      "id": "pu21",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuándo se usa la coma antes de \"pero\"?",
+      "opts": [
+        "Nunca",
+        "Siempre que \"pero\" une dos oraciones",
+        "Solo si la oración es larga",
+        "Solo en poesía"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "Se pone coma antes de <b>\"pero\"</b> cuando une dos oraciones completas: \"Quiero ir, pero no puedo.\""
+    },
+    {
+      "id": "pu22",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige la versión correctamente puntuada.",
+      "sent": "Selecciona la correcta:",
+      "blanks": [
+        "María, ¿vienes a la fiesta?",
+        "María ¿vienes a la fiesta?",
+        "María vienes a la fiesta?",
+        "¿María vienes a la fiesta"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "Coma vocativa antes de la pregunta: <b>María,</b> y luego la pregunta completa con ¿ y ?."
+    },
+    {
+      "id": "pu23",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿La tilde es un signo de puntuación?",
+      "opts": [
+        "Sí, siempre",
+        "No, es un signo ortográfico (diacrítico)",
+        "A veces",
+        "Solo en esdrújulas"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "La <b>tilde</b> es un signo ortográfico o diacrítico, no de puntuación. Los signos de puntuación son: punto, coma, etc."
+    },
+    {
+      "id": "pu24",
+      "lv": 5,
+      "type": "wordsearch",
+      "q": "Busca estos signos de puntuación por su nombre:",
+      "words": [
+        "PARENTESIS",
+        "COMILLAS",
+        "GUION",
+        "PUNTO",
+        "ACENTO"
+      ],
+      "pts": 20,
+      "exp": "¡Recuerda los nombres de todos los signos!"
+    },
+    {
+      "id": "pu25",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuándo se usan las comillas en español?",
+      "opts": [
+        "Solo para citar",
+        "Para citar, ironía, neologismos y títulos de obras breves",
+        "Solo en libros",
+        "Para todos los nombres propios"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "Las <b>comillas</b> en español sirven para citas, ironía, palabras nuevas o extranjeras, y títulos de capítulos."
+    },
+    {
+      "id": "pu26",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuántos puntos tiene el signo de puntuación \"...\"?",
+      "opts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "Los puntos suspensivos son exactamente <b>3 puntos</b>. Ni más ni menos."
+    },
+    {
+      "id": "pu27",
+      "lv": 1,
+      "type": "fill",
+      "q": "Pon el signo correcto al final.",
+      "sent": "¿Cómo te llamas _____",
+      "blanks": [
+        "?",
+        ".",
+        "!",
+        "..."
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "Las preguntas en español cierran con <b>?</b>."
+    },
+    {
+      "id": "pu28",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Qué signo va al final de una oración afirmativa?",
+      "opts": [
+        "Coma ,",
+        "Punto .",
+        "Dos puntos :",
+        "Punto y coma ;"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "El <b>punto (.)</b> cierra las oraciones afirmativas normales."
+    },
+    {
+      "id": "pu29",
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige la versión correcta.",
+      "sent": "Selecciona:",
+      "blanks": [
+        "¡Qué bonito!",
+        "¡Que bonito!",
+        "¡Que bonito",
+        "Que bonito!"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "La exclamación en español lleva <b>¡...!</b> (apertura y cierre)."
+    },
+    {
+      "id": "pu30",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Qué signo abre una pregunta en español?",
+      "opts": [
+        "?",
+        "¿",
+        "!",
+        "¡"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "En español, las preguntas se abren con <b>¿</b>. Es exclusivo del español."
+    },
+    {
+      "id": "pu31",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál de estas frases está correctamente puntuada?",
+      "opts": [
+        "¿Cómo te llamas?",
+        "¿Cómo te llamas.",
+        "¿Cómo te llamas!",
+        "Como te llamas?"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "La pregunta se abre con <b>¿</b> y cierra con <b>?</b>."
+    },
+    {
+      "id": "pu32",
+      "lv": 3,
+      "type": "fill",
+      "q": "Elige la opción correcta.",
+      "sent": "La frase \"Vine, vi, vencí\" usa _____ para separar las acciones.",
+      "blanks": [
+        "comas",
+        "puntos",
+        "puntos y coma",
+        "guiones"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "Las <b>comas</b> separan las acciones en esta famosa frase de Julio César."
+    },
+    {
+      "id": "pu33",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Qué signo separa horas y minutos en la hora?",
+      "opts": [
+        "Punto .",
+        "Dos puntos :",
+        "Coma ,",
+        "Guion -"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "Las horas se escriben con <b>dos puntos</b>: \"Son las 3:30.\""
+    },
+    {
+      "id": "pu34",
+      "lv": 4,
+      "type": "mcq",
+      "q": "En un diálogo, ¿dónde va el guion largo?",
+      "opts": [
+        "Al final de cada frase",
+        "Al inicio de cada intervención del personaje",
+        "Solo en el narrador",
+        "En cada coma"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "El <b>guion largo (—)</b> abre cada intervención del personaje en el diálogo."
+    },
+    {
+      "id": "pu35",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige la opción correcta.",
+      "sent": "Los paréntesis se usan para añadir _____ dentro de una frase.",
+      "blanks": [
+        "información secundaria",
+        "el sujeto",
+        "el verbo",
+        "la conclusión"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "Los <b>paréntesis</b> encierran información secundaria o aclaratoria."
+    },
+    {
+      "id": "pu36",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿La coma puede separar el sujeto del verbo?",
+      "opts": [
+        "Sí, siempre",
+        "No, nunca se separa el sujeto del verbo con coma",
+        "A veces sí",
+        "Solo si el sujeto es largo"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "<b>NUNCA</b> se pone coma entre el sujeto y el verbo: \"El niño *,* corre\" está MAL."
+    },
+    {
+      "id": "pu37",
+      "lv": 4,
+      "type": "wordsearch",
+      "q": "Busca estos nombres de signos de puntuación:",
+      "words": [
+        "COMILLAS",
+        "BARRA",
+        "TILDE",
+        "LLAVE",
+        "CORCHETE"
+      ],
+      "pts": 20,
+      "exp": "Los signos ortográficos tienen nombres específicos. ¡Apréndelos!"
+    },
+    {
+      "id": "pu38",
+      "lv": 5,
+      "type": "crossword",
+      "clue": "Signo que cierra una pregunta en español (interrogacion sin tilde: 13 letras, solo primera parte)",
+      "answer": "INTERROGACION",
+      "pts": 25,
+      "exp": "El signo de <b>interrogación</b> cierra las preguntas en español. Se abre con ¿ y cierra con ?."
+    },
+    {
+      "id": "pu39",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Se pone coma antes de \"que\" en \"Dijo que vendría\"?",
+      "opts": [
+        "Sí, siempre",
+        "No, nunca antes de \"que\" subordinado",
+        "Depende",
+        "Solo si la frase es larga"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "<b>No se pone coma</b> antes del \"que\" que introduce una oración subordinada (complemento del verbo)."
+    },
+    {
+      "id": "pu40",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige la versión bien puntuada.",
+      "sent": "Selecciona la correcta:",
+      "blanks": [
+        "Juan, ¿vienes al cine?",
+        "Juan ¿vienes al cine?",
+        "Juan, vienes al cine?",
+        "¿Juan vienes al cine?"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "<b>Juan,</b> (coma vocativa) + <b>¿vienes al cine?</b> (pregunta completa con ¿ y ?)."
+    },
+    {
+      "id": "pu41",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuál de estas frases tiene buena puntuación?",
+      "opts": [
+        "Me gustan las manzanas y las peras.",
+        "Me gustan las manzanas, y las peras.",
+        "Me gustan, las manzanas y las peras.",
+        "Me gustan las manzanas. y las peras."
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Correcto</b>: no se pone coma antes de \"y\" cuando cierra una lista simple."
+    },
+    {
+      "id": "pu42",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Qué signo usas para abrir y cerrar un inciso dentro de una oración?",
+      "opts": [
+        "Comillas",
+        "Coma doble, como en \"El niño, que era travieso, corrió\"",
+        "Paréntesis o guion largo",
+        "Punto y coma"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "Los <b>paréntesis</b> o el <b>guion largo doble (— —)</b> encierran incisos o aclaraciones."
+    },
+    {
+      "id": "pu43",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuántos signos de exclamación se usan en una frase exclamativa en español?",
+      "opts": [
+        "Solo el ! final",
+        "Dos: ¡ al inicio y ! al final",
+        "Uno o dos, como prefieras",
+        "Solo el ¡ inicial"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "En español las exclamaciones llevan <b>¡ al inicio y ! al final</b>. Es una regla exclusiva del español."
+    },
+    {
+      "id": "pu44",
+      "lv": 3,
+      "type": "fill",
+      "q": "Escoge la puntuación correcta para la lista.",
+      "sent": "Compré: pan, leche, huevos _____ mermelada.",
+      "blanks": [
+        "y",
+        "y,",
+        "e,",
+        "e"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "El último elemento de la lista se une con <b>y</b> sin coma antes."
+    },
+    {
+      "id": "pu45",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Qué signo sigue al saludo en una carta informal?",
+      "opts": [
+        "Dos puntos :",
+        "Coma ,",
+        "Punto .",
+        "Punto y coma ;"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "En cartas informales, el saludo va seguido de <b>coma (,)</b>: \"Hola, Juan,\""
+    },
+    {
+      "id": "pu46",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuándo se usa la raya (—) en lugar del paréntesis?",
+      "opts": [
+        "Nunca",
+        "Cuando la aclaración es más larga o importante",
+        "Son intercambiables",
+        "Solo en textos literarios"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "La <b>raya (—)</b> se usa cuando la aclaración es más destacada o larga que la que iría entre paréntesis."
+    },
+    {
+      "id": "pu47",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige la versión correcta.",
+      "sent": "Selecciona:",
+      "blanks": [
+        "No sé si vendré; puede que llegue tarde.",
+        "No sé si vendré, puede que llegue tarde.",
+        "No sé si vendré. puede que llegue tarde.",
+        "No sé si vendré: puede que llegue tarde."
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "El <b>punto y coma (;)</b> une dos ideas muy relacionadas donde el punto sería demasiado fuerte."
+    },
+    {
+      "id": "pu48",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Las comillas angulares (« ») o las inglesas (\" \") son correctas en español?",
+      "opts": [
+        "Solo las angulares",
+        "Solo las inglesas",
+        "Ambas, pero las angulares tienen preferencia",
+        "Ninguna es correcta en español"
+      ],
+      "ok": 2,
+      "pts": 25,
+      "exp": "En español se prefieren las <b>comillas angulares (« »)</b>, pero las inglesas también son correctas."
+    },
+    {
+      "id": "pu49",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige la opción correcta.",
+      "sent": "¿Se pone punto después del signo de interrogación? _____ ",
+      "blanks": [
+        "No, el signo ya cierra la frase.",
+        "Sí, siempre.",
+        "Solo si la frase es corta.",
+        "Solo en texto formal."
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "Tras <b>?</b> y <b>!</b> NO se pone punto. El signo ya hace esa función."
+    },
+    {
+      "id": "pu50",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuándo NO se usa coma?",
+      "opts": [
+        "Ante \"pero\" entre dos oraciones",
+        "Entre sujeto y verbo",
+        "En listas de 3 o más elementos",
+        "En vocativos"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "<b>NUNCA</b> entre sujeto y verbo, aunque el sujeto sea largo."
     }
   ]
 }

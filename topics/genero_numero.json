@@ -3,21 +3,13 @@
     "id": "genero_numero",
     "name": "Género y Número",
     "icon": "⚖️",
-    "version": "1.0"
+    "version": "1.1"
   },
   "questions": [
     {
       "id": "gn01",
       "lv": 1,
       "type": "mcq",
-      "intro": {
-        "kpop": "En la canción de BTS aparece la palabra \"cantante\". ¿Qué género es?",
-        "ballet": "La profesora de ballet pregunta: ¿qué género tiene \"bailarín\"?",
-        "princesas": "¿Cuál es el femenino de \"príncipe\"?",
-        "h2o": "En el océano hay una sirena. ¿Cuál es el masculino de \"sirena\"?",
-        "brainrot": "Tralalero pregunta: ¿cuál es el femenino de \"rey\"?",
-        "default": "¿Cuál es el femenino de \"rey\"?"
-      },
       "q": "¿Cuál es el femenino de \"rey\"?",
       "opts": [
         "reya",
@@ -27,20 +19,12 @@
       ],
       "ok": 1,
       "pts": 10,
-      "exp": "El femenino de <b>rey</b> es <b>reina</b>. Es un caso irregular que hay que memorizar."
+      "exp": "El femenino de <b>rey</b> es <b>reina</b>. Es un caso irregular."
     },
     {
       "id": "gn02",
       "lv": 1,
       "type": "mcq",
-      "intro": {
-        "kpop": "El grupo tiene muchos fans. ¿Cuál es el plural de \"fan\"?",
-        "ballet": "Hay muchas bailarinas. ¿Cuál es el plural de \"bailarina\"?",
-        "princesas": "En el castillo hay muchos príncipes. ¿Cuál es el plural de \"príncipe\"?",
-        "h2o": "En el océano hay muchas sirenas. ¿Cuál es el plural de \"sirena\"?",
-        "brainrot": "¿Cuál es el plural correcto de \"lápiz\"?",
-        "default": "¿Cuál es el plural correcto de \"lápiz\"?"
-      },
       "q": "¿Cuál es el plural correcto de \"lápiz\"?",
       "opts": [
         "lápizes",
@@ -50,20 +34,43 @@
       ],
       "ok": 2,
       "pts": 10,
-      "exp": "Palabras en <b>-Z</b> forman el plural con <b>-ces</b>: lápiz → lápices. La Z cambia a C."
+      "exp": "<b>Lápices</b>: la Z cambia a C antes de -ES. lápiz → lápices."
     },
     {
       "id": "gn03",
-      "lv": 2,
+      "lv": 1,
       "type": "mcq",
-      "intro": {
-        "kpop": "JIMIN tiene una llave de su estudio. ¿Qué género es \"la llave\"?",
-        "ballet": "La bailarina lleva la llave del camerino. ¿Qué género es \"llave\"?",
-        "princesas": "Cenicienta perdió la llave del castillo. ¿Qué género tiene \"llave\"?",
-        "h2o": "Emma encontró una llave en el fondo del mar. ¿Qué género tiene?",
-        "brainrot": "Tralalero tiene una llave mágica. ¿Qué género tiene \"llave\"?",
-        "default": "¿Qué género tiene \"la llave\"?"
-      },
+      "q": "¿Cuál es el femenino de \"actor\"?",
+      "opts": [
+        "actora",
+        "actriza",
+        "actriz",
+        "actora"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "<b>Actriz</b>: femenino irregular de \"actor\". No se dice \"actora\"."
+    },
+    {
+      "id": "gn04",
+      "lv": 1,
+      "type": "fill",
+      "q": "Elige el plural correcto.",
+      "sent": "El plural de \"pez\" es \"___\".",
+      "blanks": [
+        "peces",
+        "pezas",
+        "pezos",
+        "pec"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Peces</b>: igual que lápiz, la Z cambia a C: pez → peces."
+    },
+    {
+      "id": "gn05",
+      "lv": 1,
+      "type": "mcq",
       "q": "¿Qué género tiene \"la llave\"?",
       "opts": [
         "Masculino",
@@ -72,45 +79,90 @@
         "No tiene género"
       ],
       "ok": 1,
-      "pts": 15,
-      "exp": "\"La llave\" es <b>femenino</b>. El artículo \"la\" nos indica que el género es femenino."
+      "pts": 10,
+      "exp": "\"La llave\" es <b>femenino</b>. El artículo \"la\" nos indica el género."
     },
     {
-      "id": "gn04",
+      "id": "gn06",
       "lv": 2,
       "type": "mcq",
-      "intro": {
-        "kpop": "Los fans tienen muchos problemas para conseguir entradas. ¿Qué género es \"el problema\"?",
-        "ballet": "La coreografía tiene un problema de ritmo. ¿Qué género es \"el problema\"?",
-        "princesas": "El hada tuvo un problema con la varita. ¿Qué género tiene \"problema\"?",
-        "h2o": "Las sirenas tienen un problema con la luna llena. ¿Qué género es \"problema\"?",
-        "brainrot": "Tralalero tiene un problema. ¿Qué género es \"el problema\"?",
-        "default": "¿Qué género es \"el problema\"?"
-      },
-      "q": "¿Qué género es \"el problema\"?",
+      "q": "¿Qué género tiene \"el problema\"?",
       "opts": [
         "Femenino porque termina en -a",
         "Masculino",
         "Neutro",
-        "No tiene género"
+        "Variable"
       ],
       "ok": 1,
-      "pts": 20,
-      "exp": "\"<b>El problema</b>\" es <b>masculino</b>, aunque termina en -a. Las palabras de origen griego en \"-ma\" son masculinas: el problema, el tema, el poema."
+      "pts": 10,
+      "exp": "\"<b>El problema</b>\" es masculino aunque termina en -a. Las palabras griegas en -MA son masculinas."
     },
     {
-      "id": "gn05",
+      "id": "gn07",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál es el plural de \"crisis\"?",
+      "opts": [
+        "crisis",
+        "crises",
+        "crisises",
+        "crisi"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Crisis</b> no cambia en plural: la crisis → las crisis. Termina en -IS."
+    },
+    {
+      "id": "gn08",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál es el femenino de \"caballo\"?",
+      "opts": [
+        "caballa",
+        "caball",
+        "yegua",
+        "caballina"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "El femenino irregular de <b>caballo</b> es <b>yegua</b>."
+    },
+    {
+      "id": "gn09",
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige el femenino correcto.",
+      "sent": "El femenino de \"toro\" es \"_____\".",
+      "blanks": [
+        "vaca",
+        "tora",
+        "toraza",
+        "torina"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Vaca</b>: femenino irregular de toro. Como caballo/yegua, son animales con nombre diferente."
+    },
+    {
+      "id": "gn10",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál es el plural de \"martes\"?",
+      "opts": [
+        "martes",
+        "marteses",
+        "martes",
+        "martés"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Martes</b>: los días de la semana terminados en -S no cambian en plural."
+    },
+    {
+      "id": "gn11",
       "lv": 3,
       "type": "mcq",
-      "intro": {
-        "kpop": "Hay un cantante y una cantante en el grupo. ¿Qué tipo de nombre es \"cantante\"?",
-        "ballet": "Hay un bailarín y una bailarina, pero también \"el/la cantante\". ¿Qué tipo es?",
-        "princesas": "Hay un príncipe y una princesa, pero \"el/la estudiante\". ¿Qué tipo de nombre es?",
-        "h2o": "\"El/La cantante\" ¿qué tipo de nombre es?",
-        "brainrot": "Tralalero pregunta: ¿qué tipo de sustantivo es \"cantante\"?",
-        "default": "¿Qué tipo de nombre es \"cantante\"?"
-      },
-      "q": "¿Cuál es invariable en género?",
+      "q": "¿Cuál de estas palabras es invariable en género?",
       "opts": [
         "cantante",
         "doctor",
@@ -118,20 +170,44 @@
         "actor"
       ],
       "ok": 0,
-      "pts": 20,
-      "exp": "\"<b>Cantante</b>\" es invariable: el cantante / la cantante. No cambia su forma según el género."
+      "pts": 15,
+      "exp": "\"<b>Cantante</b>\" es invariable: el cantante / la cantante."
     },
     {
-      "id": "gn06",
-      "lv": 4,
+      "id": "gn12",
+      "lv": 3,
       "type": "mcq",
-      "intro": {
-        "kpop": "¿Cuál de estas palabras forma el plural de forma irregular?",
-        "ballet": "La directora de ballet pregunta: ¿cuál de estas palabras tiene plural irregular?",
-        "princesas": "En el libro del castillo: ¿cuál de estas palabras tiene plural irregular?",
-        "brainrot": "Cappuccino pregunta: ¿cuál tiene plural irregular?",
-        "default": "¿Cuál forma el plural de forma irregular?"
-      },
+      "q": "¿Cuál es el femenino de \"juez\"?",
+      "opts": [
+        "jueza",
+        "juezca",
+        "juezta",
+        "juezi"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "<b>Jueza</b>: el femenino de juez es jueza (forma aceptada por la RAE)."
+    },
+    {
+      "id": "gn13",
+      "lv": 3,
+      "type": "fill",
+      "q": "Completa la regla.",
+      "sent": "Las palabras terminadas en consonante forman el plural añadiendo _____.",
+      "blanks": [
+        "es",
+        "s",
+        "as",
+        "os"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "Plural: las palabras terminadas en consonante añaden <b>-ES</b>: árbol → árboles."
+    },
+    {
+      "id": "gn14",
+      "lv": 3,
+      "type": "mcq",
       "q": "¿Cuál forma el plural de forma irregular?",
       "opts": [
         "mesa → mesas",
@@ -140,31 +216,549 @@
         "niño → niños"
       ],
       "ok": 2,
-      "pts": 25,
-      "exp": "<b>Buey → bueyes</b> es irregular. Palabras terminadas en diptongo + consonante hacen el plural con \"-es\"."
+      "pts": 15,
+      "exp": "<b>Buey → bueyes</b>: palabras terminadas en diptongo + consonante forman el plural con \"-es\"."
     },
     {
-      "id": "gn07",
-      "lv": 5,
-      "type": "fill",
-      "intro": {
-        "kpop": "El grupo tiene una crisis de fans. ¿Cuál es el plural de \"crisis\"?",
-        "ballet": "La academia atraviesa una crisis. ¿Cuál es el plural de \"crisis\"?",
-        "princesas": "El reino está en crisis. ¿Cuál es el plural de \"crisis\"?",
-        "brainrot": "Tralalero tiene una crisis. ¿Cuál es el plural de \"crisis\"?",
-        "default": "¿Cuál es el plural de \"crisis\"?"
-      },
-      "q": "¿Cuál es el plural de \"crisis\"?",
-      "sent": "El plural de \"crisis\" es _____.",
-      "blanks": [
-        "crisis",
-        "crises",
-        "crisises",
-        "crisi"
+      "id": "gn15",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Qué género tiene \"el día\"?",
+      "opts": [
+        "Femenino",
+        "Masculino",
+        "Neutro",
+        "Sin género"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"<b>El día</b>\" es masculino aunque termina en -a. Igual que \"el mapa\", \"el tema\"."
+    },
+    {
+      "id": "gn16",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál es el femenino de \"héroe\"?",
+      "opts": [
+        "heroína",
+        "heroina",
+        "heroa",
+        "heroine"
       ],
       "ok": 0,
-      "pts": 30,
-      "exp": "<b>Crisis</b> no cambia en plural: la crisis → las crisis. Las palabras terminadas en \"-is\" son invariables."
+      "pts": 20,
+      "exp": "<b>Heroína</b> (con tilde): femenino de héroe. Ojo: \"heroina\" sin tilde es otra palabra."
+    },
+    {
+      "id": "gn17",
+      "lv": 4,
+      "type": "wordsearch",
+      "q": "Busca estos sustantivos femeninos:",
+      "words": [
+        "REINA",
+        "ACTRIZ",
+        "YEGUA",
+        "VACA",
+        "NUERA"
+      ],
+      "pts": 20,
+      "exp": "Todos son femeninos irregulares: no se forman añadiendo -A al masculino."
+    },
+    {
+      "id": "gn18",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige la opción correcta.",
+      "sent": "El femenino de \"emperador\" es \"_____\".",
+      "blanks": [
+        "emperatriz",
+        "emperadora",
+        "emperatora",
+        "emperatriz"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "<b>Emperatriz</b>: femenino irregular de emperador, como actor/actriz."
+    },
+    {
+      "id": "gn19",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál es el plural de \"régimen\"?",
+      "opts": [
+        "regímenes",
+        "régimens",
+        "régimes",
+        "regimen"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "<b>Regímenes</b>: las palabras esdrújulas cambian el acento al hacer el plural."
+    },
+    {
+      "id": "gn20",
+      "lv": 4,
+      "type": "crossword",
+      "clue": "Femenino de \"gallo\" (6 letras)",
+      "answer": "GALLINA",
+      "pts": 25,
+      "exp": "<b>Gallina</b>: femenino irregular de gallo. No se dice \"galla\"."
+    },
+    {
+      "id": "gn21",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál es el plural de \"carácter\"?",
+      "opts": [
+        "carácteres",
+        "caracteres",
+        "carácters",
+        "caractes"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "<b>Caracteres</b>: pierde la tilde al hacer el plural. El acento pasa a otra sílaba."
+    },
+    {
+      "id": "gn22",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál es el femenino de \"poeta\"?",
+      "opts": [
+        "poetisa",
+        "poeta (invariable)",
+        "poetesa",
+        "poetra"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "\"<b>Poeta</b>\" puede usarse para ambos géneros (la poeta). También se acepta \"poetisa\"."
+    },
+    {
+      "id": "gn23",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige la opción correcta.",
+      "sent": "El plural de \"hipótesis\" es \"_____\".",
+      "blanks": [
+        "hipótesis",
+        "hipóteses",
+        "hipotesis",
+        "hipótesises"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "<b>Hipótesis</b> no cambia en plural: las palabras en -IS son invariables."
+    },
+    {
+      "id": "gn24",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál es el masculino de \"madrina\"?",
+      "opts": [
+        "padrino",
+        "madrin",
+        "madrino",
+        "padrino"
+      ],
+      "ok": 0,
+      "pts": 25,
+      "exp": "<b>Padrino</b>: masculino de madrina. Forman pareja como tío/tía."
+    },
+    {
+      "id": "gn25",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estos sustantivos es \"epiceno\"?",
+      "opts": [
+        "el/la cantante",
+        "el gorila",
+        "el/la médico",
+        "el/la turista"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "Un sustantivo <b>epiceno</b> tiene un solo género para ambos sexos: \"el gorila\" (macho o hembra)."
+    },
+    {
+      "id": "gn26",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuál es el femenino de \"gato\"?",
+      "opts": [
+        "gata",
+        "gato",
+        "gatina",
+        "gatera"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "El femenino de <b>gato</b> es <b>gata</b>. Se forma añadiendo -A."
+    },
+    {
+      "id": "gn27",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuál es el plural de \"flor\"?",
+      "opts": [
+        "flores",
+        "flors",
+        "florez",
+        "florres"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Flores</b>: plural de flor. Las palabras terminadas en -R añaden -ES."
+    },
+    {
+      "id": "gn28",
+      "lv": 1,
+      "type": "fill",
+      "q": "Elige el plural correcto.",
+      "sent": "Una manzana, dos _____.",
+      "blanks": [
+        "manzanas",
+        "manzana",
+        "manzanos",
+        "manzanes"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Manzanas</b>: plural de manzana. Las palabras en vocal añaden -S."
+    },
+    {
+      "id": "gn29",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuál es el femenino de \"niño\"?",
+      "opts": [
+        "niña",
+        "nino",
+        "niño",
+        "niñez"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "El femenino de <b>niño</b> es <b>niña</b>. La -O se cambia por -A."
+    },
+    {
+      "id": "gn30",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál es el plural de \"vez\"?",
+      "opts": [
+        "veces",
+        "vezes",
+        "vezas",
+        "vezos"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Veces</b>: la Z cambia a C antes de -ES. vez → veces."
+    },
+    {
+      "id": "gn31",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál es el femenino de \"alcalde\"?",
+      "opts": [
+        "alcaldesa",
+        "alcalda",
+        "alcalde",
+        "alcaldina"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Alcaldesa</b>: femenino de alcalde. Se añade -ESA."
+    },
+    {
+      "id": "gn32",
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige el femenino correcto.",
+      "sent": "El femenino de \"duque\" es \"_____\".",
+      "blanks": [
+        "duquesa",
+        "duqua",
+        "duca",
+        "duquina"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Duquesa</b>: el femenino de duque. Como príncipe/princesa."
+    },
+    {
+      "id": "gn33",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál es el plural de \"café\"?",
+      "opts": [
+        "cafés",
+        "cafes",
+        "café",
+        "caffes"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Cafés</b>: las palabras agudas terminadas en vocal añaden -S y conservan la tilde."
+    },
+    {
+      "id": "gn34",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál es el femenino de \"poeta\"?",
+      "opts": [
+        "poetisa o poeta",
+        "poetra",
+        "poetesa",
+        "poetona"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "<b>Poetisa</b> o simplemente <b>poeta</b>: la RAE acepta ambas formas."
+    },
+    {
+      "id": "gn35",
+      "lv": 3,
+      "type": "fill",
+      "q": "Elige el plural.",
+      "sent": "Una \"hipótesis\", dos \"_____\".",
+      "blanks": [
+        "hipótesis",
+        "hipóteses",
+        "hipotesis",
+        "hipoteses"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "<b>Hipótesis</b> es invariable en plural (termina en -IS)."
+    },
+    {
+      "id": "gn36",
+      "lv": 3,
+      "type": "wordsearch",
+      "q": "Busca estos plurales irregulares:",
+      "words": [
+        "LUCES",
+        "VOCES",
+        "PECES",
+        "VECES",
+        "CRUCES"
+      ],
+      "pts": 20,
+      "exp": "Todos son plurales de palabras en -Z: luz→luces, voz→voces, pez→peces."
+    },
+    {
+      "id": "gn37",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál es el plural de \"margen\"?",
+      "opts": [
+        "márgenes",
+        "margenes",
+        "márgens",
+        "margenes"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "<b>Márgenes</b>: el plural de margen. Las palabras llanas en -N añaden -ES."
+    },
+    {
+      "id": "gn38",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál es el femenino de \"príncipe\"?",
+      "opts": [
+        "princesa",
+        "príncipa",
+        "príncipe",
+        "principessa"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "<b>Princesa</b>: femenino irregular de príncipe.",
+      "intro": {
+        "kpop": "¿Cuál es el femenino de \"príncipe\" en K-Pop?",
+        "princesas": "¿Cuál es el femenino correcto de \"príncipe\"?",
+        "default": "¿Cuál es el femenino de \"príncipe\"?"
+      }
+    },
+    {
+      "id": "gn39",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige la forma correcta.",
+      "sent": "El plural de \"carácter\" es \"_____\".",
+      "blanks": [
+        "caracteres",
+        "carácteres",
+        "caractéres",
+        "caractérés"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "<b>Caracteres</b>: pierde la tilde en el plural (la sílaba fuerte cambia)."
+    },
+    {
+      "id": "gn40",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras tiene el mismo género para masculino y femenino?",
+      "opts": [
+        "cantante",
+        "actor",
+        "rey",
+        "gato"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Cantante</b>\" es común en género: el cantante / la cantante."
+    },
+    {
+      "id": "gn41",
+      "lv": 4,
+      "type": "crossword",
+      "clue": "Femenino de \"conde\" (8 letras)",
+      "answer": "CONDESA",
+      "pts": 25,
+      "exp": "<b>Condesa</b>: femenino de conde. Igual que duque/duquesa."
+    },
+    {
+      "id": "gn42",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál es el plural de \"espécimen\"?",
+      "opts": [
+        "especímenes",
+        "especímens",
+        "espécimenes",
+        "especimens"
+      ],
+      "ok": 0,
+      "pts": 25,
+      "exp": "<b>Especímenes</b>: el plural mueve el acento. espécimen → especímenes."
+    },
+    {
+      "id": "gn43",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige la opción correcta.",
+      "sent": "El femenino de \"zar\" es \"_____\".",
+      "blanks": [
+        "zarina",
+        "zara",
+        "zareza",
+        "zarisa"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "<b>Zarina</b>: femenino ruso adoptado al español para el femenino de \"zar\"."
+    },
+    {
+      "id": "gn44",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Qué género tiene \"la radio\"?",
+      "opts": [
+        "Masculino",
+        "Femenino",
+        "Puede ser ambos",
+        "Neutro"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "\"<b>La radio</b>\" es femenino. Aunque se escucha \"el radio\" en algunos países, la RAE prefiere \"la radio\"."
+    },
+    {
+      "id": "gn45",
+      "lv": 5,
+      "type": "wordsearch",
+      "q": "Busca estos sustantivos epicenos (un género para ambos sexos):",
+      "words": [
+        "GORILA",
+        "AGUILA",
+        "LIEBRE",
+        "SERPIENTE",
+        "HORMIGA"
+      ],
+      "pts": 20,
+      "exp": "Los sustantivos epicenos tienen un único género aunque el animal pueda ser macho o hembra."
+    },
+    {
+      "id": "gn46",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuál es el femenino de \"perro\"?",
+      "opts": [
+        "perra",
+        "perria",
+        "perrina",
+        "perrisa"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "El femenino de <b>perro</b> es <b>perra</b>. Se cambia la -O por -A."
+    },
+    {
+      "id": "gn47",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál es el plural de \"árbol\"?",
+      "opts": [
+        "árboles",
+        "árbols",
+        "arbolos",
+        "árboles"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Árboles</b>: plural de árbol. Las palabras en -L añaden -ES."
+    },
+    {
+      "id": "gn48",
+      "lv": 2,
+      "type": "fill",
+      "q": "Completa.",
+      "sent": "Una \"vez\", dos \"_____\".",
+      "blanks": [
+        "veces",
+        "vezes",
+        "vezas",
+        "veze"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Veces</b>: la Z cambia a C. vez → veces."
+    },
+    {
+      "id": "gn49",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál es el femenino de \"tigre\"?",
+      "opts": [
+        "tigresa",
+        "tigra",
+        "tigre (invariable)",
+        "tigreza"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "<b>Tigresa</b>: femenino de tigre. Se añade -SA."
+    },
+    {
+      "id": "gn50",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál es el plural de \"fénix\"?",
+      "opts": [
+        "fénix",
+        "fénixes",
+        "fénices",
+        "fenixes"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "<b>Fénix</b> es invariable en plural (termina en -X)."
     }
   ]
 }

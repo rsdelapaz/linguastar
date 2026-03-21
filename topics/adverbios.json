@@ -3,7 +3,7 @@
     "id": "adverbios",
     "name": "Adverbios",
     "icon": "📍",
-    "version": "1.0"
+    "version": "2.0"
   },
   "questions": [
     {
@@ -11,12 +11,11 @@
       "lv": 1,
       "type": "mcq",
       "intro": {
-        "kpop": "BTS cantó: \"Búscame _____\" [en este lugar]. ¿Cuál de estas palabras es un adverbio de LUGAR?",
-        "ballet": "La maestra dijo: \"Poneos _____ \" [indicando un lugar]. ¿Cuál es adverbio de lugar?",
-        "princesas": "Bella visitó ayer a su padre. ¿Cuál de estas palabras es un adverbio de LUGAR?",
-        "h2o": "Las sirenas nadan _____ del océano. ¿Cuál es adverbio de lugar?",
-        "adivinanzas": "Estoy en todas partes pero no me ves. ¿Cuál es adverbio de lugar?",
-        "brainrot": "Tralalero vuela _____ . ¿Cuál de estas es un adverbio de lugar?",
+        "kpop": "BTS canta: \"Búscame _____\". ¿Cuál es adverbio de lugar?",
+        "ballet": "La maestra dijo: \"Poneos _____\". ¿Cuál es adverbio de lugar?",
+        "princesas": "El príncipe dijo: \"Te espero _____\". ¿Cuál es adverbio de lugar?",
+        "h2o": "Emma dijo: \"Las sirenas viven _____\". ¿Cuál es adverbio de lugar?",
+        "brainrot": "Tralalero gritó: \"¡Estoy _____!\". ¿Cuál es adverbio de lugar?",
         "default": "¿Cuál de estas palabras es un adverbio de LUGAR?"
       },
       "q": "¿Cuál de estas palabras es un adverbio de LUGAR?",
@@ -28,19 +27,18 @@
       ],
       "ok": 2,
       "pts": 10,
-      "exp": "\"<b>Aquí</b>\" es un adverbio de lugar: indica dónde ocurre algo. Otros: allí, arriba, abajo, cerca, lejos."
+      "exp": "\"<b>Aquí</b>\" indica dónde: es un adverbio de lugar. Otros: allí, arriba, abajo, cerca, lejos."
     },
     {
       "id": "adv02",
       "lv": 1,
       "type": "mcq",
       "intro": {
-        "kpop": "ARMY esperó todo el día. \"_____ es el concierto\", dijo alguien. ¿Cuál es adverbio de tiempo?",
-        "ballet": "La función es \"_____\". ¿Cuál de estas palabras indica CUÁNDO?",
-        "princesas": "Cenicienta dijo: \"_____ iré al baile del príncipe\". ¿Cuál es adverbio de tiempo?",
-        "h2o": "Emma dijo: \"_____ es luna llena en Mako\". ¿Cuál es adverbio de tiempo?",
-        "chistes": "¿Cuándo van las vacas al gimnasio? _____. ¿Cuál es adverbio de tiempo?",
-        "brainrot": "Bombardiro dijo: \"_____ ataco el castillo\". ¿Cuál es adverbio de tiempo?",
+        "kpop": "¿Cuándo es el concierto de BTS? \"_____.\" ¿Cuál es adverbio de tiempo?",
+        "ballet": "¿Cuándo es la función de ballet? \"_____.\" ¿Cuál es adverbio de tiempo?",
+        "princesas": "¿Cuándo es el baile del castillo? \"_____.\" ¿Cuál es adverbio de tiempo?",
+        "h2o": "¿Cuándo es la luna llena de Mako? \"_____.\" ¿Cuál es adverbio de tiempo?",
+        "brainrot": "¿Cuándo ataca Bombardiro? \"_____.\" ¿Cuál es adverbio de tiempo?",
         "default": "¿Cuál es un adverbio de TIEMPO?"
       },
       "q": "¿Cuál es un adverbio de TIEMPO?",
@@ -52,19 +50,18 @@
       ],
       "ok": 3,
       "pts": 10,
-      "exp": "\"<b>Hoy</b>\" es un adverbio de tiempo: indica cuándo ocurre algo. Otros: ayer, mañana, ahora, siempre, nunca, ya."
+      "exp": "\"<b>Hoy</b>\" indica cuándo: es adverbio de tiempo. Otros: ayer, mañana, ahora, siempre, nunca, ya."
     },
     {
       "id": "adv03",
       "lv": 1,
       "type": "fill",
       "intro": {
-        "kpop": "Jimin baila _____ en el escenario. ¿Qué adverbio de modo va aquí?",
-        "ballet": "Mi profesora de ballet baila _____ en el escenario. ¿Qué adverbio de modo va aquí?",
-        "princesas": "Cenicienta bailaba _____ con el Príncipe. ¿Qué adverbio indica cómo bailaba?",
-        "gymnastics": "La gimnasta ejecuta el ejercicio _____. ¿Qué adverbio indica cómo lo hace?",
+        "kpop": "Jimin baila _____ en el escenario. ¿Qué adverbio de modo va?",
+        "ballet": "La bailarina baila _____ en el escenario. ¿Qué adverbio de modo va?",
+        "princesas": "Cenicienta bailaba _____ con el Príncipe. ¿Qué adverbio va?",
         "h2o": "Las sirenas nadan _____ en el océano. ¿Qué adverbio de modo va?",
-        "brainrot": "Tralalero Tralala vuela _____ . ¿Qué adverbio de modo va aquí?",
+        "brainrot": "Tralalero vuela _____ por los aires. ¿Qué adverbio de modo va?",
         "default": "Elige el adverbio que indica CÓMO."
       },
       "q": "Elige el adverbio que indica CÓMO.",
@@ -77,21 +74,21 @@
       ],
       "ok": 0,
       "pts": 10,
-      "exp": "\"<b>Elegantemente</b>\" es un adverbio de modo: indica cómo se hace algo. Muchos terminan en -MENTE."
+      "exp": "\"<b>Elegantemente</b>\" indica cómo: es adverbio de modo. Muchos adverbios de modo terminan en -MENTE."
     },
     {
       "id": "adv04",
-      "lv": 2,
+      "lv": 1,
       "type": "mcq",
       "intro": {
-        "kpop": "BTS tiene _____ fans en el mundo. ¿Cuál de estas palabras indica CUÁNTOS/CUÁNTO?",
+        "kpop": "BTS tiene _____ fans. ¿Cuál es adverbio de cantidad?",
         "ballet": "Hay _____ bailarinas en la academia. ¿Cuál es adverbio de cantidad?",
-        "princesas": "Blancanieves comió _____ de la manzana envenenada. ¿Cuál indica cantidad?",
+        "princesas": "Blancanieves comió _____ de la manzana. ¿Cuál es adverbio de cantidad?",
         "h2o": "Las sirenas tienen _____ poder. ¿Cuál es adverbio de cantidad?",
         "brainrot": "Tralalero tiene _____ energía. ¿Cuál es adverbio de cantidad?",
-        "default": "¿Cuál es un adverbio de CANTIDAD?"
+        "default": "¿Cuál de estas palabras es un adverbio de CANTIDAD?"
       },
-      "q": "¿Cuál es un adverbio de CANTIDAD?",
+      "q": "¿Cuál de estas palabras es un adverbio de CANTIDAD?",
       "opts": [
         "nunca",
         "allí",
@@ -99,21 +96,22 @@
         "rápidamente"
       ],
       "ok": 2,
-      "pts": 15,
-      "exp": "\"<b>Bastante</b>\" es un adverbio de cantidad: indica cuánto. Otros: mucho, poco, muy, demasiado, nada, casi."
+      "pts": 10,
+      "exp": "\"<b>Bastante</b>\" indica cuánto: es adverbio de cantidad. Otros: mucho, poco, muy, demasiado, casi."
     },
     {
       "id": "adv05",
-      "lv": 2,
+      "lv": 1,
       "type": "mcq",
       "intro": {
-        "kpop": "El grupo canta _____mente. ¿Cómo se forman la mayoría de los adverbios de modo?",
-        "ballet": "La bailarina gira _____mente. ¿Cómo se construyen los adverbios de modo?",
-        "princesas": "Elsa actúa _____mente. ¿Cómo se forman los adverbios de modo?",
-        "brainrot": "Tralalero vuela _____mente. ¿Cómo se forman los adverbios de modo?",
-        "default": "¿Cómo se forma la mayoría de los adverbios de modo?"
+        "kpop": "¿Cómo se forma el adverbio de modo en las canciones de BTS?",
+        "ballet": "¿Cómo se forman los adverbios de modo en ballet?",
+        "princesas": "¿Cómo se forman los adverbios de modo en los cuentos?",
+        "h2o": "¿Cómo se forman los adverbios de modo en la aventura marina?",
+        "brainrot": "¿Cómo se forman los adverbios de modo en los memes?",
+        "default": "¿Cómo se forman la mayoría de los adverbios de modo?"
       },
-      "q": "¿Cómo se forma la mayoría de los adverbios de modo?",
+      "q": "¿Cómo se forman la mayoría de los adverbios de modo?",
       "opts": [
         "Añadiendo -ANDO al verbo",
         "Añadiendo -MENTE al adjetivo femenino",
@@ -121,23 +119,23 @@
         "Son siempre palabras cortas"
       ],
       "ok": 1,
-      "pts": 15,
+      "pts": 10,
       "exp": "La mayoría se forman con el <b>adjetivo en femenino + -MENTE</b>: rápida → rápidamente."
     },
     {
       "id": "adv06",
-      "lv": 2,
+      "lv": 1,
       "type": "fill",
       "intro": {
-        "kpop": "El choreógrafo se mueve _____mente. ¿Cuál es el adverbio de modo de \"lento\"?",
-        "ballet": "La orquesta toca _____mente. ¿Cuál es el adverbio de \"lento\"?",
-        "princesas": "La carroza de Cenicienta llegó _____mente. ¿Cómo es el adverbio de \"lento\"?",
-        "h2o": "La marea subía _____mente. ¿Cuál es el adverbio de modo de \"lento\"?",
-        "brainrot": "Tralalero cayó _____mente. ¿Cuál es el adverbio de \"lento\"?",
-        "default": "Forma el adverbio de modo a partir de \"lento\"."
+        "kpop": "El coreógrafo se mueve _____mente. ¿Cuál es el adverbio de \"lento\"?",
+        "ballet": "La orquesta toca _____. ¿Cuál es el adverbio de modo de \"lento\"?",
+        "princesas": "La carroza de Cenicienta llegó _____. ¿Cuál es el adverbio de \"lento\"?",
+        "h2o": "La marea subía _____. ¿Cuál es el adverbio de modo de \"lento\"?",
+        "brainrot": "Tralalero cayó _____. ¿Cuál es el adverbio de \"lento\"?",
+        "default": "Forma el adverbio de modo de \"lento\"."
       },
-      "q": "Forma el adverbio de modo.",
-      "sent": "El adverbio de modo de \"lento\" es _____.",
+      "q": "Forma el adverbio de modo de \"lento\".",
+      "sent": "El adverbio de modo de \"lento\" es \"_____\".",
       "blanks": [
         "lentamente",
         "lentoso",
@@ -145,22 +143,22 @@
         "len"
       ],
       "ok": 0,
-      "pts": 15,
+      "pts": 10,
       "exp": "\"<b>Lentamente</b>\": lento → lenta → lentamente. Patrón: adjetivo femenino + -MENTE."
     },
     {
       "id": "adv07",
-      "lv": 3,
+      "lv": 2,
       "type": "mcq",
       "intro": {
-        "kpop": "El fansite preguntó: \"¿Vendréis?\" BTS respondió \"_____\". ¿Cuál es adverbio de afirmación?",
-        "ballet": "La directora preguntó: \"¿Estáis listas?\" Respondieron \"_____\". ¿Cuál es de afirmación?",
+        "kpop": "El fansite preguntó: \"¿Vendréis?\" BTS respondió \"_____\". ¿Cuál es afirmación?",
+        "ballet": "La directora preguntó: \"¿Estáis listas?\" Respondieron \"_____\". ¿Cuál es afirmación?",
         "princesas": "El príncipe preguntó: \"¿Quieres bailar?\" Cenicienta respondió \"_____\". ¿Cuál es afirmación?",
-        "h2o": "\"¿Eres una sirena?\" preguntó Zane. Emma respondió \"_____\". ¿Cuál es adverbio de afirmación?",
-        "brainrot": "Bombardiro preguntó: \"¿Atacas?\" Tralalero dijo \"_____\". ¿Cuál es afirmación?",
-        "default": "¿Cuál es el adverbio de AFIRMACIÓN?"
+        "h2o": "Zane preguntó: \"¿Eres una sirena?\" Emma respondió \"_____\". ¿Cuál es afirmación?",
+        "brainrot": "Bombardiro preguntó: \"¿Te rindes?\" Tralalero respondió \"_____\". ¿Cuál es afirmación?",
+        "default": "¿Cuál de estas palabras es un adverbio de AFIRMACIÓN?"
       },
-      "q": "¿Cuál es el adverbio de AFIRMACIÓN?",
+      "q": "¿Cuál de estas palabras es un adverbio de AFIRMACIÓN?",
       "opts": [
         "no",
         "quizás",
@@ -168,19 +166,19 @@
         "nunca"
       ],
       "ok": 2,
-      "pts": 20,
-      "exp": "\"<b>Sí</b>\" es un adverbio de afirmación. También: también, efectivamente. Su contrario es \"no\", \"nunca\", \"jamás\"."
+      "pts": 15,
+      "exp": "\"<b>Sí</b>\" es adverbio de afirmación. También: también, efectivamente, claro, cierto."
     },
     {
       "id": "adv08",
-      "lv": 3,
+      "lv": 2,
       "type": "mcq",
       "intro": {
-        "kpop": "BTS escribió: \"_____ vengamos a Madrid\". ¿Qué tipo de adverbio es \"quizás\"?",
-        "adivinanzas": "\"_____ soy tuyo y _____ no: soy la duda.\" ¿Qué tipo de adverbio es \"quizás\"?",
-        "princesas": "El hada dijo: \"_____ pueda concederte el deseo\". ¿Qué tipo de adverbio es \"quizás\"?",
-        "h2o": "Emma pensó: \"_____ pueda controlar mis poderes\". ¿Qué tipo es \"quizás\"?",
-        "brainrot": "Tralalero pensó: \"_____ gane la batalla\". ¿Qué tipo de adverbio es \"quizás\"?",
+        "kpop": "BTS escribió: \"_____ venimos a Madrid\". ¿Qué tipo es \"quizás\"?",
+        "ballet": "La bailarina pensó: \"_____ puedo hacerlo.\" ¿Qué tipo es \"quizás\"?",
+        "princesas": "El hada dijo: \"_____ concedo el deseo.\" ¿Qué tipo es \"quizás\"?",
+        "h2o": "Emma pensó: \"_____ puedo controlar mis poderes.\" ¿Qué tipo es?",
+        "brainrot": "Tralalero pensó: \"_____ gane la batalla.\" ¿Qué tipo es \"quizás\"?",
         "default": "¿Qué tipo de adverbio es \"quizás\"?"
       },
       "q": "¿Qué tipo de adverbio es \"quizás\"?",
@@ -191,23 +189,23 @@
         "De duda"
       ],
       "ok": 3,
-      "pts": 20,
-      "exp": "\"<b>Quizás</b>\" es un adverbio de duda. También: acaso, tal vez, probablemente."
+      "pts": 15,
+      "exp": "\"<b>Quizás</b>\" es adverbio de duda. También: acaso, tal vez, probablemente, posiblemente."
     },
     {
       "id": "adv09",
-      "lv": 3,
+      "lv": 2,
       "type": "fill",
       "intro": {
-        "kpop": "Jungkook corre muy deprisa. En esta frase, \"muy\" es un adverbio de _____.",
-        "ballet": "La bailarina gira muy deprisa. \"Muy\" es un adverbio de _____.",
-        "princesas": "Rapunzel corrió muy deprisa para llegar al castillo. \"Muy\" es un adverbio de _____.",
-        "h2o": "Emma nadó muy deprisa hasta Mako. \"Muy\" es un adverbio de _____.",
-        "brainrot": "Tralalero voló muy deprisa. \"Muy\" es un adverbio de _____.",
-        "default": "Identifica el tipo del adverbio \"muy\" en esta frase."
+        "kpop": "En \"BTS canta muy bien\", \"muy\" es un adverbio de _____. ¿Cuál es?",
+        "ballet": "En \"la bailarina gira muy deprisa\", \"muy\" es un adverbio de _____. ¿Cuál?",
+        "princesas": "En \"la princesa es muy amable\", \"muy\" es un adverbio de _____. ¿Cuál?",
+        "h2o": "En \"Emma nada muy rápido\", \"muy\" es un adverbio de _____. ¿Cuál?",
+        "brainrot": "En \"Tralalero vuela muy alto\", \"muy\" es un adverbio de _____. ¿Cuál?",
+        "default": "Identifica el tipo de adverbio \"muy\"."
       },
-      "q": "Elige el tipo de adverbio correcto.",
-      "sent": "En \"Ella corre muy deprisa\", la palabra \"muy\" es un adverbio de _____.",
+      "q": "Identifica el tipo de adverbio \"muy\" en \"ella corre muy deprisa\".",
+      "sent": "En \"ella corre muy deprisa\", \"muy\" es un adverbio de _____.",
       "blanks": [
         "cantidad",
         "lugar",
@@ -215,11 +213,352 @@
         "modo"
       ],
       "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Muy</b>\" es adverbio de cantidad: intensifica al adverbio \"deprisa\". No puede ir directamente ante verbo."
+    },
+    {
+      "id": "adv10",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS publicará _____ un nuevo álbum. ¿Cuál indica futuro?",
+        "ballet": "La función de ballet es _____. ¿Cuál indica futuro?",
+        "princesas": "El baile del castillo es _____. ¿Cuál indica futuro?",
+        "h2o": "La luna llena de Mako es _____. ¿Cuál indica futuro?",
+        "brainrot": "Tralalero atacará _____. ¿Cuál indica futuro?",
+        "default": "¿Cuál de estos adverbios de tiempo indica el futuro?"
+      },
+      "q": "¿Cuál de estos adverbios de tiempo indica el futuro?",
+      "opts": [
+        "ayer",
+        "ahora",
+        "mañana",
+        "antes"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Mañana</b>\" es adverbio de tiempo que indica el futuro. \"Ayer\" es pasado, \"ahora\" es presente."
+    },
+    {
+      "id": "adv11",
+      "lv": 2,
+      "type": "wordsearch",
+      "q": "Busca estos adverbios de lugar y tiempo:",
+      "words": [
+        "AQUI",
+        "AYER",
+        "AHORA",
+        "NUNCA",
+        "LEJOS"
+      ],
+      "pts": 15,
+      "exp": "Adverbios de lugar (aquí, lejos) y de tiempo (ayer, ahora, nunca)."
+    },
+    {
+      "id": "adv12",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "En la letra de BTS, ¿qué función tiene el adverbio?",
+        "ballet": "¿Qué función tiene el adverbio en la descripción de un baile?",
+        "princesas": "¿Qué función tiene el adverbio en un cuento?",
+        "h2o": "¿Qué función tiene el adverbio en la descripción del océano?",
+        "brainrot": "¿Qué función tiene el adverbio en un meme?",
+        "default": "¿Qué función tiene el adverbio en una oración?"
+      },
+      "q": "¿Qué función tiene el adverbio en una oración?",
+      "opts": [
+        "Sustituye al sustantivo",
+        "Modifica al verbo, adjetivo u otro adverbio",
+        "Acompaña al sustantivo",
+        "Enlaza oraciones"
+      ],
+      "ok": 1,
       "pts": 20,
-      "exp": "\"<b>Muy</b>\" es adverbio de cantidad: intensifica al adverbio \"deprisa\". No puede ir directamente ante un verbo."
+      "exp": "El adverbio <b>modifica</b> al verbo (\"corre rápido\"), al adjetivo (\"muy bonito\") o a otro adverbio (\"muy lejos\")."
     },
     {
       "id": "adv13",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Cuál de estas palabras sobre BTS NO es un adverbio?",
+        "ballet": "¿Cuál de estas palabras de ballet NO es un adverbio?",
+        "princesas": "¿Cuál de estas palabras del cuento NO es un adverbio?",
+        "h2o": "¿Cuál de estas palabras del océano NO es un adverbio?",
+        "brainrot": "¿Cuál de estas palabras de meme NO es un adverbio?",
+        "default": "¿Cuál de estas opciones NO es un adverbio?"
+      },
+      "q": "¿Cuál de estas opciones NO es un adverbio?",
+      "opts": [
+        "bien",
+        "siempre",
+        "rápidamente",
+        "enorme"
+      ],
+      "ok": 3,
+      "pts": 20,
+      "exp": "\"<b>Enorme</b>\" es un adjetivo, no un adverbio. Los adjetivos acompañan sustantivos; los adverbios modifican verbos."
+    },
+    {
+      "id": "adv14",
+      "lv": 3,
+      "type": "fill",
+      "intro": {
+        "kpop": "El idol actúa _____. ¿Cuál es el adverbio de modo de \"tranquilo\"?",
+        "ballet": "La maestra enseña _____. ¿Cuál es el adverbio de modo de \"tranquilo\"?",
+        "princesas": "Cenicienta llegó _____. ¿Cuál es el adverbio de modo de \"tranquilo\"?",
+        "h2o": "Las sirenas nadan _____. ¿Cuál es el adverbio de modo de \"tranquilo\"?",
+        "brainrot": "Tralalero voló _____. ¿Cuál es el adverbio de modo de \"tranquilo\"?",
+        "default": "Forma el adverbio de modo de \"tranquilo\"."
+      },
+      "q": "Forma el adverbio de modo de \"tranquilo\".",
+      "sent": "El adverbio de modo de \"tranquilo\" es \"_____\".",
+      "blanks": [
+        "tranquilamente",
+        "tranquilo",
+        "tranquilosa",
+        "tranquilidad"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Tranquilamente</b>\": tranquilo → tranquila → tranquilamente."
+    },
+    {
+      "id": "adv15",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Cuál de estas frases sobre BTS tiene un adverbio de negación?",
+        "ballet": "¿Cuál de estas frases de ballet tiene un adverbio de negación?",
+        "princesas": "¿Cuál de estas frases del cuento tiene un adverbio de negación?",
+        "h2o": "¿Cuál de estas frases del océano tiene un adverbio de negación?",
+        "brainrot": "¿Cuál de estas frases de meme tiene un adverbio de negación?",
+        "default": "¿Cuál de estas frases tiene un adverbio de negación?"
+      },
+      "q": "¿Cuál de estas frases tiene un adverbio de negación?",
+      "opts": [
+        "Ella sí canta.",
+        "Nadie habló.",
+        "Nunca llega tarde.",
+        "Siempre está aquí."
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "\"<b>Nunca</b>\" es adverbio de negación. También: no, jamás, tampoco."
+    },
+    {
+      "id": "adv16",
+      "lv": 3,
+      "type": "wordsearch",
+      "q": "Busca estos adverbios de modo terminados en -MENTE:",
+      "words": [
+        "RAPIDO",
+        "LENTO",
+        "CLARO",
+        "FUERTE",
+        "LIBRE"
+      ],
+      "pts": 20,
+      "exp": "Añade -MENTE a la forma femenina: rápido→rápida→rápidamente. Busca las raíces en la sopa."
+    },
+    {
+      "id": "adv17",
+      "lv": 4,
+      "type": "crossword",
+      "intro": {
+        "default": "Rellena el crucigrama."
+      },
+      "clue": "Adverbio de modo de \"alegre\" (11 letras)",
+      "answer": "ALEGREMENTE",
+      "pts": 25,
+      "exp": "\"<b>Alegremente</b>\": alegre es igual en masculino y femenino, así que se añade -MENTE directamente."
+    },
+    {
+      "id": "adv18",
+      "lv": 4,
+      "type": "mcq",
+      "intro": {
+        "kpop": "En la letra de BTS: \"Vendrán _____.\" ¿Por qué \"pronto\" no cambia?",
+        "ballet": "La bailarina llegó _____. ¿Por qué \"pronto\" no tiene plural?",
+        "princesas": "La princesa regresó _____. ¿Por qué \"pronto\" es invariable?",
+        "h2o": "Emma apareció _____. ¿Por qué \"pronto\" no cambia?",
+        "brainrot": "Tralalero llegó _____. ¿Por qué \"pronto\" es invariable?",
+        "default": "¿Cuál es la diferencia entre \"pronto\" y \"prontos\"?"
+      },
+      "q": "¿Cuál es la diferencia entre \"pronto\" y \"prontos\"?",
+      "opts": [
+        "No hay diferencia",
+        "Pronto es adverbio (invariable); prontos es adjetivo plural",
+        "Pronto es masculino; prontos es femenino",
+        "Solo uno es correcto"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "Los adverbios son <b>invariables</b>: no tienen género ni número. \"Pronto\" siempre es invariable."
+    },
+    {
+      "id": "adv19",
+      "lv": 4,
+      "type": "fill",
+      "intro": {
+        "kpop": "BTS caminó _____. ¿Cuándo se usa \"delante\" solo?",
+        "ballet": "La bailarina se puso _____. ¿Cuándo va \"delante\" solo?",
+        "princesas": "El príncipe iba _____. ¿Cuándo va \"delante\" solo?",
+        "h2o": "Emma nadó _____. ¿Cuándo va \"delante\" solo?",
+        "brainrot": "Tralalero marchó _____. ¿Cuándo va \"delante\" solo?",
+        "default": "¿Cuándo se usa \"delante\" y cuándo \"delante de\"?"
+      },
+      "q": "¿Cuándo se usa \"delante\" y cuándo \"delante de\"?",
+      "sent": "El adverbio \"delante\" va _____; \"delante de\" va seguido de un sustantivo.",
+      "blanks": [
+        "solo, sin complemento",
+        "con adjetivo",
+        "con verbo",
+        "con otro adverbio"
+      ],
+      "ok": 0,
+      "pts": 25,
+      "exp": "\"<b>Delante</b>\" (adverbio): \"Ponte delante.\" \"Delante de\" (locución prepositiva): \"Delante de la puerta.\""
+    },
+    {
+      "id": "adv20",
+      "lv": 5,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Cuál de estas frases de BTS usa \"recientemente\" correctamente?",
+        "ballet": "¿Cuál de estas frases de ballet usa \"recientemente\" correctamente?",
+        "princesas": "¿Cuál de estas frases del cuento usa \"recientemente\" correctamente?",
+        "h2o": "¿Cuál de estas frases del océano usa \"recientemente\" correctamente?",
+        "brainrot": "¿Cuál de estas frases de meme usa \"recientemente\" correctamente?",
+        "default": "¿Cuál de estas frases usa correctamente \"recientemente\"?"
+      },
+      "q": "¿Cuál de estas frases usa correctamente el adverbio \"recientemente\"?",
+      "opts": [
+        "Es una persona recientemente amable.",
+        "He llegado recientemente.",
+        "El chico es recientemente alto.",
+        "La flor es recientemente bonita."
+      ],
+      "ok": 1,
+      "pts": 30,
+      "exp": "\"<b>Recientemente</b>\" modifica verbos, no adjetivos. \"He llegado recientemente\" (modifica \"llegado\"). Es incorrecto usarlo ante adjetivos."
+    },
+    {
+      "id": "adv21",
+      "lv": 5,
+      "type": "crossword",
+      "intro": {
+        "default": "Rellena el crucigrama."
+      },
+      "clue": "Adverbio que indica el lugar opuesto a \"aquí\" (4 letras)",
+      "answer": "ALLI",
+      "pts": 30,
+      "exp": "\"<b>Allí</b>\" es el adverbio de lugar opuesto a \"aquí\". Indica un lugar lejano del hablante y del oyente."
+    },
+    {
+      "id": "adv22",
+      "lv": 5,
+      "type": "wordsearch",
+      "q": "Busca estos adverbios de duda y negación:",
+      "words": [
+        "QUIZAS",
+        "JAMAS",
+        "NUNCA",
+        "ACASO",
+        "TAMPOCO"
+      ],
+      "pts": 30,
+      "exp": "Adverbios de duda: quizás, acaso, tal vez. De negación: jamás, nunca, tampoco."
+    },
+    {
+      "id": "adv23",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál es un adverbio de AFIRMACIÓN?",
+      "opts": [
+        "no",
+        "quizás",
+        "sí",
+        "nunca"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Sí</b>\" es adverbio de afirmación.",
+      "intro": {
+        "kpop": "\"¿Vendréis?\" BTS respondió \"_____\". ¿Cuál es adverbio de afirmación?",
+        "princesas": "El príncipe preguntó: \"¿Quieres bailar?\" Cenicienta dijo \"_____\". ¿Cuál es?",
+        "brainrot": "¿Cuál es un adverbio de AFIRMACIÓN?",
+        "default": "¿Cuál es un adverbio de AFIRMACIÓN?"
+      }
+    },
+    {
+      "id": "adv24",
+      "lv": 4,
+      "type": "fill",
+      "q": "Identifica el tipo de adverbio.",
+      "sent": "En \"quizás llegue tarde\", \"quizás\" es adverbio de _____ .",
+      "blanks": [
+        "duda",
+        "afirmación",
+        "lugar",
+        "modo"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Quizás</b>\" es adverbio de duda: expresa incertidumbre.",
+      "intro": {
+        "kpop": "\"Quizás BTS venga a España.\" ¿Qué tipo de adverbio es \"quizás\"?",
+        "princesas": "¿Qué tipo de adverbio es \"quizás\"?",
+        "brainrot": "¿Qué tipo de adverbio es \"quizás\"?",
+        "default": "¿Qué tipo de adverbio es \"quizás\"?"
+      }
+    },
+    {
+      "id": "adv25",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Qué tipo de adverbio es \"tampoco\"?",
+      "opts": [
+        "Afirmación",
+        "Negación",
+        "Cantidad",
+        "Modo"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "\"<b>Tampoco</b>\" es adverbio de negación: equivale a \"también\" pero en negativo.",
+      "intro": {
+        "kpop": "BTS no come carne, y ARMY tampoco. ¿Qué tipo de adverbio es \"tampoco\"?",
+        "princesas": "¿Qué tipo de adverbio es \"tampoco\"?",
+        "brainrot": "¿Qué tipo de adverbio es \"tampoco\"?",
+        "default": "¿Qué tipo de adverbio es \"tampoco\"?"
+      }
+    },
+    {
+      "id": "adv26",
+      "lv": 4,
+      "type": "fill",
+      "q": "Forma el adverbio de modo.",
+      "sent": "El adverbio de modo de \"tranquilo\" es \"_____\".",
+      "blanks": [
+        "tranquilamente",
+        "tranquilomente",
+        "tranquilmente",
+        "tranquilidamente"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Tranquilamente</b>\": tranquilo → tranquila → tranquilamente.",
+      "intro": {
+        "kpop": "BTS actúa tranquilamente. ¿Cómo se forma el adverbio?",
+        "princesas": "La bailarina respira tranquilamente. ¿Cómo se forma?",
+        "brainrot": "Tralalero aterriza tranquilamente. ¿Cómo se forma el adverbio?",
+        "default": "¿Cómo se forma el adverbio de modo de \"tranquilo\"?"
+      }
+    },
+    {
+      "id": "adv27",
       "lv": 3,
       "type": "wordsearch",
       "q": "Busca estos adverbios de tiempo y lugar:",
@@ -234,21 +573,473 @@
       "exp": "Adverbios de lugar (aquí, lejos) y de tiempo (ayer, ahora, nunca)."
     },
     {
-      "id": "adv14",
-      "lv": 4,
-      "type": "crossword",
+      "id": "adv28",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Los adverbios son invariables?",
+      "opts": [
+        "No, concuerdan en género",
+        "No, concuerdan en número",
+        "Sí, no cambian en género ni número",
+        "Solo son invariables en género"
+      ],
+      "ok": 2,
+      "pts": 25,
+      "exp": "Los <b>adverbios son invariables</b>: siempre tienen la misma forma.",
       "intro": {
-        "kpop": "El idol actúa siempre _____mente [adjetivo: tranquilo → femenino + -MENTE, 14 letras].",
-        "ballet": "La maestra pide que ejecutes la danza _____mente. ¿Cuál es ese adverbio de 14 letras?",
-        "princesas": "Cenicienta llegó _____mente al palacio. ¿Cuál es ese adverbio de 14 letras?",
-        "h2o": "Las sirenas nadan _____mente. ¿Cuál es ese adverbio de 14 letras?",
-        "brainrot": "Tralalero voló _____mente. ¿Cuál es ese adverbio de 14 letras?",
-        "default": "Forma el adverbio de modo a partir de \"tranquilo\" (14 letras)."
-      },
+        "kpop": "¿\"BTS canta rápidamente\" y \"ARMY escucha rápidamente\"? ¿Cambia el adverbio?",
+        "princesas": "¿Cambia \"elegantemente\" según si baila una chica o un chico?",
+        "brainrot": "¿Los adverbios son invariables?",
+        "default": "¿Los adverbios son invariables?"
+      }
+    },
+    {
+      "id": "adv29",
+      "lv": 5,
+      "type": "crossword",
       "clue": "Adverbio de modo de \"tranquilo\" (14 letras)",
       "answer": "TRANQUILAMENTE",
       "pts": 25,
-      "exp": "\"<b>Tranquilamente</b>\": tranquilo → tranquila → tranquilamente."
+      "exp": "\"<b>Tranquilamente</b>\": tranquilo → tranquila → tranquilamente.",
+      "intro": {
+        "kpop": "El adverbio de modo de \"tranquilo\" tiene 14 letras. ¿Cuál es?",
+        "princesas": "La bailarina se mueve ___________mente. ¿Cuál es ese adverbio de 14 letras?",
+        "brainrot": "Tralalero aterriza ___________mente. ¿Cuál es ese adverbio de 14 letras?",
+        "default": "Forma el adverbio de modo a partir de \"tranquilo\" (14 letras)."
+      }
+    },
+    {
+      "id": "adv30",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuál de estos es un adverbio de LUGAR?",
+      "opts": [
+        "ayer",
+        "bien",
+        "lejos",
+        "mucho"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "\"<b>Lejos</b>\" es adverbio de lugar. Otros: aquí, allí, cerca, arriba.",
+      "intro": {
+        "kpop": "El concierto de BTS estaba muy lejos. ¿Cuál es adverbio de lugar?",
+        "princesas": "El teatro está lejos. ¿Cuál es adverbio de lugar?",
+        "brainrot": "La batalla de Bombardiro está lejos. ¿Cuál es adverbio de lugar?",
+        "default": "¿Cuál de estos es un adverbio de LUGAR?"
+      }
+    },
+    {
+      "id": "adv31",
+      "lv": 1,
+      "type": "fill",
+      "q": "Elige el adverbio de tiempo.",
+      "sent": "BTS actuó _____ en Madrid.",
+      "blanks": [
+        "ayer",
+        "aquí",
+        "bien",
+        "mucho"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Ayer</b>\" es adverbio de tiempo. Indica el día anterior.",
+      "intro": {
+        "kpop": "BTS actuó _____ en Madrid. ¿Qué adverbio de tiempo va?",
+        "princesas": "El ensayo fue _____. ¿Qué adverbio de tiempo va?",
+        "brainrot": "Tralalero voló _____ sobre el castillo. ¿Qué adverbio de tiempo va?",
+        "default": "¿Qué adverbio de tiempo indica el día anterior?"
+      }
+    },
+    {
+      "id": "adv32",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál de estos es un adverbio de CANTIDAD?",
+      "opts": [
+        "nunca",
+        "allí",
+        "mucho",
+        "bien"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "\"<b>Mucho</b>\" es adverbio de cantidad. Otros: poco, bastante, muy, demasiado.",
+      "intro": {
+        "kpop": "BTS entrena mucho. ¿Cuál es adverbio de cantidad?",
+        "princesas": "La bailarina practica mucho. ¿Cuál es adverbio de cantidad?",
+        "brainrot": "Tralalero vuela mucho. ¿Cuál es adverbio de cantidad?",
+        "default": "¿Cuál de estos es un adverbio de CANTIDAD?"
+      }
+    },
+    {
+      "id": "adv33",
+      "lv": 2,
+      "type": "fill",
+      "q": "Forma el adverbio de modo.",
+      "sent": "El adverbio de modo de \"lento\" es \"_____\".",
+      "blanks": [
+        "lentamente",
+        "lentomente",
+        "lentosa",
+        "lentamente"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Lentamente</b>\": lento → lenta → lentamente.",
+      "intro": {
+        "kpop": "BTS camina lentamente por el aeropuerto. ¿Cómo se forma el adverbio?",
+        "princesas": "La bailarina se mueve lentamente. ¿Cómo se forma?",
+        "brainrot": "Tralalero cae lentamente. ¿Cómo se forma el adverbio?",
+        "default": "¿Cómo se forma el adverbio de modo de \"lento\"?"
+      }
+    },
+    {
+      "id": "adv34",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál de estos es un adverbio de NEGACIÓN?",
+      "opts": [
+        "sí",
+        "quizás",
+        "nunca",
+        "siempre"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Nunca</b>\" es adverbio de negación. También: no, jamás, tampoco.",
+      "intro": {
+        "kpop": "BTS nunca falla. ¿Cuál es adverbio de negación?",
+        "princesas": "La princesa nunca se rinde. ¿Cuál es adverbio de negación?",
+        "brainrot": "Tralalero nunca pierde. ¿Cuál es adverbio de negación?",
+        "default": "¿Cuál de estos es un adverbio de NEGACIÓN?"
+      }
+    },
+    {
+      "id": "adv35",
+      "lv": 3,
+      "type": "fill",
+      "q": "Identifica el tipo de adverbio.",
+      "sent": "En \"BTS actúa increíblemente bien\", \"increíblemente\" es adverbio de _____ .",
+      "blanks": [
+        "modo",
+        "lugar",
+        "tiempo",
+        "cantidad"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Increíblemente</b>\" es adverbio de modo: indica cómo actúa BTS.",
+      "intro": {
+        "kpop": "BTS actúa increíblemente bien. ¿Qué tipo de adverbio es \"increíblemente\"?",
+        "princesas": "La bailarina gira increíblemente rápido. ¿Qué tipo es?",
+        "brainrot": "Tralalero vuela increíblemente alto. ¿Qué tipo es?",
+        "default": "¿Qué tipo de adverbio es \"increíblemente\" en esa frase?"
+      }
+    },
+    {
+      "id": "adv36",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál de estos es un adverbio de DUDA?",
+      "opts": [
+        "sí",
+        "no",
+        "acaso",
+        "siempre"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "\"<b>Acaso</b>\" es adverbio de duda. También: quizás, tal vez, probablemente.",
+      "intro": {
+        "kpop": "\"¿Acaso vendrá BTS?\" ¿Cuál es el adverbio de duda?",
+        "princesas": "\"¿Acaso podrá bailar la princesa?\" ¿Cuál es el adverbio de duda?",
+        "brainrot": "¿Cuál de estos es un adverbio de DUDA?",
+        "default": "¿Cuál de estos es un adverbio de DUDA?"
+      }
+    },
+    {
+      "id": "adv37",
+      "lv": 4,
+      "type": "fill",
+      "q": "Forma el adverbio de modo.",
+      "sent": "El adverbio de modo de \"alegre\" es \"_____\".",
+      "blanks": [
+        "alegremente",
+        "alegreomente",
+        "alegrosa",
+        "alegresamente"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Alegremente</b>\": alegre + mente. Los invariables en género añaden -MENTE directamente.",
+      "intro": {
+        "kpop": "BTS canta alegremente. ¿Cómo se forma el adverbio?",
+        "princesas": "La bailarina danza alegremente. ¿Cómo se forma?",
+        "brainrot": "Tralalero vuela alegremente. ¿Cómo se forma el adverbio?",
+        "default": "¿Cómo se forma el adverbio de modo de \"alegre\"?"
+      }
+    },
+    {
+      "id": "adv38",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cómo se forman los adverbios de modo de dos adjetivos seguidos?",
+      "opts": [
+        "Ambos llevan -MENTE",
+        "Solo el último lleva -MENTE: \"clara y concisamente\"",
+        "Ambos llevan -MENTE separados por coma",
+        "No se pueden usar dos adverbios juntos"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "Con dos adverbios de modo, solo el último lleva -MENTE: \"<b>clara y concisamente</b>\" (no \"claramente y concisamente\").",
+      "intro": {
+        "kpop": "BTS canta clara y emocionalmente. ¿Cómo se forman dos adverbios seguidos?",
+        "princesas": "La bailarina se mueve lenta y elegantemente. ¿Cómo se forman?",
+        "brainrot": "¿Cómo se forman los adverbios de modo de dos adjetivos seguidos?",
+        "default": "¿Cómo se forman los adverbios de modo de dos adjetivos seguidos?"
+      }
+    },
+    {
+      "id": "adv39",
+      "lv": 5,
+      "type": "fill",
+      "q": "Forma los adverbios de modo de dos adjetivos.",
+      "sent": "Canta _____mente y _____mente = canta _____ y rápidamente.",
+      "blanks": [
+        "clara (sin -mente en el primero)",
+        "claramente",
+        "claromente",
+        "claromente"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "Con dos adverbios de modo: solo el último lleva -MENTE. \"<b>Clara</b> y rápidamente.\"",
+      "intro": {
+        "default": "Cuando hay dos adverbios de modo seguidos, ¿cómo se forma el primero?"
+      }
+    },
+    {
+      "id": "adv40",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estos NO es un adverbio?",
+      "opts": [
+        "aquí",
+        "bien",
+        "alegre",
+        "nunca"
+      ],
+      "ok": 2,
+      "pts": 25,
+      "exp": "\"<b>Alegre</b>\" es un adjetivo, no un adverbio. Para ser adverbio sería \"alegremente\".",
+      "intro": {
+        "kpop": "BTS está alegre. ¿\"alegre\" es adverbio o adjetivo?",
+        "default": "¿Cuál de estos NO es un adverbio?"
+      }
+    },
+    {
+      "id": "adv41",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Qué tipo de adverbio es \"también\"?",
+      "opts": [
+        "De negación",
+        "De afirmación",
+        "De duda",
+        "De lugar"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"<b>También</b>\" es adverbio de afirmación: indica que algo también es verdad.",
+      "intro": {
+        "kpop": "BTS también canta en inglés. ¿Qué tipo de adverbio es \"también\"?",
+        "default": "¿Qué tipo de adverbio es \"también\"?"
+      }
+    },
+    {
+      "id": "adv42",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige el adverbio correcto.",
+      "sent": "Trabaja _____, no tan deprisa.",
+      "blanks": [
+        "despacio",
+        "aquí",
+        "ayer",
+        "mucho"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Despacio</b>\" es adverbio de modo: indica cómo trabajar (con calma, sin prisa).",
+      "intro": {
+        "kpop": "BTS trabaja _____ pero con concentración. ¿Qué adverbio de modo va?",
+        "default": "¿Qué adverbio de modo indica lentitud o calma?"
+      }
+    },
+    {
+      "id": "adv43",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuál de estos es un adverbio?",
+      "opts": [
+        "bonito",
+        "mesa",
+        "aquí",
+        "correr"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "\"<b>Aquí</b>\" es un adverbio de lugar. \"Bonito\" es adjetivo, \"mesa\" es sustantivo.",
+      "intro": {
+        "kpop": "¿Cuál de estas palabras de BTS es un adverbio?",
+        "default": "¿Cuál de estos es un adverbio?"
+      }
+    },
+    {
+      "id": "adv44",
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige el adverbio de modo.",
+      "sent": "La bailarina gira _____ en el escenario.",
+      "blanks": [
+        "elegantemente",
+        "elegante",
+        "elegancia",
+        "elegantísimo"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Elegantemente</b>\" es adverbio de modo: indica cómo gira.",
+      "intro": {
+        "kpop": "BTS baila _____ en el escenario. ¿Qué adverbio de modo va?",
+        "ballet": "La bailarina gira _____. ¿Qué adverbio de modo va?",
+        "princesas": "Cenicienta bailó _____ con el príncipe. ¿Qué adverbio va?",
+        "default": "¿Qué adverbio de modo indica que algo se hace con elegancia?"
+      }
+    },
+    {
+      "id": "adv45",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál de estos es un adverbio de LUGAR?",
+      "opts": [
+        "siempre",
+        "arriba",
+        "bien",
+        "poco"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "\"<b>Arriba</b>\" es adverbio de lugar. Otros: abajo, dentro, fuera, cerca, lejos.",
+      "intro": {
+        "kpop": "BTS sube _____ del escenario. ¿Cuál es adverbio de lugar?",
+        "ballet": "La bailarina salta _____. ¿Cuál es adverbio de lugar?",
+        "default": "¿Cuál de estos es un adverbio de LUGAR?"
+      }
+    },
+    {
+      "id": "adv46",
+      "lv": 3,
+      "type": "fill",
+      "q": "Identifica el adverbio.",
+      "sent": "En \"el concierto fue ayer\", \"ayer\" es adverbio de _____ .",
+      "blanks": [
+        "tiempo",
+        "modo",
+        "lugar",
+        "cantidad"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Ayer</b>\" es adverbio de tiempo: indica cuándo fue el concierto.",
+      "intro": {
+        "kpop": "En \"el concierto de BTS fue ayer\", ¿qué tipo de adverbio es \"ayer\"?",
+        "default": "¿Qué tipo de adverbio es \"ayer\" en esa frase?"
+      }
+    },
+    {
+      "id": "adv47",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál de estos es un adverbio de CANTIDAD?",
+      "opts": [
+        "bien",
+        "ayer",
+        "allí",
+        "demasiado"
+      ],
+      "ok": 3,
+      "pts": 15,
+      "exp": "\"<b>Demasiado</b>\" es adverbio de cantidad: indica exceso.",
+      "intro": {
+        "kpop": "BTS ensaya demasiado. ¿Cuál es adverbio de cantidad?",
+        "ballet": "La bailarina practica demasiado. ¿Cuál es adverbio de cantidad?",
+        "brainrot": "Tralalero vuela demasiado. ¿Cuál es adverbio de cantidad?",
+        "default": "¿Cuál de estos es un adverbio de CANTIDAD?"
+      }
+    },
+    {
+      "id": "adv48",
+      "lv": 4,
+      "type": "fill",
+      "q": "Forma el adverbio de modo.",
+      "sent": "El adverbio de modo de \"feliz\" es \"_____\".",
+      "blanks": [
+        "felizmente",
+        "felizmente",
+        "felizosa",
+        "felizamente"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Felizmente</b>\": feliz + mente. Los invariables en género añaden -MENTE directamente.",
+      "intro": {
+        "kpop": "BTS vive felizmente. ¿Cómo se forma el adverbio de modo?",
+        "ballet": "La bailarina actúa felizmente. ¿Cómo se forma?",
+        "princesas": "La princesa baila felizmente. ¿Cómo se forma el adverbio?",
+        "default": "¿Cómo se forma el adverbio de modo de \"feliz\"?"
+      }
+    },
+    {
+      "id": "adv49",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál de estos adverbios va SIEMPRE antes del adjetivo o adverbio que modifica?",
+      "opts": [
+        "ayer",
+        "aquí",
+        "muy",
+        "bien"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "\"<b>Muy</b>\" siempre va delante del adjetivo o adverbio que intensifica: \"muy rápido\", \"muy bien\".",
+      "intro": {
+        "kpop": "BTS es muy bueno. ¿Cuál de estos adverbios va siempre antes del adjetivo?",
+        "default": "¿Cuál de estos adverbios va siempre antes del adjetivo que modifica?"
+      }
+    },
+    {
+      "id": "adv50",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige la forma correcta con dos adverbios de modo.",
+      "sent": "Habla _____ y claramente.",
+      "blanks": [
+        "pausada (sin -mente en el primero)",
+        "pausadamente",
+        "pausada-mente",
+        "en forma pausada"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "Con dos adverbios de modo, el primero pierde el -MENTE: \"<b>pausada</b> y claramente\".",
+      "intro": {
+        "kpop": "BTS habla _____ y claramente. ¿Cómo se forma el primer adverbio?",
+        "default": "Con dos adverbios de modo, ¿cómo se forma el primero?"
+      }
     }
   ]
 }

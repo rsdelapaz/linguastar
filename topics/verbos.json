@@ -3,7 +3,7 @@
     "id": "verbos",
     "name": "Verbos",
     "icon": "🏃",
-    "version": "1.0"
+    "version": "2.1"
   },
   "questions": [
     {
@@ -11,11 +11,11 @@
       "lv": 1,
       "type": "mcq",
       "intro": {
-        "kpop": "BTS _____ su nueva canción. ¿Cuál de estas palabras es un verbo?",
-        "ballet": "La bailarina _____ sobre el escenario. ¿Cuál es un verbo?",
-        "princesas": "Cenicienta _____ en el baile. ¿Cuál de estas palabras es un verbo?",
-        "h2o": "Emma _____ en el lago Mako. ¿Cuál de estas palabras es un verbo?",
-        "brainrot": "Tralalero _____ por los aires. ¿Cuál de estas palabras es un verbo?",
+        "kpop": "¿Cuál de estas palabras sobre BTS es un verbo?",
+        "ballet": "¿Cuál de estas palabras de ballet es un verbo?",
+        "princesas": "¿Cuál de estas palabras del cuento es un verbo?",
+        "h2o": "¿Cuál de estas palabras marina es un verbo?",
+        "brainrot": "¿Cuál de estas palabras de meme es un verbo?",
         "default": "¿Cuál de estas palabras es un verbo?"
       },
       "q": "¿Cuál de estas palabras es un verbo?",
@@ -35,7 +35,7 @@
         "princesas": [
           "castillo",
           "corona",
-          "baila",
+          "vive",
           "princesa"
         ],
         "h2o": [
@@ -66,119 +66,158 @@
         "default": 2
       },
       "pts": 10,
-      "exp": "El <b>verbo</b> expresa acciones o estados. Responde a la pregunta: ¿qué hace?, ¿qué le pasa?"
+      "exp": "El <b>verbo</b> expresa acciones o estados. Responde a: ¿qué hace?, ¿qué le pasa?"
     },
     {
       "id": "vb02",
       "lv": 1,
-      "type": "fill",
+      "type": "mcq",
       "intro": {
-        "kpop": "BTS actuó ayer. Ayer es pasado. ¿En qué tiempo está \"actuó\"?",
-        "ballet": "La bailarina ensayó ayer. ¿En qué tiempo verbal está \"ensayó\"?",
-        "princesas": "Cenicienta bailó ayer con el príncipe. ¿En qué tiempo verbal está \"bailó\"?",
-        "h2o": "Emma nadó ayer en el lago Mako. ¿En qué tiempo está \"nadó\"?",
-        "brainrot": "Tralalero cantó ayer. ¿En qué tiempo está \"cantó\"?",
-        "default": "¿En qué tiempo verbal está el verbo en esta frase?"
+        "kpop": "BTS cantó: \"cantamos juntos\". ¿Cuál es el infinitivo?",
+        "ballet": "Las bailarinas cantamos. ¿Cuál es el infinitivo?",
+        "princesas": "Las princesas cantaron. ¿Cuál es el infinitivo de \"cantamos\"?",
+        "h2o": "Las sirenas cantaban. ¿Cuál es el infinitivo?",
+        "brainrot": "Tralalero cantó. ¿Cuál es el infinitivo de \"cantamos\"?",
+        "default": "¿Cuál es el infinitivo del verbo \"cantamos\"?"
       },
-      "q": "¿En qué tiempo verbal está el verbo?",
-      "sent": "\"Ella _____ la canción ayer\" — el tiempo verbal es pasado.",
-      "blanks": [
-        "cantó",
-        "canta",
-        "cantará",
-        "cantaría"
+      "q": "¿Cuál es el infinitivo del verbo \"cantamos\"?",
+      "opts": [
+        "cantamos",
+        "cantado",
+        "cantar",
+        "cantante"
       ],
-      "ok": 0,
+      "ok": 2,
       "pts": 10,
-      "exp": "\"<b>Cantó</b>\" está en pasado (pretérito indefinido). Indica que la acción ya ocurrió."
+      "exp": "El <b>infinitivo</b> es la forma base: <b>cantar</b>. Los infinitivos terminan en -AR, -ER o -IR."
     },
     {
       "id": "vb03",
-      "lv": 2,
-      "type": "mcq",
+      "lv": 1,
+      "type": "fill",
       "intro": {
-        "kpop": "BTS actúa ahora mismo en el escenario. ¿En qué tiempo verbal está \"actúa\"?",
-        "ballet": "La bailarina baila ahora en el escenario. ¿En qué tiempo está \"baila\"?",
-        "princesas": "Elsa canta ahora en el castillo. ¿En qué tiempo está \"canta\"?",
-        "h2o": "Emma nada ahora en el lago Mako. ¿En qué tiempo está \"nada\"?",
-        "brainrot": "Tralalero vuela ahora mismo. ¿En qué tiempo verbal está \"vuela\"?",
-        "default": "¿En qué tiempo verbal está este verbo?"
+        "kpop": "BTS \"canta\" ahora mismo. ¿En qué tiempo verbal está?",
+        "ballet": "La bailarina \"baila\" ahora. ¿En qué tiempo está?",
+        "princesas": "La princesa \"baila\" en el castillo. ¿En qué tiempo está?",
+        "h2o": "Emma \"nada\" cada noche. ¿En qué tiempo está?",
+        "brainrot": "Tralalero \"vuela\" siempre. ¿En qué tiempo está?",
+        "default": "¿En qué tiempo verbal está \"ella canta\"?"
       },
-      "q": {
-        "kpop": "BTS \"actúa\" ahora. ¿En qué tiempo verbal está?",
-        "ballet": "La bailarina \"baila\" ahora. ¿En qué tiempo verbal está?",
-        "princesas": "\"Elsa canta\" ahora. ¿En qué tiempo verbal está?",
-        "h2o": "\"Emma nada\" ahora. ¿En qué tiempo verbal está?",
-        "brainrot": "\"Tralalero vuela\" ahora. ¿En qué tiempo verbal está?",
-        "default": "El verbo \"corre\" ¿en qué tiempo está?"
-      },
-      "opts": [
-        "Pasado",
-        "Presente",
-        "Futuro",
-        "Imperativo"
+      "q": "Identifica el tiempo verbal.",
+      "sent": "El verbo \"ella canta\" está en tiempo _____.",
+      "blanks": [
+        "presente",
+        "pasado",
+        "futuro",
+        "condicional"
       ],
-      "ok": 1,
-      "pts": 15,
-      "exp": "El <b>presente</b> expresa acciones que ocurren ahora o que se repiten habitualmente."
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Canta</b>\" está en presente: indica que la acción ocurre ahora o habitualmente."
     },
     {
       "id": "vb04",
-      "lv": 2,
-      "type": "fill",
+      "lv": 1,
+      "type": "mcq",
       "intro": {
-        "kpop": "Mañana BTS actuará en Madrid. \"Actuará\" es un verbo en tiempo _____.",
-        "ballet": "Mañana la bailarina actuará. \"Actuará\" es un verbo en tiempo _____.",
-        "princesas": "Mañana Cenicienta bailará en el castillo. \"Bailará\" es un verbo en tiempo _____.",
-        "h2o": "Mañana Emma nadará en el lago. \"Nadará\" es un verbo en tiempo _____.",
-        "brainrot": "Mañana Tralalero cantará. \"Cantará\" es un verbo en tiempo _____.",
-        "default": "Identifica el tiempo verbal de este verbo."
+        "kpop": "BTS actuó ayer en Madrid. ¿En qué tiempo está?",
+        "ballet": "La bailarina actuó anoche. ¿En qué tiempo está?",
+        "princesas": "La princesa actuó en el baile. ¿En qué tiempo está?",
+        "h2o": "Emma nadó ayer en Mako. ¿En qué tiempo está?",
+        "brainrot": "Tralalero actuó en la batalla. ¿En qué tiempo está?",
+        "default": "¿En qué tiempo verbal está \"BTS actuó\"?"
       },
-      "q": "¿En qué tiempo verbal está el verbo?",
-      "sent": "\"Mañana lloverá\" — el tiempo verbal es _____.",
-      "blanks": [
-        "futuro",
-        "pasado",
-        "presente",
-        "imperativo"
+      "q": "¿En qué tiempo verbal está \"BTS actuó\"?",
+      "opts": [
+        "Presente",
+        "Futuro",
+        "Pasado",
+        "Imperativo"
       ],
-      "ok": 0,
-      "pts": 15,
-      "exp": "\"<b>Lloverá</b>\" está en futuro. Indica que la acción ocurrirá más adelante."
+      "ok": 2,
+      "pts": 10,
+      "exp": "\"<b>Actuó</b>\" está en pasado (pretérito indefinido): la acción ya terminó."
     },
     {
       "id": "vb05",
-      "lv": 3,
+      "lv": 1,
       "type": "mcq",
       "intro": {
-        "kpop": "BTS tiene muchos fans. ¿Cuál es el infinitivo del verbo \"tiene\"?",
-        "ballet": "La bailarina tiene talento. ¿Cuál es el infinitivo de \"tiene\"?",
-        "princesas": "Elsa tiene poderes mágicos. ¿Cuál es el infinitivo de \"tiene\"?",
-        "h2o": "Emma tiene la cola de sirena. ¿Cuál es el infinitivo de \"tiene\"?",
-        "brainrot": "Tralalero tiene una voz poderosa. ¿Cuál es el infinitivo de \"tiene\"?",
-        "default": "¿Cuál es el infinitivo del verbo \"tiene\"?"
+        "kpop": "Mañana BTS cantará en Madrid. ¿En qué tiempo está?",
+        "ballet": "Mañana la bailarina actuará. ¿En qué tiempo está?",
+        "princesas": "Mañana Cenicienta bailará. ¿En qué tiempo está?",
+        "h2o": "Mañana Emma nadará hasta Mako. ¿En qué tiempo está?",
+        "brainrot": "Mañana Tralalero atacará. ¿En qué tiempo está?",
+        "default": "¿En qué tiempo verbal está \"mañana cantará\"?"
       },
-      "q": "¿Cuál es el infinitivo del verbo \"tiene\"?",
+      "q": "¿En qué tiempo verbal está \"mañana cantará\"?",
       "opts": [
-        "tenido",
-        "tener",
-        "tenía",
-        "tendría"
+        "Presente",
+        "Futuro",
+        "Pasado",
+        "Imperativo"
       ],
       "ok": 1,
-      "pts": 20,
-      "exp": "El <b>infinitivo</b> es la forma base del verbo: <b>tener</b>. Los infinitivos terminan en -AR, -ER o -IR."
+      "pts": 10,
+      "exp": "\"<b>Cantará</b>\" está en futuro: la acción ocurrirá después. Se forma con el infinitivo + terminaciones."
     },
     {
       "id": "vb06",
-      "lv": 3,
+      "lv": 1,
+      "type": "fill",
+      "intro": {
+        "kpop": "En BTS, yo _____. ¿Cuál es la forma correcta de \"bailar\"?",
+        "ballet": "En la academia, yo _____. ¿Cuál es la forma correcta de \"bailar\"?",
+        "princesas": "En el castillo, yo _____. ¿Cuál es la forma correcta de \"bailar\"?",
+        "h2o": "En el lago, yo _____. ¿Cuál es la forma correcta de \"bailar\"?",
+        "brainrot": "Yo _____ en la batalla. ¿Cuál es la forma correcta de \"bailar\"?",
+        "default": "Conjuga \"bailar\" en primera persona del singular del presente."
+      },
+      "q": "Conjuga el verbo \"bailar\" en primera persona del singular del presente.",
+      "sent": "Yo _____ todos los días.",
+      "blanks": [
+        "bailo",
+        "baila",
+        "bailas",
+        "bailan"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"Yo <b>bailo</b>\": primera persona singular del presente de indicativo. Terminación -O para -AR."
+    },
+    {
+      "id": "vb07",
+      "lv": 2,
       "type": "mcq",
       "intro": {
-        "kpop": "¿Cuál de estas formas verbales es un participio?",
-        "ballet": "La maestra pregunta: ¿cuál de estas formas verbales es un participio?",
-        "princesas": "En el libro del castillo: ¿cuál de estas formas verbales es un participio?",
-        "h2o": "Emma pregunta: ¿cuál de estas formas verbales es un participio?",
-        "brainrot": "Cappuccino pregunta: ¿cuál de estas formas verbales es un participio?",
+        "kpop": "BTS: \"Yo _____ muchos fans.\" ¿Cuál es la forma correcta de \"tener\"?",
+        "ballet": "La bailarina: \"Yo _____ mucha energía.\" ¿Cuál es la forma correcta?",
+        "princesas": "La princesa: \"Yo _____ un hechizo.\" ¿Cuál es la forma correcta?",
+        "h2o": "Emma: \"Yo _____ poderes mágicos.\" ¿Cuál es la forma correcta?",
+        "brainrot": "Tralalero: \"Yo _____ mucha fuerza.\" ¿Cuál es la forma correcta?",
+        "default": "¿Cuál es la forma del verbo \"tener\" en primera persona del singular?"
+      },
+      "q": "¿Cuál es la forma del verbo \"tener\" en primera persona del singular?",
+      "opts": [
+        "tienes",
+        "tengo",
+        "tiene",
+        "tenemos"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"Yo <b>tengo</b>\": el verbo \"tener\" es irregular en la primera persona del presente."
+    },
+    {
+      "id": "vb08",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS ha _____ tres canciones nuevas. ¿Cuál es el participio de \"cantar\"?",
+        "ballet": "La bailarina ha _____ en el escenario. ¿Cuál es el participio de \"actuar\"?",
+        "princesas": "La princesa ha _____ todo el día. ¿Cuál es el participio de \"bailar\"?",
+        "h2o": "Emma ha _____ hasta Mako. ¿Cuál es el participio de \"nadar\"?",
+        "brainrot": "Tralalero ha _____ muchas batallas. ¿Cuál es el participio de \"ganar\"?",
         "default": "¿Cuál de estas formas verbales es un participio?"
       },
       "q": "¿Cuál de estas formas verbales es un participio?",
@@ -189,17 +228,61 @@
         "cantará"
       ],
       "ok": 2,
-      "pts": 20,
-      "exp": "\"<b>Cantado</b>\" es el participio de \"cantar\". Los participios en -AR terminan en -ADO, y en -ER/-IR terminan en -IDO."
+      "pts": 15,
+      "exp": "\"<b>Cantado</b>\" es el participio de \"cantar\". Los de -AR terminan en -ADO; los de -ER/-IR en -IDO."
     },
     {
-      "id": "vb07",
-      "lv": 4,
-      "type": "wordsearch",
-      "q": {
-        "kpop": "Busca estos verbos de las canciones de BTS:",
-        "default": "Busca estos verbos de acción:"
+      "id": "vb09",
+      "lv": 2,
+      "type": "fill",
+      "intro": {
+        "kpop": "BTS ha _____ muchas aventuras. ¿Cuál es el participio de \"vivir\"?",
+        "ballet": "La bailarina ha _____ para la danza. ¿Cuál es el participio de \"vivir\"?",
+        "princesas": "La princesa ha _____ en el castillo. ¿Cuál es el participio de \"vivir\"?",
+        "h2o": "Emma ha _____ experiencias únicas. ¿Cuál es el participio de \"vivir\"?",
+        "brainrot": "Tralalero ha _____ muchas aventuras. ¿Cuál es el participio de \"vivir\"?",
+        "default": "Forma el participio del verbo \"vivir\"."
       },
+      "q": "Forma el participio del verbo \"vivir\".",
+      "sent": "El participio de \"vivir\" es \"_____\".",
+      "blanks": [
+        "vivido",
+        "viviendo",
+        "vivir",
+        "vivió"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Vivido</b>\": el participio de los verbos en -IR se forma con -IDO."
+    },
+    {
+      "id": "vb10",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS está _____ en el escenario. ¿Cuál es el gerundio de \"saltar\"?",
+        "ballet": "La bailarina está _____. ¿Cuál es el gerundio de \"saltar\"?",
+        "princesas": "La princesa está _____. ¿Cuál es el gerundio de \"saltar\"?",
+        "h2o": "Emma está _____ en el lago. ¿Cuál es el gerundio de \"saltar\"?",
+        "brainrot": "Tralalero está _____. ¿Cuál es el gerundio de \"saltar\"?",
+        "default": "¿Cuál de estas formas verbales es un gerundio?"
+      },
+      "q": "¿Cuál de estas formas verbales es un gerundio?",
+      "opts": [
+        "saltar",
+        "saltado",
+        "saltando",
+        "salté"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Saltando</b>\" es el gerundio. Se forma añadiendo -ANDO (verbos -AR) o -IENDO (verbos -ER/-IR)."
+    },
+    {
+      "id": "vb11",
+      "lv": 2,
+      "type": "wordsearch",
+      "q": "Busca estos verbos de acción en infinitivo:",
       "words": [
         "CANTAR",
         "BAILAR",
@@ -207,36 +290,768 @@
         "SALTAR",
         "NADAR"
       ],
-      "pts": 20,
-      "exp": "Estos son verbos de acción en infinitivo: todos terminan en -AR, -ER o -IR."
+      "pts": 15,
+      "exp": "Todos son verbos en infinitivo: cantar (-AR), correr (-ER), nadar (-AR)..."
     },
     {
-      "id": "vb08",
+      "id": "vb12",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS ___ cantado esta semana. ¿Cuál es el tiempo compuesto?",
+        "ballet": "La bailarina ___ actuado. ¿Cuál de estas es el tiempo compuesto?",
+        "princesas": "La princesa ___ bailado. ¿Cuál es el tiempo compuesto?",
+        "h2o": "Emma ___ nadado en Mako. ¿Cuál es el tiempo compuesto?",
+        "brainrot": "Tralalero ___ ganado la batalla. ¿Cuál es el tiempo compuesto?",
+        "default": "¿Cuál de estas formas verbales es un tiempo compuesto?"
+      },
+      "q": "¿Cuál de estas formas verbales es un tiempo compuesto?",
+      "opts": [
+        "cantaba",
+        "cantará",
+        "ha cantado",
+        "cantase"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "Los <b>tiempos compuestos</b> se forman con el verbo \"haber\" + participio: ha cantado, había bailado..."
+    },
+    {
+      "id": "vb13",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS siempre cantaba antes de dormir. ¿Qué expresa \"cantaba\"?",
+        "ballet": "La bailarina practicaba cada día. ¿Qué expresa \"practicaba\"?",
+        "princesas": "La princesa leía libros cada noche. ¿Qué expresa \"leía\"?",
+        "h2o": "Emma nadaba todos los veranos. ¿Qué expresa \"nadaba\"?",
+        "brainrot": "Tralalero combatía siempre. ¿Qué expresa \"combatía\"?",
+        "default": "¿Qué expresa el pretérito imperfecto?"
+      },
+      "q": "¿Qué expresa el pretérito imperfecto?",
+      "opts": [
+        "Una acción puntual acabada",
+        "Una acción habitual en el pasado",
+        "Una acción futura",
+        "Una orden"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "El <b>pretérito imperfecto</b> expresa acciones habituales o continuas en el pasado: \"cantaba siempre\"."
+    },
+    {
+      "id": "vb14",
+      "lv": 3,
+      "type": "fill",
+      "intro": {
+        "kpop": "Jungkook estaba _____ un libro. ¿Cuál es el gerundio de \"leer\"?",
+        "ballet": "La bailarina estaba _____ el guión. ¿Cuál es el gerundio de \"leer\"?",
+        "princesas": "Bella estaba _____ en la biblioteca. ¿Cuál es el gerundio de \"leer\"?",
+        "h2o": "Emma estaba _____ sobre sirenas. ¿Cuál es el gerundio de \"leer\"?",
+        "brainrot": "Tralalero estaba _____ las reglas de batalla. ¿Cuál es el gerundio de \"leer\"?",
+        "default": "¿Cuál es el gerundio de \"leer\"?"
+      },
+      "q": "¿Cuál es el gerundio de \"leer\"?",
+      "sent": "El gerundio de \"leer\" es \"_____\".",
+      "blanks": [
+        "leyendo",
+        "leendo",
+        "leiendo",
+        "leiyendo"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Leyendo</b>\": el verbo \"leer\" tiene gerundio irregular. La doble vocal E+IE > EY + ENDO."
+    },
+    {
+      "id": "vb15",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Cuál de estos verbos que usa BTS es irregular?",
+        "ballet": "¿Cuál de estos verbos de ballet es irregular?",
+        "princesas": "¿Cuál de estos verbos del cuento es irregular?",
+        "h2o": "¿Cuál de estos verbos de la aventura marina es irregular?",
+        "brainrot": "¿Cuál de estos verbos de Tralalero es irregular?",
+        "default": "¿Cuál de estos verbos es irregular?"
+      },
+      "q": "¿Cuál de estos verbos es irregular?",
+      "opts": [
+        "cantar",
+        "hablar",
+        "comer",
+        "ir"
+      ],
+      "ok": 3,
+      "pts": 20,
+      "exp": "El verbo <b>ir</b> es completamente irregular: voy, fui, iba, iré (formas muy distintas entre sí)."
+    },
+    {
+      "id": "vb16",
+      "lv": 4,
+      "type": "crossword",
+      "intro": {
+        "default": "Rellena el crucigrama."
+      },
+      "clue": "Primera persona singular del presente de \"hacer\" (4 letras)",
+      "answer": "HAGO",
+      "pts": 25,
+      "exp": "\"Yo <b>hago</b>\": verbo \"hacer\" es irregular en la primera persona del presente. Termina en -GO."
+    },
+    {
+      "id": "vb17",
+      "lv": 4,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS ha ___ el mundo entero. ¿Cuál es el pretérito perfecto compuesto de \"ver\"?",
+        "ballet": "La bailarina ha ___ muchos espectáculos. ¿Cuál es el tiempo?",
+        "princesas": "La princesa ha ___ el futuro en el espejo. ¿Cuál es el tiempo?",
+        "h2o": "Emma ha ___ cosas increíbles en Mako. ¿Cuál es el tiempo?",
+        "brainrot": "Tralalero ha ___ la batalla. ¿Cuál es el tiempo?",
+        "default": "¿Cuál es el pretérito perfecto compuesto de \"ver\"?"
+      },
+      "q": "¿Cuál es el pretérito perfecto compuesto de \"ver\"?",
+      "opts": [
+        "vi",
+        "visto",
+        "he visto",
+        "había visto"
+      ],
+      "ok": 2,
+      "pts": 25,
+      "exp": "\"<b>He visto</b>\": pretérito perfecto compuesto. Se forma con \"haber\" en presente + participio de \"ver\" (visto, irregular)."
+    },
+    {
+      "id": "vb18",
+      "lv": 4,
+      "type": "fill",
+      "intro": {
+        "kpop": "BTS: \"Yo _____ cantar en cinco idiomas.\" ¿Cuál es la forma correcta?",
+        "ballet": "La bailarina: \"Yo _____ hacer giros perfectos.\" ¿Cuál es la forma correcta?",
+        "princesas": "La princesa: \"Yo _____ usar la magia.\" ¿Cuál es la forma correcta?",
+        "h2o": "Emma: \"Yo _____ convertirme en sirena.\" ¿Cuál es la forma correcta?",
+        "brainrot": "Tralalero: \"Yo _____ vencer a cualquiera.\" ¿Cuál es la forma correcta?",
+        "default": "Conjuga \"poder\" en primera persona del singular del presente."
+      },
+      "q": "Conjuga \"poder\" en la primera persona del singular del presente.",
+      "sent": "Yo _____ hacerlo si me lo propongo.",
+      "blanks": [
+        "puedo",
+        "podo",
+        "puede",
+        "poden"
+      ],
+      "ok": 0,
+      "pts": 25,
+      "exp": "\"Yo <b>puedo</b>\": \"poder\" es un verbo irregular con cambio de O > UE en el presente."
+    },
+    {
+      "id": "vb19",
+      "lv": 4,
+      "type": "wordsearch",
+      "q": "Busca estas formas verbales irregulares comunes:",
+      "words": [
+        "HAGO",
+        "VOY",
+        "SOY",
+        "PONGO",
+        "DIGO"
+      ],
+      "pts": 25,
+      "exp": "Estos son verbos irregulares en primera persona del presente: \"go\" verbs (salgo, traigo, caigo...)."
+    },
+    {
+      "id": "vb20",
       "lv": 5,
       "type": "mcq",
       "intro": {
-        "kpop": "BTS ha actuado en 50 países. ¿En qué tiempo verbal está \"ha actuado\"?",
-        "ballet": "La bailarina ha ganado el campeonato. ¿En qué tiempo está \"ha ganado\"?",
-        "princesas": "Cenicienta ha encontrado el amor. ¿En qué tiempo está \"ha encontrado\"?",
-        "h2o": "Emma ha descubierto su poder. ¿En qué tiempo está \"ha descubierto\"?",
-        "brainrot": "Tralalero ha cruzado los mares. ¿En qué tiempo está \"ha cruzado\"?",
-        "default": "¿En qué tiempo verbal está la forma compuesta?"
+        "kpop": "BTS: \"Espero que _____ al concierto.\" ¿Cuál usa el subjuntivo?",
+        "ballet": "La maestra: \"Espero que _____ a clase.\" ¿Cuál usa el subjuntivo?",
+        "princesas": "La princesa: \"Espero que _____ al baile.\" ¿Cuál usa el subjuntivo?",
+        "h2o": "Emma: \"Espero que _____ mi secreto.\" ¿Cuál usa el subjuntivo?",
+        "brainrot": "Tralalero: \"Espero que _____ conmigo.\" ¿Cuál usa el subjuntivo?",
+        "default": "¿Cuál de estas oraciones usa el subjuntivo correctamente?"
       },
-      "q": {
-        "kpop": "\"BTS ha actuado en 50 países.\" ¿En qué tiempo verbal está \"ha actuado\"?",
-        "ballet": "\"La bailarina ha ganado.\" ¿En qué tiempo verbal está \"ha ganado\"?",
-        "princesas": "\"Cenicienta ha encontrado el amor.\" ¿En qué tiempo está \"ha encontrado\"?",
-        "default": "\"Ella ha cantado muy bien.\" ¿En qué tiempo verbal está?"
-      },
+      "q": "¿Cuál de estas oraciones usa el subjuntivo correctamente?",
       "opts": [
-        "Pretérito imperfecto",
-        "Futuro compuesto",
-        "Pretérito perfecto compuesto",
+        "Espero que vengas.",
+        "Espero que vienes.",
+        "Quiero que vas.",
+        "Deseo que iras."
+      ],
+      "ok": 0,
+      "pts": 30,
+      "exp": "El modo <b>subjuntivo</b> expresa deseos, dudas o posibilidades: \"Espero que <b>vengas</b>\"."
+    },
+    {
+      "id": "vb21",
+      "lv": 5,
+      "type": "mcq",
+      "intro": {
+        "kpop": "El manager de BTS gritó: \"¡_____ más fuerte!\" ¿Qué modo verbal es?",
+        "ballet": "La maestra de ballet dijo: \"¡_____ así!\" ¿Qué modo verbal es?",
+        "princesas": "El rey mandó: \"¡_____ de aquí!\" ¿Qué modo verbal es?",
+        "h2o": "El científico dijo: \"¡_____ en el agua!\" ¿Qué modo verbal es?",
+        "brainrot": "Bombardiro gritó: \"¡_____ ahora!\" ¿Qué modo verbal es?",
+        "default": "¿Qué modo verbal se usa en \"¡Canta más fuerte!\"?"
+      },
+      "q": "¿Qué modo verbal se usa en \"¡Canta más fuerte!\"?",
+      "opts": [
+        "Indicativo",
+        "Subjuntivo",
+        "Imperativo",
         "Condicional"
       ],
       "ok": 2,
       "pts": 30,
-      "exp": "<b>Pretérito perfecto compuesto</b>: se forma con el verbo \"haber\" + participio. Indica acciones recientes o con relevancia presente."
+      "exp": "El <b>imperativo</b> se usa para dar órdenes, instrucciones o peticiones directas."
+    },
+    {
+      "id": "vb22",
+      "lv": 5,
+      "type": "fill",
+      "intro": {
+        "kpop": "Si pudiera, yo _____ actuar con BTS. ¿Cuál es el condicional?",
+        "ballet": "Si pudiera, yo _____ bailar en el Bolshoi. ¿Cuál es el condicional?",
+        "princesas": "Si pudiera, yo _____ vivir en el castillo. ¿Cuál es el condicional?",
+        "h2o": "Si pudiera, yo _____ ser sirena. ¿Cuál es el condicional?",
+        "brainrot": "Si pudiera, yo _____ ganar la batalla. ¿Cuál es el condicional?",
+        "default": "¿Cuál es el condicional de \"poder\" en primera persona?"
+      },
+      "q": "¿Cuál es el condicional de \"poder\" en primera persona?",
+      "sent": "Si pudiera, yo _____ volar.",
+      "blanks": [
+        "podría",
+        "pudría",
+        "podiera",
+        "podara"
+      ],
+      "ok": 0,
+      "pts": 30,
+      "exp": "\"Yo <b>podría</b>\": el condicional se forma con el infinitivo + terminaciones (-ía, -ías, -ía...)."
+    },
+    {
+      "id": "vb23",
+      "lv": 5,
+      "type": "crossword",
+      "intro": {
+        "default": "Rellena el crucigrama."
+      },
+      "clue": "Primera persona singular del presente de \"salir\" (5 letras)",
+      "answer": "SALGO",
+      "pts": 30,
+      "exp": "\"Yo <b>salgo</b>\": verbo \"salir\" irregular. Forma parte del grupo de verbos con -GO en primera persona."
+    },
+    {
+      "id": "vb24",
+      "lv": 5,
+      "type": "fill",
+      "q": "Conjuga el verbo.",
+      "sent": "Esta semana BTS _____ tres canciones nuevas. (verbo \"lanzar\", perfecto compuesto)",
+      "blanks": [
+        "ha lanzado",
+        "lanzó",
+        "lanzará",
+        "lanzaba"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Ha lanzado</b>\": pretérito perfecto compuesto. Acción reciente con relevancia presente.",
+      "intro": {
+        "kpop": "Esta semana BTS _____ tres canciones. ¿Qué forma va?",
+        "princesas": "Esta semana la bailarina _____ su récord. ¿Qué forma va?",
+        "brainrot": "Esta semana Tralalero _____ su meme. ¿Qué forma va?",
+        "default": "Conjuga \"lanzar\" en pretérito perfecto compuesto, 3ª persona singular."
+      }
+    },
+    {
+      "id": "vb25",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Qué expresa el modo subjuntivo?",
+      "opts": [
+        "Acciones reales y concretas",
+        "Posibilidad, deseo, duda o hipótesis",
+        "Solo el futuro",
+        "Solo preguntas"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "El <b>subjuntivo</b> expresa posibilidad, deseo, duda: \"Ojalá BTS venga a España.\"",
+      "intro": {
+        "kpop": "\"Ojalá BTS venga a España.\" ¿Qué modo verbal es \"venga\"?",
+        "princesas": "Ojalá la bailarina gane. ¿Qué modo verbal es \"gane\"?",
+        "brainrot": "Ojalá Tralalero exista. ¿Qué modo verbal es \"exista\"?",
+        "default": "¿Qué expresa el modo subjuntivo?"
+      }
+    },
+    {
+      "id": "vb26",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Los verbos impersonales tienen sujeto?",
+      "opts": [
+        "Sí, siempre",
+        "No, no tienen sujeto",
+        "Solo cuando hace frío",
+        "Solo si son transitivos"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "Los <b>verbos impersonales</b> no tienen sujeto: llueve, nieva, hace frío.",
+      "intro": {
+        "kpop": "En Seúl \"llueve\" mucho. ¿El verbo \"llueve\" tiene sujeto?",
+        "default": "¿Los verbos impersonales tienen sujeto?"
+      }
+    },
+    {
+      "id": "vb27",
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige la forma verbal correcta.",
+      "sent": "Ayer _____ mucho. (verbo \"llover\", pasado)",
+      "blanks": [
+        "llueve",
+        "lloverá",
+        "llovió",
+        "lloveré"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "\"<b>Llovió</b>\": pretérito indefinido de llover. \"Ayer\" indica pasado.",
+      "intro": {
+        "kpop": "Ayer en Seúl _____ mucho. ¿Qué forma verbal va?",
+        "default": "¿Qué forma de \"llover\" corresponde a \"ayer\"?"
+      }
+    },
+    {
+      "id": "vb28",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál es el participio de \"escribir\"?",
+      "opts": [
+        "escribiendo",
+        "escribiré",
+        "escrito",
+        "escribía"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "\"<b>Escrito</b>\": participio irregular de escribir.",
+      "intro": {
+        "kpop": "BTS ha escrito muchas canciones. ¿Cuál es el participio de \"escribir\"?",
+        "default": "¿Cuál es el participio de \"escribir\"?"
+      }
+    },
+    {
+      "id": "vb29",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál de estas formas verbales es un gerundio?",
+      "opts": [
+        "cantado",
+        "cantando",
+        "cantará",
+        "canté"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"<b>Cantando</b>\": gerundio de cantar. Gerundios de -AR: -ANDO.",
+      "intro": {
+        "kpop": "BTS está cantando ahora mismo. ¿Cuál es el gerundio?",
+        "default": "¿Cuál de estas formas verbales es un gerundio?"
+      }
+    },
+    {
+      "id": "vb30",
+      "lv": 3,
+      "type": "fill",
+      "q": "Conjuga el verbo.",
+      "sent": "Nosotros _____ en el restaurante los viernes. (verbo \"cenar\", presente)",
+      "blanks": [
+        "cenamos",
+        "cenáis",
+        "cenan",
+        "cenaréis"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Cenamos</b>\": presente de \"cenar\" en 1ª persona plural.",
+      "intro": {
+        "kpop": "Nosotros _____ después del concierto. ¿Cómo se conjuga?",
+        "default": "Conjuga \"cenar\" en 1ª persona plural del presente."
+      }
+    },
+    {
+      "id": "vb31",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Qué tipo de verbo es \"querer\" cuando significa \"amar\"?",
+      "opts": [
+        "Transitivo",
+        "Intransitivo",
+        "Copulativo",
+        "Impersonal"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Querer</b>\" (amar) es transitivo: lleva complemento directo. \"BTS quiere a ARMY.\"",
+      "intro": {
+        "kpop": "\"BTS quiere a ARMY.\" ¿Qué tipo de verbo es \"quiere\"?",
+        "default": "¿Qué tipo de verbo es \"querer\" cuando significa \"amar\"?"
+      }
+    },
+    {
+      "id": "vb32",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige el modo verbal correcto.",
+      "sent": "Para expresar un deseo como \"ojalá venga\" se usa el modo _____ .",
+      "blanks": [
+        "subjuntivo",
+        "indicativo",
+        "imperativo",
+        "infinitivo"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "El <b>subjuntivo</b> expresa deseos: \"ojalá venga\" (no \"ojalá viene\").",
+      "intro": {
+        "kpop": "Para desear que BTS venga a España, ¿qué modo verbal usamos?",
+        "default": "¿Qué modo verbal expresa un deseo con \"ojalá\"?"
+      }
+    },
+    {
+      "id": "vb33",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál es el condicional de \"hablar\" en 1ª persona singular?",
+      "opts": [
+        "hablo",
+        "hablaré",
+        "hablaría",
+        "hablara"
+      ],
+      "ok": 2,
+      "pts": 25,
+      "exp": "\"<b>Hablaría</b>\": condicional simple de hablar. Expresa hipótesis o cortesía.",
+      "intro": {
+        "kpop": "\"Si pudiera, _____ con BTS toda la noche.\" ¿Qué forma verbal va?",
+        "default": "¿Cuál es el condicional de \"hablar\" en 1ª persona singular?"
+      }
+    },
+    {
+      "id": "vb34",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Los verbos expresan...?",
+      "opts": [
+        "Cualidades",
+        "Acciones, estados o procesos",
+        "Nombres",
+        "Relaciones entre palabras"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "Los <b>verbos</b> expresan acciones (correr), estados (estar) o procesos (crecer).",
+      "intro": {
+        "kpop": "¿Qué expresan los verbos?",
+        "default": "¿Los verbos expresan...?"
+      }
+    },
+    {
+      "id": "vb35",
+      "lv": 1,
+      "type": "fill",
+      "q": "Identifica el verbo.",
+      "sent": "En \"María estudia mucho\", el verbo es _____.",
+      "blanks": [
+        "estudia",
+        "María",
+        "mucho",
+        "en"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Estudia</b>\" es el verbo: expresa la acción de estudiar.",
+      "intro": {
+        "kpop": "En \"BTS ensaya mucho\", ¿cuál es el verbo?",
+        "default": "¿Cuál es el verbo en \"María estudia mucho\"?"
+      }
+    },
+    {
+      "id": "vb36",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál de estos verbos está en PRESENTE?",
+      "opts": [
+        "cantó",
+        "cantaba",
+        "canta",
+        "cantará"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "\"<b>Canta</b>\": presente. Acción que ocurre ahora o habitualmente.",
+      "intro": {
+        "kpop": "BTS canta en el escenario ahora mismo. ¿Cuál está en presente?",
+        "default": "¿Cuál de estos verbos está en PRESENTE?"
+      }
+    },
+    {
+      "id": "vb37",
+      "lv": 2,
+      "type": "fill",
+      "q": "Identifica el tiempo verbal.",
+      "sent": "En \"ayer llovió mucho\", \"llovió\" está en tiempo _____.",
+      "blanks": [
+        "pasado (pretérito indefinido)",
+        "presente",
+        "futuro",
+        "condicional"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Llovió</b>\": pretérito indefinido. \"Ayer\" indica que fue en el pasado.",
+      "intro": {
+        "default": "¿En qué tiempo está \"llovió\" en \"ayer llovió mucho\"?"
+      }
+    },
+    {
+      "id": "vb38",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál es el infinitivo del verbo \"tienes\"?",
+      "opts": [
+        "tenido",
+        "tener",
+        "tenía",
+        "tengo"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"<b>Tener</b>\": infinitivo del que se deriva \"tienes\" (2ª persona singular presente).",
+      "intro": {
+        "kpop": "BTS tiene mucho talento. ¿Cuál es el infinitivo de \"tiene\"?",
+        "default": "¿Cuál es el infinitivo de \"tienes\"?"
+      }
+    },
+    {
+      "id": "vb39",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál es el participio de \"cantar\"?",
+      "opts": [
+        "cantando",
+        "cantaré",
+        "cantado",
+        "cante"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Cantado</b>\": participio de cantar. Los de -AR terminan en -ADO.",
+      "intro": {
+        "kpop": "BTS ha cantado en todo el mundo. ¿Cuál es el participio de \"cantar\"?",
+        "default": "¿Cuál es el participio de \"cantar\"?"
+      }
+    },
+    {
+      "id": "vb40",
+      "lv": 3,
+      "type": "fill",
+      "q": "Conjuga el verbo.",
+      "sent": "Ella _____ todos los días. (verbo \"correr\", presente)",
+      "blanks": [
+        "corre",
+        "corres",
+        "corría",
+        "corrió"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Corre</b>\": presente de \"correr\" en 3ª persona singular.",
+      "intro": {
+        "kpop": "La bailarina _____ todos los días. ¿Cómo se conjuga \"correr\"?",
+        "default": "Conjuga \"correr\" en 3ª persona singular del presente."
+      }
+    },
+    {
+      "id": "vb41",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Qué es el \"infinitivo compuesto\"?",
+      "opts": [
+        "haber + gerundio",
+        "haber + participio",
+        "ser + participio",
+        "estar + infinitivo"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "\"<b>Haber + participio</b>\": haber cantado, haber vivido. Expresa una acción anterior a otra en el pasado.",
+      "intro": {
+        "default": "¿Qué es el infinitivo compuesto?"
+      }
+    },
+    {
+      "id": "vb42",
+      "lv": 4,
+      "type": "fill",
+      "q": "Identifica la forma verbal.",
+      "sent": "En \"estoy cantando\", \"cantando\" es el _____.",
+      "blanks": [
+        "gerundio de cantar",
+        "participio de cantar",
+        "infinitivo de cantar",
+        "imperativo de cantar"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Cantando</b>\": gerundio. La perífrasis \"estar + gerundio\" indica acción en progreso.",
+      "intro": {
+        "kpop": "BTS está cantando ahora. ¿Qué forma verbal es \"cantando\"?",
+        "default": "¿Qué forma verbal es \"cantando\" en \"estoy cantando\"?"
+      }
+    },
+    {
+      "id": "vb43",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Qué expresa el modo imperativo?",
+      "opts": [
+        "Posibilidad o deseo",
+        "Órdenes, peticiones o ruegos",
+        "Acciones habituales",
+        "Acciones pasadas"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "El <b>imperativo</b> expresa órdenes o peticiones: \"¡Canta!\", \"¡Por favor, ayúdame!\"",
+      "intro": {
+        "kpop": "\"¡Canta más alto, BTS!\" ¿Qué modo verbal es \"canta\"?",
+        "default": "¿Qué expresa el modo imperativo?"
+      }
+    },
+    {
+      "id": "vb44",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige la forma verbal correcta.",
+      "sent": "Si tuviera tiempo, _____ más. (condicional de \"estudiar\")",
+      "blanks": [
+        "estudié",
+        "estudiaré",
+        "estudiaría",
+        "estudiara"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "\"<b>Estudiaría</b>\": condicional simple. Expresa hipótesis (\"si tuviera... estudiaría\").",
+      "intro": {
+        "kpop": "Si BTS tuviera más tiempo libre, _____ más idiomas. ¿Qué forma va?",
+        "default": "¿Qué forma verbal expresa una hipótesis con \"si\"?"
+      }
+    },
+    {
+      "id": "vb45",
+      "lv": 3,
+      "type": "wordsearch",
+      "q": "Busca estos verbos irregulares en presente:",
+      "words": [
+        "TENGO",
+        "VENGO",
+        "PONGO",
+        "SALGO",
+        "HAGO"
+      ],
+      "pts": 20,
+      "exp": "Todos son formas irregulares en 1ª persona singular del presente: tener, venir, poner, salir, hacer."
+    },
+    {
+      "id": "vb46",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuántas personas gramaticales tiene el español?",
+      "opts": [
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "El español tiene <b>6 personas</b>: yo, tú, él/ella, nosotros, vosotros, ellos/ellas.",
+      "intro": {
+        "default": "¿Cuántas personas gramaticales tiene el español?"
+      }
+    },
+    {
+      "id": "vb47",
+      "lv": 4,
+      "type": "fill",
+      "q": "Conjuga el verbo irregular.",
+      "sent": "Yo _____ la verdad siempre. (verbo \"decir\", presente)",
+      "blanks": [
+        "digo",
+        "dices",
+        "dice",
+        "decimos"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Digo</b>\": presente irregular de \"decir\" en 1ª persona singular.",
+      "intro": {
+        "kpop": "Yo _____ que BTS es el mejor. ¿Cómo se conjuga \"decir\"?",
+        "default": "Conjuga \"decir\" en 1ª persona singular del presente."
+      }
+    },
+    {
+      "id": "vb48",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Qué es una \"perífrasis verbal\"?",
+      "opts": [
+        "Un verbo irregular",
+        "Dos o más verbos que funcionan como uno solo",
+        "Un verbo reflexivo",
+        "Un verbo impersonal"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "Una <b>perífrasis verbal</b> son dos o más verbos que funcionan como una unidad: \"estar cantando\", \"ir a cantar\".",
+      "intro": {
+        "kpop": "\"BTS va a actuar mañana.\" ¿Qué tipo de construcción verbal es \"va a actuar\"?",
+        "default": "¿Qué es una perífrasis verbal?"
+      }
+    },
+    {
+      "id": "vb49",
+      "lv": 5,
+      "type": "fill",
+      "q": "Identifica la perífrasis.",
+      "sent": "En \"voy a cantar mañana\", \"voy a cantar\" es una perífrasis de _____ .",
+      "blanks": [
+        "futuro inmediato (ir a + infinitivo)",
+        "acción en progreso",
+        "obligación",
+        "posibilidad"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Ir a + infinitivo</b>\": perífrasis de futuro inmediato.",
+      "intro": {
+        "kpop": "BTS va a actuar mañana. ¿Qué tipo de perífrasis es \"va a actuar\"?",
+        "default": "¿Qué tipo de perífrasis es \"ir a + infinitivo\"?"
+      }
+    },
+    {
+      "id": "vb50",
+      "lv": 5,
+      "type": "crossword",
+      "clue": "Verbo auxiliar de los tiempos compuestos (5 letras)",
+      "answer": "HABER",
+      "pts": 25,
+      "exp": "\"<b>Haber</b>\" es el verbo auxiliar de los tiempos compuestos: he cantado, había vivido, habrá terminado."
     }
   ]
 }

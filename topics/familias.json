@@ -3,7 +3,7 @@
     "id": "familias",
     "name": "Familias de Palabras",
     "icon": "🌳",
-    "version": "1.0"
+    "version": "2.0"
   },
   "questions": [
     {
@@ -11,34 +11,34 @@
       "lv": 1,
       "type": "mcq",
       "intro": {
-        "kpop": "La canción de BTS tiene muchas palabras de la familia de \"música\". ¿Cuáles pertenecen a la familia de \"mar\"?",
-        "ballet": "El espectáculo es marino. ¿Cuáles de estas palabras pertenecen a la familia de \"mar\"?",
-        "princesas": "Ariel vive en el mar. ¿Cuáles de estas palabras pertenecen a la familia de \"mar\"?",
-        "h2o": "Las sirenas viven en el mar. ¿Cuáles son de la familia de \"mar\"?",
-        "brainrot": "Cappuccino pregunta: ¿cuáles son de la familia de \"mar\"?",
-        "default": "¿Cuáles de estas palabras pertenecen a la familia de \"mar\"?"
+        "kpop": "¿Cuáles son de la familia de \"mar\" en la canción de BTS?",
+        "ballet": "¿Cuáles son de la familia de \"mar\" en el vocabulario de ballet?",
+        "princesas": "¿Cuáles son de la familia de \"mar\" en el cuento de la Sirenita?",
+        "h2o": "¿Cuáles son de la familia de \"mar\" en el océano de Emma?",
+        "brainrot": "¿Cuáles son de la familia de \"mar\" en los memes?",
+        "default": "¿Cuáles son de la familia de \"mar\"?"
       },
-      "q": "¿Cuáles de estas palabras pertenecen a la familia de \"mar\"?",
+      "q": "¿Cuáles son de la familia de \"mar\"?",
       "opts": [
         "marino, marea, submarino",
         "mar, maro, marito",
         "mara, marero, marido",
-        "mari, marcar, marron"
+        "mari, marcar, marrón"
       ],
       "ok": 0,
       "pts": 10,
-      "exp": "\"<b>Marino, marea, submarino</b>\" comparten la raíz MAR-. Son de la misma familia léxica."
+      "exp": "\"<b>Marino, marea, submarino</b>\" comparten la raíz MAR-. Eso las hace familia léxica."
     },
     {
       "id": "fa02",
       "lv": 1,
       "type": "mcq",
       "intro": {
-        "kpop": "BTS usa su voz para cantar. ¿Cuál de estas palabras pertenece a la familia de \"voz\"?",
-        "ballet": "La directora levantó la voz. ¿Cuál de estas palabras es de la familia de \"voz\"?",
-        "princesas": "La Sirenita perdió su voz. ¿Cuál de estas palabras pertenece a la familia de \"voz\"?",
-        "h2o": "La sirena tiene una voz mágica. ¿Cuál de estas es de la familia de \"voz\"?",
-        "brainrot": "Tralalero tiene una voz poderosa. ¿Cuál de estas es de la familia de \"voz\"?",
+        "kpop": "BTS usa su voz para cantar. ¿Cuál de estas palabras es de la familia de \"voz\"?",
+        "ballet": "La bailarina tiene una voz especial. ¿Cuál es de la familia de \"voz\"?",
+        "princesas": "La Sirenita perdió su voz. ¿Cuál es de la familia de \"voz\"?",
+        "h2o": "Emma tiene una voz mágica. ¿Cuál es de la familia de \"voz\"?",
+        "brainrot": "Tralalero tiene una voz poderosa. ¿Cuál es de la familia de \"voz\"?",
         "default": "¿Cuál de estas palabras es de la familia de \"voz\"?"
       },
       "q": "¿Cuál de estas palabras es de la familia de \"voz\"?",
@@ -54,14 +54,14 @@
     },
     {
       "id": "fa03",
-      "lv": 2,
+      "lv": 1,
       "type": "fill",
       "intro": {
-        "kpop": "El amor es el tema de las canciones de BTS. ¿Cuál de estas palabras es de la familia de \"amor\"?",
-        "ballet": "La bailarina baila con amor. ¿Cuál de estas palabras es de la familia de \"amor\"?",
-        "princesas": "Cenicienta siente amor por el príncipe. ¿Cuál es de la familia de \"amor\"?",
+        "kpop": "BTS canta sobre el amor. ¿Cuál de estas es de la familia de \"amor\"?",
+        "ballet": "La bailarina baila con amor. ¿Cuál es de la familia de \"amor\"?",
+        "princesas": "Cenicienta siente amor. ¿Cuál de estas es de la familia de \"amor\"?",
         "h2o": "Emma siente amor por el océano. ¿Cuál es de la familia de \"amor\"?",
-        "brainrot": "Tralalero habla de amor en sus memes. ¿Cuál es de la familia de \"amor\"?",
+        "brainrot": "Tralalero habla de amor. ¿Cuál es de la familia de \"amor\"?",
         "default": "¿Cuál de estas palabras es de la familia de \"amor\"?"
       },
       "q": "¿Cuál de estas palabras es de la familia de \"amor\"?",
@@ -73,12 +73,152 @@
         "amarillo"
       ],
       "ok": 0,
-      "pts": 15,
+      "pts": 10,
       "exp": "\"<b>Enamorado</b>\" comparte la raíz AMOR-. Amargo, amuleto y amarillo tienen raíces distintas."
     },
     {
       "id": "fa04",
-      "lv": 3,
+      "lv": 1,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Qué es una familia de palabras en el vocabulario de BTS?",
+        "ballet": "¿Qué es una familia de palabras en el vocabulario de ballet?",
+        "princesas": "¿Qué es una familia de palabras en el vocabulario del cuento?",
+        "h2o": "¿Qué es una familia de palabras en el vocabulario marino?",
+        "brainrot": "¿Qué es una familia de palabras en el vocabulario de los memes?",
+        "default": "¿Qué es una familia de palabras?"
+      },
+      "q": "¿Qué es una familia de palabras?",
+      "opts": [
+        "Palabras que riman",
+        "Palabras que comparten la misma raíz",
+        "Palabras sinónimas",
+        "Palabras del mismo tamaño"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "Una <b>familia de palabras</b> son todas las palabras que comparten la misma raíz: libro, librería, librero..."
+    },
+    {
+      "id": "fa05",
+      "lv": 1,
+      "type": "fill",
+      "intro": {
+        "kpop": "BTS grabó bajo el sol. ¿Cuál de estas es de la familia de \"sol\"?",
+        "ballet": "Las bailarinas bailaron al sol. ¿Cuál de estas es de la familia de \"sol\"?",
+        "princesas": "Rapunzel vio el sol. ¿Cuál de estas es de la familia de \"sol\"?",
+        "h2o": "Las sirenas se asolean. ¿Cuál de estas es de la familia de \"sol\"?",
+        "brainrot": "Tralalero combate bajo el sol. ¿Cuál de estas es de la familia de \"sol\"?",
+        "default": "¿Cuál de estas palabras es de la familia de \"sol\"?"
+      },
+      "q": "¿Cuál de estas palabras es de la familia de \"sol\"?",
+      "sent": "Una palabra de la familia de \"sol\" es \"_____\".",
+      "blanks": [
+        "soledad",
+        "solar",
+        "soleado",
+        "todas son de la familia"
+      ],
+      "ok": 3,
+      "pts": 10,
+      "exp": "<b>Soledad, solar y soleado</b> comparten la raíz SOL-. Todas son de la familia de \"sol\"."
+    },
+    {
+      "id": "fa06",
+      "lv": 1,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Cuál de estas palabras NO es de la familia de \"tierra\" en las letras de BTS?",
+        "ballet": "¿Cuál de estas palabras NO es de la familia de \"tierra\" en ballet?",
+        "princesas": "¿Cuál de estas palabras NO es de la familia de \"tierra\" en el cuento?",
+        "h2o": "¿Cuál de estas palabras NO es de la familia de \"tierra\" en el mar?",
+        "brainrot": "¿Cuál de estas palabras NO es de la familia de \"tierra\" en los memes?",
+        "default": "¿Cuál de estas palabras NO es de la familia de \"tierra\"?"
+      },
+      "q": "¿Cuál de estas palabras NO es de la familia de \"tierra\"?",
+      "opts": [
+        "terreno",
+        "terrestre",
+        "territorio",
+        "tierra firme"
+      ],
+      "ok": 3,
+      "pts": 10,
+      "exp": "\"<b>Tierra firme</b>\" no es una sola palabra, es una expresión. Terreno, terrestre y territorio comparten la raíz TERR-."
+    },
+    {
+      "id": "fa07",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS tiene muchos libros. ¿Cuáles son de la familia de \"libro\"?",
+        "ballet": "En la academia hay una librería. ¿Cuáles son de la familia de \"libro\"?",
+        "princesas": "En el castillo de Bella hay una biblioteca. ¿Cuáles son de la familia de \"libro\"?",
+        "h2o": "Emma lee libros del mundo humano. ¿Cuáles son de la familia de \"libro\"?",
+        "brainrot": "Tralalero tiene libros de batalla. ¿Cuáles son de la familia de \"libro\"?",
+        "default": "¿Cuáles de estas palabras son de la familia de \"libro\"?"
+      },
+      "q": "¿Cuáles de estas palabras son de la familia de \"libro\"?",
+      "opts": [
+        "librería, librero, libreta",
+        "libro, libra, libertad",
+        "libar, libelo, librar",
+        "liberar, libre, libra"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Librería, librero, libreta</b>\" comparten la raíz LIBR- de \"libro\"."
+    },
+    {
+      "id": "fa08",
+      "lv": 2,
+      "type": "fill",
+      "intro": {
+        "kpop": "BTS rodó bajo el agua. ¿Cuál de estas es de la familia de \"agua\"?",
+        "ballet": "Las bailarinas bailan junto al agua. ¿Cuál de estas es de la familia de \"agua\"?",
+        "princesas": "Cenicienta cruzó el agua. ¿Cuál de estas es de la familia de \"agua\"?",
+        "h2o": "Las sirenas viven en el agua. ¿Cuál de estas es de la familia de \"agua\"?",
+        "brainrot": "Tralalero cruzó el agua. ¿Cuál de estas es de la familia de \"agua\"?",
+        "default": "¿Cuál de estas palabras es de la familia de \"agua\"?"
+      },
+      "q": "¿Cuál de estas palabras es de la familia de \"agua\"?",
+      "sent": "Una palabra de la familia de \"agua\" es \"_____\".",
+      "blanks": [
+        "acuático",
+        "aguado",
+        "aguacero",
+        "todas son de la familia"
+      ],
+      "ok": 3,
+      "pts": 15,
+      "exp": "\"<b>Acuático, aguado y aguacero</b>\" comparten la raíz AQU-/AGU- de \"agua\"."
+    },
+    {
+      "id": "fa09",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS regaló flores. ¿Cuál de estas es de la familia de \"flor\"?",
+        "ballet": "El escenario de ballet tenía flores. ¿Cuál es de la familia de \"flor\"?",
+        "princesas": "En el jardín de la princesa hay flores. ¿Cuál es de la familia de \"flor\"?",
+        "h2o": "Las sirenas vieron flores del mar. ¿Cuál es de la familia de \"flor\"?",
+        "brainrot": "Bombardiro pisó flores. ¿Cuál es de la familia de \"flor\"?",
+        "default": "¿Cuál de estas palabras es de la familia de \"flor\"?"
+      },
+      "q": "¿Cuál de estas palabras es de la familia de \"flor\"?",
+      "opts": [
+        "Florida",
+        "florecer",
+        "fluir",
+        "flan"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"<b>Florecer</b>\" comparte la raíz FLOR-. Florida (puede ser topónimo), fluir y flan tienen otras raíces."
+    },
+    {
+      "id": "fa10",
+      "lv": 2,
       "type": "wordsearch",
       "q": "Busca palabras de la familia de \"libro\":",
       "words": [
@@ -88,21 +228,806 @@
         "LIBRO",
         "LIBRILLO"
       ],
-      "pts": 20,
+      "pts": 15,
       "exp": "Todas comparten la raíz LIBR- de \"libro\"."
     },
     {
-      "id": "fa05",
+      "id": "fa11",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS tiene que ver con la música. ¿Cuál es la raíz de \"musical, musicar, músico\"?",
+        "ballet": "En ballet, ¿cuál es la raíz de \"musical, musicar, músico\"?",
+        "princesas": "En el cuento, ¿cuál es la raíz de \"musical, musicar, músico\"?",
+        "h2o": "En el mar, ¿cuál es la raíz de \"musical, musicar, músico\"?",
+        "brainrot": "En los memes, ¿cuál es la raíz de \"musical, musicar, músico\"?",
+        "default": "¿Cuál es la raíz de las palabras \"musical, musicar, músico\"?"
+      },
+      "q": "¿Cuál es la raíz de las palabras \"musical, musicar, músico\"?",
+      "opts": [
+        "mus-",
+        "music-",
+        "musi-",
+        "musica-"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "La raíz de estas palabras es <b>MUSIC-</b>. De ella se derivan: musical, músico, musicar, musicología..."
+    },
+    {
+      "id": "fa12",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS sale a correr. ¿Cuáles son de la familia de \"correr\"?",
+        "ballet": "Las bailarinas corren al escenario. ¿Cuáles son de la familia de \"correr\"?",
+        "princesas": "El principe corrió al castillo. ¿Cuáles son de la familia de \"correr\"?",
+        "h2o": "Emma corrió hacia el lago. ¿Cuáles son de la familia de \"correr\"?",
+        "brainrot": "Tralalero corrió a la batalla. ¿Cuáles son de la familia de \"correr\"?",
+        "default": "¿Cuáles son de la familia de \"correr\"?"
+      },
+      "q": "¿Cuáles son de la familia de \"correr\"?",
+      "opts": [
+        "corredor, recorrido, carrera",
+        "corro, cora, corra",
+        "coser, cosido, costura",
+        "cursar, curso, cursivo"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Corredor, recorrido, carrera</b>\" comparten la raíz CORR-/CARR-."
+    },
+    {
+      "id": "fa13",
+      "lv": 3,
+      "type": "fill",
+      "intro": {
+        "kpop": "BTS vive en la ciudad. ¿Cuál de estas es de la familia de \"ciudad\"?",
+        "ballet": "La academia está en la ciudad. ¿Cuál de estas es de la familia de \"ciudad\"?",
+        "princesas": "La princesa gobierna la ciudad. ¿Cuál de estas es de la familia de \"ciudad\"?",
+        "h2o": "Emma visita la ciudad. ¿Cuál de estas es de la familia de \"ciudad\"?",
+        "brainrot": "Tralalero invade la ciudad. ¿Cuál de estas es de la familia de \"ciudad\"?",
+        "default": "¿Cuál de estas palabras es de la familia de \"ciudad\"?"
+      },
+      "q": "¿Cuál de estas palabras es de la familia de \"ciudad\"?",
+      "sent": "Una palabra de la familia de \"ciudad\" es \"_____\".",
+      "blanks": [
+        "ciudadano",
+        "ciudadela",
+        "ciudadanía",
+        "todas son de la familia"
+      ],
+      "ok": 3,
+      "pts": 20,
+      "exp": "\"<b>Ciudadano, ciudadela y ciudadanía</b>\" comparten la raíz CIUDAD-."
+    },
+    {
+      "id": "fa14",
       "lv": 4,
       "type": "crossword",
       "intro": {
-        "kpop": "Adjetivo de la familia de \"tierra\" (9 letras): TER_____RE.",
         "default": "Rellena el crucigrama."
       },
       "clue": "Adjetivo de la familia de \"tierra\" que significa \"de la Tierra\" (9 letras)",
       "answer": "TERRESTRE",
+      "pts": 25,
+      "exp": "\"<b>Terrestre</b>\" pertenece a la familia de \"tierra\". Raíz: TERR-. Otros: terreno, territorio, terraza."
+    },
+    {
+      "id": "fa15",
+      "lv": 4,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS tiene que ver con la música. ¿Cuál es de la familia de \"música\"?",
+        "ballet": "En el ballet, ¿cuál de estas es de la familia de \"música\"?",
+        "princesas": "En el cuento, ¿cuál de estas es de la familia de \"música\"?",
+        "h2o": "En el mar, ¿cuál de estas es de la familia de \"música\"?",
+        "brainrot": "En los memes, ¿cuál de estas es de la familia de \"música\"?",
+        "default": "¿Cuál de estas palabras es de la familia de \"música\"?"
+      },
+      "q": "¿Cuál de estas palabras es de la familia de \"música\"?",
+      "opts": [
+        "músculo",
+        "musicólogo",
+        "musgo",
+        "musa"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "\"<b>Musicólogo</b>\" es el que estudia la música. Comparte la raíz MUSIC- con \"música\"."
+    },
+    {
+      "id": "fa16",
+      "lv": 4,
+      "type": "wordsearch",
+      "q": "Busca palabras de la familia de \"cantar\":",
+      "words": [
+        "CANTO",
+        "CANCION",
+        "CANTANTE",
+        "CANTATA",
+        "CANTAR"
+      ],
+      "pts": 25,
+      "exp": "Todas comparten la raíz CANT-: cantar, canto, canción, cantante, cantata."
+    },
+    {
+      "id": "fa17",
+      "lv": 5,
+      "type": "fill",
+      "intro": {
+        "kpop": "BTS brilla como la luz. ¿Cuál de estas es de la familia de \"luz\"?",
+        "ballet": "Las bailarinas brillan bajo la luz. ¿Cuál de estas es de la familia de \"luz\"?",
+        "princesas": "La princesa brilla como la luz. ¿Cuál de estas es de la familia de \"luz\"?",
+        "h2o": "Emma brilla como la luz de Mako. ¿Cuál de estas es de la familia de \"luz\"?",
+        "brainrot": "Tralalero brilla con la luz de la victoria. ¿Cuál de estas es de la familia de \"luz\"?",
+        "default": "¿Cuál de estas palabras es de la familia de \"luz\"?"
+      },
+      "q": "¿Cuál de estas palabras es de la familia de \"luz\"?",
+      "sent": "Una palabra de la familia de \"luz\" es \"_____\".",
+      "blanks": [
+        "luminoso",
+        "luna",
+        "lustro",
+        "lustre"
+      ],
+      "ok": 0,
       "pts": 30,
-      "exp": "\"<b>Terrestre</b>\" pertenece a la familia de \"tierra\". Raíz: TERR-. Otros: terreno, territorio."
+      "exp": "\"<b>Luminoso</b>\" comparte la raíz LUM-/LUZ de \"luz\". Luna, lustro y lustre tienen otras raíces."
+    },
+    {
+      "id": "fa18",
+      "lv": 5,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS escribe letras de canciones. ¿Cuáles son de la familia de \"escribir\"?",
+        "ballet": "Las bailarinas escriben sus memorias. ¿Cuáles son de la familia de \"escribir\"?",
+        "princesas": "La princesa escribe un diario. ¿Cuáles son de la familia de \"escribir\"?",
+        "h2o": "Emma escribe en su diario. ¿Cuáles son de la familia de \"escribir\"?",
+        "brainrot": "Tralalero escribe las reglas de batalla. ¿Cuáles son de la familia de \"escribir\"?",
+        "default": "¿Cuáles son de la familia de \"escribir\"?"
+      },
+      "q": "¿Cuáles son de la familia de \"escribir\"?",
+      "opts": [
+        "escritor, escritura, inscripción",
+        "escrito, escritar, escriptura",
+        "escriv, escribido, escritario",
+        "escrito, escribible, escrición"
+      ],
+      "ok": 0,
+      "pts": 30,
+      "exp": "\"<b>Escritor, escritura, inscripción</b>\" comparten la raíz ESCR-/SCRIPT-."
+    },
+    {
+      "id": "fa19",
+      "lv": 5,
+      "type": "crossword",
+      "intro": {
+        "default": "Rellena el crucigrama."
+      },
+      "clue": "Sustantivo de la familia de \"hablar\" (4 letras, lo que hacemos cuando hablamos)",
+      "answer": "HABLA",
+      "pts": 30,
+      "exp": "\"<b>Habla</b>\" es de la familia de \"hablar\". Raíz: HABL-. Otros: hablante, hablador, habladuría."
+    },
+    {
+      "id": "fa20",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras es de la familia de \"bello\"?",
+      "opts": [
+        "belleza",
+        "embellecer",
+        "bellamente",
+        "todas son de la familia"
+      ],
+      "ok": 3,
+      "pts": 25,
+      "exp": "\"<b>Belleza, embellecer, bellamente</b>\" son todas de la familia de \"bello\". Raíz: BELL-.",
+      "intro": {
+        "kpop": "BTS es bello. ¿Cuál de estas es de la familia de \"bello\"?",
+        "ballet": "La danza es bella. ¿Cuál de estas es de la familia de \"bello\"?",
+        "princesas": "Bella es hermosa. ¿Cuál de estas es de la familia de \"bello\"?",
+        "default": "¿Cuál de estas es de la familia de \"bello\"?"
+      }
+    },
+    {
+      "id": "fa21",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige la palabra de la familia.",
+      "sent": "Una palabra de la familia de \"grande\" es \"_____\".",
+      "blanks": [
+        "grandeza",
+        "engrandecer",
+        "grandioso",
+        "todas son de la familia de grande"
+      ],
+      "ok": 3,
+      "pts": 20,
+      "exp": "\"<b>Grandeza, engrandecer, grandioso</b>\" son todas de la familia de \"grande\". Raíz: GRAND-.",
+      "intro": {
+        "kpop": "BTS es grande en el mundo de la música. ¿Cuál es de la familia de \"grande\"?",
+        "default": "¿Cuál de estas es de la familia de \"grande\"?"
+      }
+    },
+    {
+      "id": "fa22",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras es de la familia de \"pan\"?",
+      "opts": [
+        "panadería",
+        "pandilla",
+        "pantalón",
+        "pantalla"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Panadería</b>\" es de la familia de \"pan\": donde se hace o vende pan.",
+      "intro": {
+        "kpop": "¿Cuál de estas es de la familia de \"pan\"?",
+        "brainrot": "Cappuccino Assassino va a la panadería. ¿Cuál es de la familia de \"pan\"?",
+        "default": "¿Cuál de estas es de la familia de \"pan\"?"
+      }
+    },
+    {
+      "id": "fa23",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras es de la familia de \"calor\"?",
+      "opts": [
+        "calentar",
+        "calado",
+        "caldo",
+        "calcetín"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Calentar</b>\" es de la familia de \"calor\": hacer que algo tenga más calor. Raíz: CAL-.",
+      "intro": {
+        "kpop": "En el ensayo de BTS hace mucho calor. ¿Cuál es de la familia de \"calor\"?",
+        "default": "¿Cuál de estas es de la familia de \"calor\"?"
+      }
+    },
+    {
+      "id": "fa24",
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige la palabra de la familia.",
+      "sent": "Una palabra de la familia de \"limpio\" es \"_____\".",
+      "blanks": [
+        "limpiar",
+        "limpieza",
+        "limpísimo",
+        "todas son de la familia de limpio"
+      ],
+      "ok": 3,
+      "pts": 10,
+      "exp": "\"<b>Limpiar, limpieza, limpísimo</b>\" son todas de la familia de \"limpio\". Raíz: LIMPI-.",
+      "intro": {
+        "kpop": "El camerino de BTS está limpio. ¿Cuál es de la familia de \"limpio\"?",
+        "default": "¿Cuál de estas es de la familia de \"limpio\"?"
+      }
+    },
+    {
+      "id": "fa25",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras NO es de la familia de \"jugar\"?",
+      "opts": [
+        "jugador",
+        "jugada",
+        "juguete",
+        "juicio"
+      ],
+      "ok": 3,
+      "pts": 15,
+      "exp": "\"<b>Juicio</b>\" no viene de \"jugar\": tiene la raíz JUIC- (del latín \"judicium\"). Las demás sí: jugador, jugada, juguete.",
+      "intro": {
+        "kpop": "¿Cuál de estas NO es de la familia de \"jugar\"?",
+        "default": "¿Cuál de estas NO es de la familia de \"jugar\"?"
+      }
+    },
+    {
+      "id": "fa26",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál de estas es de la familia de \"cantar\"?",
+      "opts": [
+        "cantante",
+        "canción",
+        "cantata",
+        "todas son de la familia"
+      ],
+      "ok": 3,
+      "pts": 15,
+      "exp": "\"<b>Cantante, canción, cantata</b>\" son todas de la familia de \"cantar\". Raíz: CANT-.",
+      "intro": {
+        "kpop": "BTS canta en sus canciones. ¿Cuál es de la familia de \"cantar\"?",
+        "ballet": "La cantante del espectáculo de ballet. ¿Cuál es de la familia de \"cantar\"?",
+        "default": "¿Cuál de estas es de la familia de \"cantar\"?"
+      }
+    },
+    {
+      "id": "fa27",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige la palabra de la familia.",
+      "sent": "Una palabra de la familia de \"feliz\" es \"_____\".",
+      "blanks": [
+        "felicidad",
+        "felizmente",
+        "felicitar",
+        "todas son de la familia de feliz"
+      ],
+      "ok": 3,
+      "pts": 20,
+      "exp": "\"<b>Felicidad, felizmente, felicitar</b>\" son todas de la familia de \"feliz\". Raíz: FELIC-/FELIZ-.",
+      "intro": {
+        "kpop": "BTS hace feliz a ARMY. ¿Cuál es de la familia de \"feliz\"?",
+        "default": "¿Cuál de estas es de la familia de \"feliz\"?"
+      }
+    },
+    {
+      "id": "fa28",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál de estas NO es de la familia de \"nacer\"?",
+      "opts": [
+        "nacimiento",
+        "nación",
+        "nativo",
+        "nace"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "\"<b>Nación</b>\" viene de \"nacio\" (relacionado con nacer), pero las demás están más claramente relacionadas. OJO: en realidad \"nación\" sí es de la familia del latín \"nascor\" (nacer). ¡Sorpresa!",
+      "intro": {
+        "kpop": "¿Cuál de estas NO es de la familia de \"nacer\"?",
+        "default": "¿Cuál de estas NO es de la familia de \"nacer\"?"
+      }
+    },
+    {
+      "id": "fa29",
+      "lv": 4,
+      "type": "wordsearch",
+      "q": "Busca palabras de la familia de \"agua\":",
+      "words": [
+        "AGUACERO",
+        "AGUADO",
+        "AGUAMAR",
+        "AGUANTAR",
+        "AGUACATE"
+      ],
+      "pts": 20,
+      "exp": "¡Ojo! \"Aguantar\" y \"aguacate\" tienen \"agua\" pero no son de la misma familia léxica. ¡Es un reto!"
+    },
+    {
+      "id": "fa30",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras es de la familia de \"largo\"?",
+      "opts": [
+        "largometraje",
+        "alargar",
+        "largura",
+        "todas son de la familia"
+      ],
+      "ok": 3,
+      "pts": 25,
+      "exp": "\"<b>Largometraje, alargar, largura</b>\" son todas de la familia de \"largo\". Raíz: LARG-.",
+      "intro": {
+        "kpop": "BTS grabó un largometraje. ¿Cuál es de la familia de \"largo\"?",
+        "default": "¿Cuál de estas es de la familia de \"largo\"?"
+      }
+    },
+    {
+      "id": "fa31",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige la palabra de la familia.",
+      "sent": "Una palabra de la familia de \"ciudad\" es \"_____\".",
+      "blanks": [
+        "ciudadano",
+        "ciudadela",
+        "ciudadanía",
+        "todas son de la familia de ciudad"
+      ],
+      "ok": 3,
+      "pts": 20,
+      "exp": "\"<b>Ciudadano, ciudadela, ciudadanía</b>\" son todas de la familia de \"ciudad\".",
+      "intro": {
+        "kpop": "BTS es ciudadano de Corea del Sur. ¿Cuál es de la familia de \"ciudad\"?",
+        "default": "¿Cuál de estas es de la familia de \"ciudad\"?"
+      }
+    },
+    {
+      "id": "fa32",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras es de la familia de \"negro\"?",
+      "opts": [
+        "ennegrecer",
+        "negrura",
+        "negruzco",
+        "todas son de la familia"
+      ],
+      "ok": 3,
+      "pts": 25,
+      "exp": "\"<b>Ennegrecer, negrura, negruzco</b>\" son todas de la familia de \"negro\". Raíz: NEGR-.",
+      "intro": {
+        "kpop": "BTS viste de negro. ¿Cuál es de la familia de \"negro\"?",
+        "default": "¿Cuál de estas es de la familia de \"negro\"?"
+      }
+    },
+    {
+      "id": "fa33",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras pertenece a la familia de \"pan\"?",
+      "opts": [
+        "panadería",
+        "pandilla",
+        "pantalón",
+        "pantalla"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Panadería</b>\": lugar donde se hace o vende pan. Raíz: PAN-.",
+      "intro": {
+        "kpop": "¿Cuál de estas es de la familia de \"pan\"?",
+        "princesas": "¿Cuál de estas es de la familia de \"pan\"?",
+        "brainrot": "Cappuccino Assassino va a la panadería. ¿Cuál es de la familia de \"pan\"?",
+        "default": "¿Cuál de estas es de la familia de \"pan\"?"
+      }
+    },
+    {
+      "id": "fa34",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál de estas es de la familia de \"calor\"?",
+      "opts": [
+        "calentar",
+        "calado",
+        "caldo",
+        "calcetín"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Calentar</b>\": hacer que algo tenga más calor. Raíz: CALOR-/CALENT-.",
+      "intro": {
+        "kpop": "En el ensayo de BTS hace calor. ¿Cuál es de la familia de \"calor\"?",
+        "princesas": "En el teatro hace calor. ¿Cuál es de la familia de \"calor\"?",
+        "brainrot": "¿Cuál de estas es de la familia de \"calor\"?",
+        "default": "¿Cuál de estas es de la familia de \"calor\"?"
+      }
+    },
+    {
+      "id": "fa35",
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige la palabra de la familia.",
+      "sent": "Una palabra de la familia de \"limpio\" es \"_____\".",
+      "blanks": [
+        "limpiar",
+        "limón",
+        "limonada",
+        "lima"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Limpiar</b>\": quitar la suciedad. Raíz: LIMPI-.",
+      "intro": {
+        "kpop": "El camerino de BTS está limpio. ¿Cuál es de la familia de \"limpio\"?",
+        "princesas": "¿Cuál de estas es de la familia de \"limpio\"?",
+        "brainrot": "¿Cuál de estas es de la familia de \"limpio\"?",
+        "default": "¿Cuál de estas es de la familia de \"limpio\"?"
+      }
+    },
+    {
+      "id": "fa36",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál de estas NO es de la familia de \"jugar\"?",
+      "opts": [
+        "jugador",
+        "jugada",
+        "juguete",
+        "juicio"
+      ],
+      "ok": 3,
+      "pts": 15,
+      "exp": "\"<b>Juicio</b>\" no viene de \"jugar\": su raíz es JUIC- (del latín \"judicium\").",
+      "intro": {
+        "kpop": "¿Cuál de estas NO es de la familia de \"jugar\"?",
+        "princesas": "¿Cuál de estas NO es de la familia de \"jugar\"?",
+        "brainrot": "¿Cuál de estas NO es de la familia de \"jugar\"?",
+        "default": "¿Cuál de estas NO es de la familia de \"jugar\"?"
+      }
+    },
+    {
+      "id": "fa37",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál de estas es de la familia de \"cantar\"?",
+      "opts": [
+        "cantante",
+        "canción",
+        "cantata",
+        "todas son de la familia"
+      ],
+      "ok": 3,
+      "pts": 15,
+      "exp": "\"<b>Cantante, canción, cantata</b>\" son todas de la familia de \"cantar\". Raíz: CANT-.",
+      "intro": {
+        "kpop": "BTS canta en sus canciones. ¿Cuál es de la familia de \"cantar\"?",
+        "princesas": "La cantante del ballet. ¿Cuál es de la familia de \"cantar\"?",
+        "brainrot": "Tralalero canta. ¿Cuál es de la familia de \"cantar\"?",
+        "default": "¿Cuál de estas es de la familia de \"cantar\"?"
+      }
+    },
+    {
+      "id": "fa38",
+      "lv": 3,
+      "type": "fill",
+      "q": "Elige la palabra de la familia.",
+      "sent": "Una palabra de la familia de \"feliz\" es \"_____\".",
+      "blanks": [
+        "felicidad",
+        "felizmente",
+        "felicitar",
+        "todas son de la familia"
+      ],
+      "ok": 3,
+      "pts": 15,
+      "exp": "\"<b>Felicidad, felizmente, felicitar</b>\" son todas de la familia de \"feliz\". Raíz: FELIC-.",
+      "intro": {
+        "kpop": "BTS hace feliz a ARMY. ¿Cuál es de la familia de \"feliz\"?",
+        "princesas": "La bailarina siente felicidad. ¿Cuál es de la familia de \"feliz\"?",
+        "brainrot": "Tralalero es muy feliz. ¿Cuál es de la familia de \"feliz\"?",
+        "default": "¿Cuál de estas es de la familia de \"feliz\"?"
+      }
+    },
+    {
+      "id": "fa39",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál de estas es de la familia de \"escribir\"?",
+      "opts": [
+        "escritura",
+        "escritorio",
+        "escritor",
+        "todas son de la familia"
+      ],
+      "ok": 3,
+      "pts": 20,
+      "exp": "\"<b>Escritura, escritorio, escritor</b>\" son todas de la familia de \"escribir\".",
+      "intro": {
+        "kpop": "¿Cuál de estas es de la familia de \"escribir\"?",
+        "princesas": "¿Cuál de estas es de la familia de \"escribir\"?",
+        "brainrot": "¿Cuál de estas es de la familia de \"escribir\"?",
+        "default": "¿Cuál de estas es de la familia de \"escribir\"?"
+      }
+    },
+    {
+      "id": "fa40",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige la palabra de la familia.",
+      "sent": "Una palabra de la familia de \"comer\" es \"_____\".",
+      "blanks": [
+        "comida",
+        "comedor",
+        "comilón",
+        "todas son de la familia"
+      ],
+      "ok": 3,
+      "pts": 15,
+      "exp": "\"<b>Comida, comedor, comilón</b>\" son todas de la familia de \"comer\". Raíz: COM-.",
+      "intro": {
+        "kpop": "BTS come en el comedor. ¿Cuál es de la familia de \"comer\"?",
+        "princesas": "Cappuccino Assassino come mucho. ¿Cuál es de la familia de \"comer\"?",
+        "brainrot": "¿Cuál de estas es de la familia de \"comer\"?",
+        "default": "¿Cuál de estas es de la familia de \"comer\"?"
+      }
+    },
+    {
+      "id": "fa41",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál de estas NO es de la familia de \"tierra\"?",
+      "opts": [
+        "terreno",
+        "territorio",
+        "enterrar",
+        "terco"
+      ],
+      "ok": 3,
+      "pts": 20,
+      "exp": "\"<b>Terco</b>\" no viene de \"tierra\": significa obstinado, raíz distinta.",
+      "intro": {
+        "kpop": "¿Cuál de estas NO es de la familia de \"tierra\"?",
+        "princesas": "¿Cuál de estas NO es de la familia de \"tierra\"?",
+        "brainrot": "¿Cuál de estas NO es de la familia de \"tierra\"?",
+        "default": "¿Cuál de estas NO es de la familia de \"tierra\"?"
+      }
+    },
+    {
+      "id": "fa42",
+      "lv": 4,
+      "type": "crossword",
+      "clue": "Adjetivo de la familia de \"tierra\" que significa \"de la Tierra\" (9 letras)",
+      "answer": "TERRESTRE",
+      "pts": 25,
+      "exp": "\"<b>Terrestre</b>\": de la familia de \"tierra\". Raíz: TERR-.",
+      "intro": {
+        "default": "Adjetivo de la familia de \"tierra\" que significa \"de la Tierra\" (9 letras)"
+      }
+    },
+    {
+      "id": "fa43",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estas es de la familia de \"bello\"?",
+      "opts": [
+        "belleza",
+        "embellecer",
+        "bellamente",
+        "todas son de la familia"
+      ],
+      "ok": 3,
+      "pts": 25,
+      "exp": "\"<b>Belleza, embellecer, bellamente</b>\" son todas de la familia de \"bello\". Raíz: BELL-.",
+      "intro": {
+        "kpop": "BTS es bello. ¿Cuál de estas es de la familia de \"bello\"?",
+        "princesas": "El ballet es bello. ¿Cuál es de la familia de \"bello\"?",
+        "brainrot": "La princesa es bella. ¿Cuál es de la familia de \"bello\"?",
+        "default": "¿Cuál de estas es de la familia de \"bello\"?"
+      }
+    },
+    {
+      "id": "fa44",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige la palabra de la familia.",
+      "sent": "Una palabra de la familia de \"grande\" es \"_____\".",
+      "blanks": [
+        "grandeza",
+        "engrandecer",
+        "grandioso",
+        "todas son de la familia"
+      ],
+      "ok": 3,
+      "pts": 20,
+      "exp": "\"<b>Grandeza, engrandecer, grandioso</b>\" son todas de la familia de \"grande\". Raíz: GRAND-.",
+      "intro": {
+        "kpop": "BTS es grande en el mundo de la música. ¿Cuál es de la familia de \"grande\"?",
+        "princesas": "El teatro es grande. ¿Cuál es de la familia de \"grande\"?",
+        "brainrot": "¿Cuál de estas es de la familia de \"grande\"?",
+        "default": "¿Cuál de estas es de la familia de \"grande\"?"
+      }
+    },
+    {
+      "id": "fa45",
+      "lv": 4,
+      "type": "wordsearch",
+      "q": "Busca palabras de la familia de \"libro\":",
+      "words": [
+        "LIBRETA",
+        "LIBRERIA",
+        "LIBRERO",
+        "LIBRILLO",
+        "LIBRAZO"
+      ],
+      "pts": 20,
+      "exp": "Todas comparten la raíz LIBR- de \"libro\"."
+    },
+    {
+      "id": "fa46",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras es de la familia de \"luz\"?",
+      "opts": [
+        "lucir",
+        "linterna",
+        "lucía (nombre)",
+        "lucir y lucía"
+      ],
+      "ok": 3,
+      "pts": 10,
+      "exp": "\"<b>Lucir</b>\" y \"<b>Lucía</b>\" (del latín lux/lucis) son de la familia de \"luz\".",
+      "intro": {
+        "kpop": "En el espectáculo de luces de BTS, ¿cuál es de la familia de \"luz\"?",
+        "princesas": "La iluminación del ballet. ¿Cuál es de la familia de \"luz\"?",
+        "brainrot": "¿Cuál de estas es de la familia de \"luz\"?",
+        "default": "¿Cuál de estas es de la familia de \"luz\"?"
+      }
+    },
+    {
+      "id": "fa47",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál de estas es de la familia de \"correr\"?",
+      "opts": [
+        "corredor",
+        "pelota",
+        "pista",
+        "velocidad"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Corredor</b>\": el que corre. Raíz: CORR-.",
+      "intro": {
+        "kpop": "BTS entrena en el corredor. ¿Cuál es de la familia de \"correr\"?",
+        "princesas": "La bailarina corre. ¿Cuál es de la familia de \"correr\"?",
+        "brainrot": "Tralalero corre. ¿Cuál es de la familia de \"correr\"?",
+        "default": "¿Cuál de estas es de la familia de \"correr\"?"
+      }
+    },
+    {
+      "id": "fa48",
+      "lv": 3,
+      "type": "fill",
+      "q": "Elige la palabra de la familia.",
+      "sent": "Una palabra de la familia de \"flor\" es \"_____\".",
+      "blanks": [
+        "florecer",
+        "florista",
+        "florero",
+        "todas son de la familia de \"flor\""
+      ],
+      "ok": 3,
+      "pts": 15,
+      "exp": "\"<b>Florecer, florista, florero</b>\" son todas de la familia de \"flor\". Raíz: FLOR-.",
+      "intro": {
+        "kpop": "Las flores de BTS. ¿Cuál es de la familia de \"flor\"?",
+        "princesas": "Las flores del teatro de ballet. ¿Cuál es de la familia de \"flor\"?",
+        "brainrot": "Las flores del castillo. ¿Cuál es de la familia de \"flor\"?",
+        "default": "¿Cuál de estas es de la familia de \"flor\"?"
+      }
+    },
+    {
+      "id": "fa49",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras es de la familia de \"negro\"?",
+      "opts": [
+        "ennegrecer",
+        "negrura",
+        "negruzco",
+        "todas son de la familia"
+      ],
+      "ok": 3,
+      "pts": 25,
+      "exp": "\"<b>Ennegrecer, negrura, negruzco</b>\" son todas de la familia de \"negro\". Raíz: NEGR-.",
+      "intro": {
+        "kpop": "BTS viste de negro. ¿Cuál es de la familia de \"negro\"?",
+        "princesas": "El traje negro del bailarín. ¿Cuál es de la familia de \"negro\"?",
+        "brainrot": "¿Cuál de estas es de la familia de \"negro\"?",
+        "default": "¿Cuál de estas es de la familia de \"negro\"?"
+      }
+    },
+    {
+      "id": "fa50",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estas NO es de la familia de \"sol\"?",
+      "opts": [
+        "solar",
+        "soledad",
+        "girasol",
+        "asoleado"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "\"<b>Soledad</b>\" no viene de \"sol\" (el astro): viene del latín \"solus\" (solo). Las otras sí.",
+      "intro": {
+        "kpop": "¿Cuál de estas NO es de la familia de \"sol\" (el astro)?",
+        "princesas": "Tralalero pregunta: ¿cuál NO es de la familia de \"sol\"?",
+        "brainrot": "¿Cuál de estas NO es de la familia de \"sol\"?",
+        "default": "¿Cuál de estas NO es de la familia de \"sol\"?"
+      }
     }
   ]
 }

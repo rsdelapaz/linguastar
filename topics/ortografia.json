@@ -3,84 +3,35 @@
     "id": "ortografia",
     "name": "Ortografía Básica",
     "icon": "✏️",
-    "version": "1.0"
+    "version": "1.1"
   },
   "questions": [
     {
       "id": "or01",
       "lv": 1,
       "type": "mcq",
-      "intro": {
-        "kpop": "BTS necesita tu ayuda para escribir correctamente:",
-        "ballet": "La maestra de ballet pone a prueba tu ortografía:",
-        "princesas": "Cenicienta encontró esta nota con un error:",
-        "h2o": "Emma encontró un mensaje en una botella:",
-        "adivinanzas": "El duende del bosque te reta: ¿sabes escribirlo?",
-        "chistes": "El payaso escribió mal su chiste. ¿Cuál está bien?",
-        "brainrot": "Tralalero Tralala necesita escribir correctamente:",
-        "default": "¿Cuál de estas palabras está bien escrita?"
-      },
-      "q": {
-        "kpop": "¿Cuál de estas palabras del álbum está bien escrita?",
-        "ballet": "¿Cuál de estas palabras del programa está bien escrita?",
-        "princesas": "¿Cuál está bien escrita en la nota del príncipe?",
-        "default": "¿Cuál de estas palabras está bien escrita?"
-      },
-      "opts": {
-        "kpop": [
-          "havlar",
-          "hablar",
-          "ablar",
-          "havar"
-        ],
-        "ballet": [
-          "havlar",
-          "hablar",
-          "ablar",
-          "havar"
-        ],
-        "princesas": [
-          "havlar",
-          "hablar",
-          "ablar",
-          "havar"
-        ],
-        "h2o": [
-          "havlar",
-          "hablar",
-          "ablar",
-          "havar"
-        ],
-        "brainrot": [
-          "havlar",
-          "hablar",
-          "ablar",
-          "havar"
-        ],
-        "default": [
-          "havlar",
-          "hablar",
-          "ablar",
-          "havar"
-        ]
-      },
+      "q": "¿Cuál de estas palabras está bien escrita?",
+      "opts": [
+        "havlar",
+        "hablar",
+        "ablar",
+        "havar"
+      ],
       "ok": 1,
       "pts": 10,
-      "exp": "<b>Hablar</b> lleva H inicial y B antes de consonante. \"Bl\" siempre va con B."
+      "exp": "<b>Hablar</b>: H inicial + B antes de consonante.",
+      "intro": {
+        "kpop": "BTS ensaya en el estudio. ¿Cuál está bien escrita?",
+        "ballet": "La bailarina busca el verbo correcto en su diario. ¿Cuál está bien escrita?",
+        "princesas": "Cenicienta encontró una nota con un error. ¿Cuál está bien escrita?",
+        "brainrot": "Tralalero necesita escribir el verbo. ¿Cuál está bien?",
+        "default": "¿Cuál de estas palabras está bien escrita?"
+      }
     },
     {
       "id": "or02",
       "lv": 1,
       "type": "mcq",
-      "intro": {
-        "kpop": "Después del ensayo los chicos quieren _____ algo frío. ¿Cómo se escribe?",
-        "ballet": "Las bailarinas suelen _____ agua tras la clase. ¿Cómo se escribe?",
-        "princesas": "La Bella Durmiente despertó y quiso _____. ¿Cómo se escribe ese verbo?",
-        "h2o": "Las sirenas quieren _____ agua de coco. ¿Cómo se escribe?",
-        "adivinanzas": "Soy agua que te da vida, sin mí no puedes _____. ¿Cómo se escribe?",
-        "brainrot": "Bombardiro Crocodilo quiere _____. ¿Cómo se escribe?",
-        "default": "¿Cuál de estas palabras está bien escrita?"
-      },
       "q": "¿Cuál de estas palabras está bien escrita?",
       "opts": [
         "vever",
@@ -90,21 +41,20 @@
       ],
       "ok": 3,
       "pts": 10,
-      "exp": "<b>Beber</b> lleva B. Los infinitivos en -BER/-BIR llevan B."
+      "exp": "<b>Beber</b>: los infinitivos en -BER llevan B.",
+      "intro": {
+        "kpop": "En el camerino de BTS hay botellas para _____. ¿Cuál está bien escrito?",
+        "ballet": "Las bailarinas necesitan _____ agua. ¿Cuál está bien?",
+        "princesas": "La Bella Durmiente quería _____ algo. ¿Cuál está bien?",
+        "brainrot": "Cappuccino Assassino quiere _____. ¿Cuál está bien?",
+        "default": "¿Cuál de estas palabras está bien escrita?"
+      }
     },
     {
       "id": "or03",
       "lv": 1,
       "type": "fill",
-      "intro": {
-        "kpop": "ARMY le escribió a BTS: \"Voy a _____ a tu concierto esta tarde.\"",
-        "ballet": "La alumna dijo a la maestra: \"Voy a _____ al estudio ahora.\"",
-        "princesas": "Rapunzel escribió: \"Voy a _____ al reino a buscar aventuras.\"",
-        "h2o": "Emma dijo: \"Voy a _____ al lago de Mako esta noche.\"",
-        "brainrot": "Bombardiro dijo: \"Voy a _____ al campo de batalla.\"",
-        "default": "Completa la frase con el verbo correcto."
-      },
-      "q": "Elige la palabra correcta para completar la frase.",
+      "q": "Elige la palabra correcta.",
       "sent": "Voy a _____ al parque esta tarde.",
       "blanks": [
         "ir",
@@ -114,20 +64,12 @@
       ],
       "ok": 0,
       "pts": 10,
-      "exp": "El verbo <b>ir</b> no lleva H. Es una excepción que hay que memorizar."
+      "exp": "El verbo <b>ir</b> no lleva H."
     },
     {
       "id": "or04",
       "lv": 1,
       "type": "mcq",
-      "intro": {
-        "kpop": "En la letra de la canción de BTS hay una palabra con H. ¿Cuál es?",
-        "ballet": "En el vestuario encontraron algo. ¿Qué palabra lleva H al inicio?",
-        "princesas": "El hada madrina dejó una nota. ¿Cuál de estas palabras lleva H?",
-        "h2o": "En el diario de Mako aparece una palabra con H. ¿Cuál es?",
-        "brainrot": "Cappuccino Assassino escribe una palabra con H. ¿Cuál es?",
-        "default": "¿Cuál de estas palabras lleva H al inicio?"
-      },
       "q": "¿Cuál de estas palabras lleva H al inicio?",
       "opts": [
         "ola (del mar)",
@@ -137,43 +79,96 @@
       ],
       "ok": 2,
       "pts": 10,
-      "exp": "<b>Hoja</b> lleva H muda al inicio. Recuerda: huevo, hombre, hoja, hora..."
+      "exp": "<b>Hoja</b> lleva H muda. Recuerda: huevo, hombre, hoja, hora."
     },
     {
       "id": "or05",
+      "lv": 1,
+      "type": "fill",
+      "q": "Elige la opción correcta.",
+      "sent": "El perro _____ mucho cuando tiene hambre.",
+      "blanks": [
+        "ladra",
+        "lladra",
+        "llatra",
+        "ladrra"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Ladrar</b>: el sonido del perro. No lleva LL."
+    },
+    {
+      "id": "or06",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Qué palabra está MAL escrita?",
+      "opts": [
+        "hablar",
+        "beber",
+        "llavero",
+        "haver"
+      ],
+      "ok": 3,
+      "pts": 10,
+      "exp": "<b>Haver</b> no existe. Lo correcto es <b>haber</b> (verbo auxiliar)."
+    },
+    {
+      "id": "or07",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras lleva B?",
+      "opts": [
+        "servir",
+        "volar",
+        "nube",
+        "vivir"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "<b>Nube</b> lleva B. Las palabras con -UB- suelen llevar B."
+    },
+    {
+      "id": "or08",
+      "lv": 1,
+      "type": "fill",
+      "q": "Completa con la letra correcta.",
+      "sent": "El cielo está lleno de nu___es.",
+      "blanks": [
+        "b",
+        "v",
+        "bb",
+        "vv"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Nubes</b> lleva B. Las sílabas -NUB- llevan B."
+    },
+    {
+      "id": "or09",
       "lv": 2,
       "type": "mcq",
-      "intro": {
-        "kpop": "En el videoclip de BTS aparece una _____ en el zoo. ¿Cómo se escribe?",
-        "h2o": "Cerca de Mako Island vive una _____ marina. ¿Cómo se escribe?",
-        "princesas": "En el zoo del castillo hay una _____. ¿Cómo se escribe?",
-        "adivinanzas": "Cuello largo, manchas en la piel. ¿Cómo se escribe mi nombre?",
-        "brainrot": "Giraffa Classica aparece en el meme. ¿Cómo se escribe en español?",
-        "default": "¿Cuál de estas palabras está bien escrita?"
-      },
       "q": "¿Cuál de estas palabras está bien escrita?",
       "opts": [
         "jirafa",
         "girafa",
-        "girafa",
+        "xirafa",
         "hjirafa"
       ],
       "ok": 0,
-      "pts": 15,
-      "exp": "<b>Jirafa</b> se escribe con J. Las palabras con sonido /j/ ante A, O, U suelen ir con J."
+      "pts": 10,
+      "exp": "<b>Jirafa</b>: el sonido /j/ antes de A, O, U suele escribirse con J.",
+      "intro": {
+        "kpop": "En el vídeo de BTS aparece un animal de cuello largo. ¿Cuál está bien escrito?",
+        "ballet": "En el decorado hay un animal de cuello largo. ¿Cuál está bien?",
+        "princesas": "En el zoo del castillo hay una _____. ¿Cuál está bien escrita?",
+        "brainrot": "Giraffa Classica es de Italia. En español, ¿cómo se escribe?",
+        "default": "¿Cuál de estas palabras está bien escrita?"
+      }
     },
     {
-      "id": "or06",
+      "id": "or10",
       "lv": 2,
       "type": "fill",
-      "intro": {
-        "kpop": "En la canción dice: \"El _____ sopla fuerte y tú bailas sin parar.\"",
-        "ballet": "El decorado tiene papel movido por el _____. ¿Cómo se escribe?",
-        "princesas": "Elsa cantó: \"El _____ sopla fuerte en mi castillo de hielo.\"",
-        "h2o": "Las sirenas sintieron el _____ del océano. ¿Cómo se escribe?",
-        "brainrot": "Tralalero voló con el _____ . ¿Cómo se escribe esa palabra?",
-        "default": "Elige la palabra correcta para completar."
-      },
       "q": "Elige la palabra correcta.",
       "sent": "El _____ sopla fuerte en la costa.",
       "blanks": [
@@ -183,21 +178,13 @@
         "bento"
       ],
       "ok": 0,
-      "pts": 15,
+      "pts": 10,
       "exp": "<b>Viento</b> lleva V. Las palabras con \"vien-\" van con V."
     },
     {
-      "id": "or07",
+      "id": "or11",
       "lv": 2,
       "type": "mcq",
-      "intro": {
-        "kpop": "El productor dijo: \"¿Puedes _____ el micrófono que perdí?\"",
-        "ballet": "La profesora pidió: \"¿Puedes _____ mi bufanda azul?\"",
-        "princesas": "El príncipe prometió: \"Voy a _____ a la princesa encantada.\"",
-        "h2o": "Zane dijo: \"Voy a _____ el collar de Emma.\"",
-        "brainrot": "Bombombini dijo: \"Puedo _____ tu tesoro perdido.\"",
-        "default": "¿Cuál de estas palabras lleva LL?"
-      },
       "q": "¿Cuál de estas palabras lleva LL?",
       "opts": [
         "ayar",
@@ -206,22 +193,80 @@
         "hallar"
       ],
       "ok": 3,
-      "pts": 15,
-      "exp": "<b>Hallar</b> (encontrar) lleva LL. No confundas con \"haya\" (árbol o verbo)."
+      "pts": 10,
+      "exp": "<b>Hallar</b> (encontrar) lleva LL. No confundas con \"haya\" (árbol)."
     },
     {
-      "id": "or08",
+      "id": "or12",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras lleva V?",
+      "opts": [
+        "barco",
+        "vuelo",
+        "boca",
+        "bolso"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "<b>Vuelo</b> lleva V. Las palabras con \"vue-\" van con V."
+    },
+    {
+      "id": "or13",
+      "lv": 2,
+      "type": "fill",
+      "q": "Completa la frase.",
+      "sent": "El pájaro _____ por el cielo azul.",
+      "blanks": [
+        "vuela",
+        "buela",
+        "vola",
+        "bola"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Vuela</b>: de volar. Las formas de volar con \"vue-\" van con V."
+    },
+    {
+      "id": "or14",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál palabra tiene un error?",
+      "opts": [
+        "novela",
+        "nuvela",
+        "novel",
+        "novelista"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "<b>Novela</b> se escribe con V, no con U después de NO-."
+    },
+    {
+      "id": "or15",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras lleva G (sonido suave)?",
+      "opts": [
+        "gente",
+        "guerra",
+        "gafas",
+        "girar"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "<b>Gafas</b>: la G antes de A, O, U suena suave. Antes de E, I suena como J.",
+      "intro": {
+        "kpop": "En el concierto de BTS todos llevan _____ de sol. ¿Cuál lleva G suave?",
+        "ballet": "La bailarina lleva _____ de sol en los ensayos. ¿Cuál lleva G suave?",
+        "default": "¿Cuál de estas palabras lleva G con sonido suave?"
+      }
+    },
+    {
+      "id": "or16",
       "lv": 3,
       "type": "mcq",
-      "intro": {
-        "kpop": "Antes del _____ de inglés, JIMIN revisó sus apuntes.",
-        "ballet": "El programa incluye el _____ de la alumna al final del año.",
-        "princesas": "Bella tiene un _____ de matemáticas mañana en el castillo.",
-        "h2o": "Emma tiene un _____ de biología marina. ¿Cuál de estas palabras tiene error?",
-        "brainrot": "Tralalero tiene un _____ de lengua. ¿Cuál de estas palabras tiene error?",
-        "default": "¿Cuál de estas palabras tiene un error ortográfico?"
-      },
-      "q": "¿Cuál de estas palabras tiene un error?",
+      "q": "¿Cuál de estas palabras tiene un error ortográfico?",
       "opts": [
         "examen",
         "ecsamen",
@@ -229,21 +274,13 @@
         "exhausto"
       ],
       "ok": 1,
-      "pts": 20,
-      "exp": "<b>Examen</b> (no \"ecsamen\") lleva X. La X suena /ks/ en muchas palabras latinas."
+      "pts": 15,
+      "exp": "<b>Examen</b> (no \"ecsamen\"): la X suena /ks/ en muchas palabras latinas."
     },
     {
-      "id": "or09",
+      "id": "or17",
       "lv": 3,
       "type": "fill",
-      "intro": {
-        "kpop": "En la portada del álbum hay dibujada una verde _____.",
-        "ballet": "El decorado del escenario tenía una gran _____ verde.",
-        "princesas": "En el jardín de Blancanieves cayó una _____ del árbol.",
-        "h2o": "Ariel encontró una _____ de alga en el fondo del mar.",
-        "brainrot": "Foggy Froggy se escondía detrás de una gran _____.",
-        "default": "Elige la palabra correcta para completar la frase."
-      },
       "q": "Elige la palabra correcta.",
       "sent": "La _____ del árbol es verde y brillante.",
       "blanks": [
@@ -253,21 +290,29 @@
         "ojha"
       ],
       "ok": 0,
-      "pts": 20,
+      "pts": 15,
       "exp": "<b>Hoja</b> lleva H inicial muda. Viene del latín \"folia\"."
     },
     {
-      "id": "or10",
-      "lv": 4,
+      "id": "or18",
+      "lv": 3,
       "type": "mcq",
-      "intro": {
-        "kpop": "En el logo del grupo hay un _____. ¿Para qué sirven los dos puntitos?",
-        "h2o": "Las sirenas vieron un _____. ¿Qué significan la diéresis?",
-        "princesas": "En el libro mágico apareció la palabra \"pingüino\". ¿Qué indican los puntitos?",
-        "brainrot": "Cappuccino Assassino pregunta: ¿para qué sirve la diéresis en \"pingüino\"?",
-        "default": "¿Para qué sirve la diéresis en \"pingüino\"?"
-      },
-      "q": "¿Para qué sirve la diéresis en \"pingüino\"?",
+      "q": "¿Cuál de estas palabras lleva X?",
+      "opts": [
+        "esamen",
+        "examen",
+        "egsamen",
+        "ecsamen"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "<b>Examen</b>: la X representa el sonido /ks/ en esta palabra latina."
+    },
+    {
+      "id": "or19",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Qué significa la diéresis en \"pingüino\"?",
       "opts": [
         "La Ü suena /u/",
         "Es un acento especial",
@@ -275,113 +320,482 @@
         "Marca la sílaba fuerte"
       ],
       "ok": 0,
-      "pts": 25,
-      "exp": "La <b>diéresis (¨)</b> en GÜE/GÜI indica que la U SÍ se pronuncia. Sin diéresis, la U sería muda."
+      "pts": 15,
+      "exp": "La <b>diéresis (¨)</b> en GÜE/GÜI indica que la U SÍ se pronuncia."
     },
     {
-      "id": "or11",
-      "lv": 4,
-      "type": "crossword",
-      "intro": {
-        "kpop": "El título del álbum es un adjetivo de 7 letras, sinónimo de \"bonito\", empieza por H.",
-        "ballet": "El crítico escribió que el espectáculo era... (7 letras, empieza por H, sinónimo de bonito).",
-        "princesas": "El príncipe dijo que el castillo era... (7 letras, H, sinónimo de bonito).",
-        "brainrot": "Brr Brr Patapim describió el meme como... (7 letras, empieza por H).",
-        "default": "Rellena el crucigrama."
-      },
-      "clue": "Sinónimo de \"bonito\" (7 letras). Empieza por H.",
-      "answer": "HERMOSO",
-      "pts": 25,
-      "exp": "<b>Hermoso</b> lleva H inicial muda. Significa bello, bonito, precioso."
-    },
-    {
-      "id": "or12",
-      "lv": 5,
-      "type": "mcq",
-      "intro": {
-        "kpop": "El fansite publicó una frase sobre BTS. ¿Cuál está escrita correctamente?",
-        "ballet": "El periódico de danza tiene una reseña. ¿Cuál de estas versiones está bien?",
-        "princesas": "La bruja envió una carta al castillo. ¿Cuál de estas versiones es correcta?",
-        "brainrot": "Tralalero publicó un post. ¿Cuál de estas frases está correctamente escrita?",
-        "default": "¿Cuál de estas frases está correctamente escrita?"
-      },
-      "q": {
-        "kpop": "¿Cuál de estas frases del fansite está correctamente escrita?",
-        "princesas": "¿Cuál de estas frases de la bruja está correctamente escrita?",
-        "default": "¿Cuál de estas frases está correctamente escrita?"
-      },
-      "opts": {
-        "kpop": [
-          "El balón bota mui alto",
-          "El valón bota muy alto",
-          "El balón bota muy alto",
-          "El valón vota muy alto"
-        ],
-        "ballet": [
-          "El balón bota mui alto",
-          "El valón bota muy alto",
-          "El balón bota muy alto",
-          "El valón vota muy alto"
-        ],
-        "princesas": [
-          "El valón vota mui alto",
-          "El valón bota muy alto",
-          "El balón bota muy alto",
-          "El balón bota mui alto"
-        ],
-        "default": [
-          "El balón bota mui alto",
-          "El valón bota muy alto",
-          "El balón bota muy alto",
-          "El valón vota muy alto"
-        ]
-      },
-      "ok": {
-        "kpop": 2,
-        "ballet": 2,
-        "princesas": 2,
-        "default": 2
-      },
-      "pts": 30,
-      "exp": "<b>Balón</b> lleva B (no V), y <b>muy</b> lleva Y al final (no i). ¡Dos reglas en una!"
-    },
-    {
-      "id": "or13",
-      "lv": 5,
+      "id": "or20",
+      "lv": 3,
       "type": "fill",
-      "intro": {
-        "kpop": "El artículo decía: \"Mi _____ favorita es la _____ de cumpleaños del idol.\"",
-        "ballet": "En el recetario: \"Mi _____ favorita es la _____ de chocolate.\"",
-        "princesas": "Bella escribió: \"Mi _____ favorita es la _____ de chocolate de Beast.\"",
-        "brainrot": "Tralalero escribió: \"Mi _____ favorita es la _____ de chocolate.\"",
-        "default": "Elige la combinación correcta para completar la frase."
-      },
       "q": "Elige la combinación correcta.",
-      "sent": "Mi _____ favorita es la _____ de chocolate.",
+      "sent": "Me gusta _____ helado de _____ .",
       "blanks": [
-        "vevida - tarta",
-        "bebida - tarta",
-        "bevida - tarta",
-        "bebida - tartta"
+        "comer - vainilla",
+        "commer - vainilla",
+        "comer - bainilla",
+        "komer - vainilla"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "<b>Comer</b> lleva M antes de consonante. <b>Vainilla</b> empieza por V."
+    },
+    {
+      "id": "or21",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras es correcta?",
+      "opts": [
+        "havía",
+        "había",
+        "abia",
+        "habya"
       ],
       "ok": 1,
-      "pts": 30,
-      "exp": "<b>Bebida</b> lleva B (sonido /b/ entre vocales). <b>Tarta</b> lleva una sola T."
+      "pts": 15,
+      "exp": "<b>Había</b>: forma del verbo haber. Lleva H inicial y B."
     },
     {
-      "id": "or14",
+      "id": "or22",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras lleva GUE o GUI?",
+      "opts": [
+        "guitarra",
+        "jitarra",
+        "guitara",
+        "gitar"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "<b>Guitarra</b> lleva GU antes de I: la U es muda para que la G suene suave."
+    },
+    {
+      "id": "or23",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige la frase correctamente escrita.",
+      "sent": "Selecciona la versión correcta:",
+      "blanks": [
+        "El balón bota muy alto.",
+        "El valón bota muy alto.",
+        "El balón bota mui alto.",
+        "El valón vota muy alto."
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "<b>Balón</b> lleva B. <b>Muy</b> lleva Y al final, no I."
+    },
+    {
+      "id": "or24",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál es la regla de las palabras con MB?",
+      "opts": [
+        "Nunca se escribe MB",
+        "Siempre se pone P después: \"campo\"",
+        "Antes de B siempre va M, no N",
+        "Es lo mismo M que N antes de B"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "Regla: <b>antes de B siempre va M</b>: \"cambio\", \"también\", \"sombra\"."
+    },
+    {
+      "id": "or25",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras lleva MP?",
+      "opts": [
+        "canpo",
+        "campo",
+        "kampo",
+        "canpo"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "<b>Campo</b> lleva MP. Regla: antes de P también va M: \"campeón\", \"tampoco\"."
+    },
+    {
+      "id": "or26",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige la opción correcta.",
+      "sent": "La _____ de la bruja era muy oscura.",
+      "blanks": [
+        "caverna",
+        "kaberna",
+        "caverna",
+        "calberna"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "<b>Caverna</b>: lleva V. Las palabras con CAV- suelen llevar V."
+    },
+    {
+      "id": "or27",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Qué palabra usa correctamente la H?",
+      "opts": [
+        "ola (saludo)",
+        "hola (ola del mar)",
+        "hola (saludo)",
+        "ola (saludo)"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "<b>Hola</b> (saludo) lleva H. <b>Ola</b> (del mar) no lleva H. ¡Son distintas!"
+    },
+    {
+      "id": "or28",
+      "lv": 4,
+      "type": "crossword",
+      "clue": "Sinónimo de \"bonito\" con H al inicio (7 letras)",
+      "answer": "HERMOSO",
+      "pts": 25,
+      "exp": "<b>Hermoso</b> lleva H inicial muda. Significa bello, precioso."
+    },
+    {
+      "id": "or29",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estas frases está correctamente escrita?",
+      "opts": [
+        "Hay muchos niños en el parque.",
+        "Hay muchos niños en el parque",
+        "Ai muchos niños en el parque.",
+        "Hay muchos niños en el parke."
+      ],
+      "ok": 0,
+      "pts": 25,
+      "exp": "<b>Hay</b> (del verbo haber) lleva H. <b>Parque</b> lleva QU antes de E."
+    },
+    {
+      "id": "or30",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras NO lleva H?",
+      "opts": [
+        "hueso",
+        "hombro",
+        "honor",
+        "oruga"
+      ],
+      "ok": 3,
+      "pts": 25,
+      "exp": "<b>Oruga</b> no lleva H. Hueso, hombro y honor sí llevan H inicial."
+    },
+    {
+      "id": "or31",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuál palabra está bien escrita?",
+      "opts": [
+        "bolbo",
+        "bulvo",
+        "bulbo",
+        "vulbo"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "<b>Bulbo</b>: lleva B. Las sílabas BUL- llevan B."
+    },
+    {
+      "id": "or32",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Qué letra lleva \"caballo\"?",
+      "opts": [
+        "B",
+        "V",
+        "BB",
+        "Bv"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Caballo</b> lleva B. Recuerda: los animales de granja suelen llevar B: caballo, cabra, buey."
+    },
+    {
+      "id": "or33",
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige la palabra correcta.",
+      "sent": "Mi _____ es muy graciosa.",
+      "blanks": [
+        "hermana",
+        "ermana",
+        "jermana",
+        "hirmana"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Hermana</b> lleva H inicial. Viene del latín \"germana\"."
+    },
+    {
+      "id": "or34",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál palabra está bien escrita?",
+      "opts": [
+        "oveja",
+        "obeja",
+        "hoveja",
+        "obeja"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Oveja</b>: lleva O inicial sin H. No confundas con \"huevo\" que sí lleva H."
+    },
+    {
+      "id": "or35",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Qué letra sigue a M antes de B?",
+      "opts": [
+        "N",
+        "M",
+        "B va sola",
+        "P"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "Regla: <b>MB</b>: la M siempre va antes de B. Ejemplo: \"también\", \"cambio\"."
+    },
+    {
+      "id": "or36",
+      "lv": 3,
+      "type": "crossword",
+      "clue": "Acción de descubrir o encontrar algo (6 letras)",
+      "answer": "HALLAR",
+      "pts": 20,
+      "exp": "<b>Hallar</b> lleva LL. Significa encontrar o descubrir."
+    },
+    {
+      "id": "or37",
+      "lv": 3,
+      "type": "fill",
+      "q": "Elige la forma correcta.",
+      "sent": "El cocinero _____ la sopa con mucho amor.",
+      "blanks": [
+        "hizo",
+        "izo",
+        "hiso",
+        "iso"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "<b>Hizo</b> (pretérito de hacer) lleva H inicial."
+    },
+    {
+      "id": "or38",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras usa correctamente la Z?",
+      "opts": [
+        "lápizes",
+        "lapices",
+        "lápices",
+        "lapizes"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "<b>Lápices</b>: la Z cambia a C antes de E. lápiz → lápices."
+    },
+    {
+      "id": "or39",
       "lv": 3,
       "type": "wordsearch",
-      "q": "Busca estas palabras con reglas de B/V y H:",
+      "q": "Busca estas palabras con H muda:",
       "words": [
-        "HABLAR",
-        "BEBER",
-        "VIENTO",
+        "HUEVO",
         "HOJA",
-        "HALLAR"
+        "HORA",
+        "HILO",
+        "HUMO"
       ],
       "pts": 20,
-      "exp": "Todas estas palabras tienen reglas especiales: B/V y H muda."
+      "exp": "Todas empiezan con H muda: no se pronuncia pero sí se escribe."
+    },
+    {
+      "id": "or40",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál está bien escrita?",
+      "opts": [
+        "jeneral",
+        "general",
+        "heneral",
+        "xeneral"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "<b>General</b>: la G antes de E suena como J. Se escribe siempre con G en este grupo de palabras."
+    },
+    {
+      "id": "or41",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras tiene prefijo EX- correcto?",
+      "opts": [
+        "exstraño",
+        "estraño",
+        "extraño",
+        "exstrañar"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "<b>Extraño</b>: el prefijo EXTRA- va unido sin X extra. No confundas con EX- (antiguo)."
+    },
+    {
+      "id": "or42",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige la opción correcta.",
+      "sent": "El sol _____ cada mañana por el este.",
+      "blanks": [
+        "sale",
+        "salle",
+        "sal",
+        "salle"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "<b>Sale</b>: de salir. Solo una L, no dos."
+    },
+    {
+      "id": "or43",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Qué letra va en \"ca___allo\"?",
+      "opts": [
+        "b",
+        "v",
+        "w",
+        "f"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "<b>Caballo</b>: lleva B. Regla: la sílaba -BA- en medio de vocal lleva B."
+    },
+    {
+      "id": "or44",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál palabra lleva J correctamente?",
+      "opts": [
+        "genio",
+        "jirafa",
+        "viaje",
+        "lejano"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "<b>Jirafa</b>: sonido /j/ antes de I → se escribe con J.",
+      "intro": {
+        "kpop": "¿Cuál de estas palabras lleva J correctamente?",
+        "default": "¿Cuál palabra lleva J correctamente?"
+      }
+    },
+    {
+      "id": "or44b",
+      "lv": 4,
+      "type": "wordsearch",
+      "q": "Busca estas palabras con B y V:",
+      "words": [
+        "BARCO",
+        "VUELO",
+        "BEBER",
+        "VIVIR",
+        "NUBE"
+      ],
+      "pts": 20,
+      "exp": "B y V suenan igual en español. Hay que aprender la escritura de cada palabra."
+    },
+    {
+      "id": "or45",
+      "lv": 5,
+      "type": "crossword",
+      "clue": "Verbo que significa ir de un lugar a otro (6 letras)",
+      "answer": "VIAJAR",
+      "pts": 25,
+      "exp": "<b>Viajar</b> lleva V. Las palabras con \"via-\" van con V."
+    },
+    {
+      "id": "or46",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estas frases tiene error de ortografía?",
+      "opts": [
+        "Hay que beber agua.",
+        "Hay que beber agua",
+        "Ai que beber agua.",
+        "Hay que beber agua."
+      ],
+      "ok": 2,
+      "pts": 25,
+      "exp": "\"<b>Ai</b>\" no existe. Lo correcto es \"Hay\" (del verbo haber), con H."
+    },
+    {
+      "id": "or47",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige la frase correcta.",
+      "sent": "Selecciona:",
+      "blanks": [
+        "El niño huye del perro.",
+        "El niño uye del perro.",
+        "El niño hulle del perro.",
+        "El niño ulle del perro."
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "<b>Huye</b>: de huir. Lleva H inicial (verbo \"huir\")."
+    },
+    {
+      "id": "or48",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras es correcta?",
+      "opts": [
+        "haber",
+        "aber",
+        "haber",
+        "haberr"
+      ],
+      "ok": 0,
+      "pts": 25,
+      "exp": "<b>Haber</b>: verbo auxiliar que lleva H. No confundas con \"a ver\" (expresión)."
+    },
+    {
+      "id": "or49",
+      "lv": 5,
+      "type": "fill",
+      "q": "Completa la frase.",
+      "sent": "Me gusta _____ por el campo cuando hace buen tiempo.",
+      "blanks": [
+        "pasear",
+        "pazear",
+        "passear",
+        "posear"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "<b>Pasear</b>: lleva S, no Z. Las formas de \"pasear\" van con S."
+    },
+    {
+      "id": "or50",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras es la correcta?",
+      "opts": [
+        "rroto",
+        "roto",
+        "rooto",
+        "roto"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "<b>Roto</b>: solo una R en medio de palabra cuando el sonido es suave."
     }
   ]
 }

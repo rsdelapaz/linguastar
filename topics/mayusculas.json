@@ -1,151 +1,827 @@
 {
-  "_comment": "EJEMPLO: Este fichero demuestra el formato JSON extensible de LinguaStar.",
-  "_comment2": "Copia este fichero, renómbralo con el id del tema, y colócalo junto al .html en /topics/",
-  "_comment3": "Las preguntas de este fichero REEMPLAZARÁN las preguntas inline del código.",
   "meta": {
     "id": "mayusculas",
     "name": "Uso de Mayúsculas",
     "icon": "Aa",
-    "version": "1.0",
-    "author": "LinguaStar"
+    "version": "1.1"
   },
   "questions": [
     {
       "id": "ma01",
       "lv": 1,
       "type": "mcq",
-      "intro": {
-        "kpop":     "JIMIN escribe una carta a su familia en Corea. ¿Qué palabras deben ir con mayúscula?",
-        "ballet":   "La directora escribe el programa del espectáculo. ¿Qué palabras van con mayúscula?",
-        "princesas":"Bella escribe su diario en la biblioteca del castillo. ¿Qué palabras van con mayúscula?",
-        "h2o":      "Emma escribe en su diario sobre las sirenas. ¿Qué palabras van con mayúscula?",
-        "adivinanzas":"¿Cuándo debes usar la mayúscula? Soy la primera letra de una frase.",
-        "chistes":  "¿Por qué la mayúscula fue al médico? Porque era la primera de la frase.",
-        "brainrot": "Bombardiro Crocodilo escribe su primer post. ¿Qué palabras van con mayúscula?",
-        "default":  "¿Cuándo se usa la letra mayúscula?"
-      },
       "q": "¿Cuándo se usa la letra mayúscula?",
-      "opts": ["Siempre en verbos", "Al inicio de frase y en nombres propios", "Solo en sustantivos", "Al final de cada palabra"],
+      "opts": [
+        "Siempre en verbos",
+        "Al inicio de frase y en nombres propios",
+        "Solo en sustantivos",
+        "Al final de cada palabra"
+      ],
       "ok": 1,
       "pts": 10,
-      "exp": "La mayúscula se usa al <b>inicio de una frase</b> y en los <b>nombres propios</b> (personas, ciudades, países)."
+      "exp": "La mayúscula se usa al <b>inicio de una frase</b> y en los <b>nombres propios</b>.",
+      "intro": {
+        "kpop": "JIMIN escribe una carta. ¿Cuándo usa mayúscula?",
+        "ballet": "La directora escribe el programa. ¿Cuándo va mayúscula?",
+        "princesas": "Bella escribe su diario. ¿Cuándo va mayúscula?",
+        "brainrot": "Bombardiro escribe su primer post. ¿Cuándo va mayúscula?",
+        "default": "¿Cuándo se usa la letra mayúscula?"
+      }
     },
     {
       "id": "ma02",
       "lv": 1,
       "type": "mcq",
-      "intro": {
-        "kpop":     "En el pasaporte de SUGA aparece su país de nacimiento. ¿Cuál es un nombre propio?",
-        "ballet":   "El programa del espectáculo tiene nombres propios. ¿Cuál de estos lo es?",
-        "princesas":"En el mapa del reino de Elsa aparecen nombres de lugares. ¿Cuál es propio?",
-        "h2o":      "Emma busca el nombre de su isla en el mapa. ¿Cuál es un nombre propio?",
-        "brainrot": "Tralalero busca su patria en el mapa. ¿Cuál es un nombre propio?",
-        "default":  "¿Cuál de estas palabras es un nombre propio que necesita mayúscula?"
-      },
       "q": "¿Cuál de estas palabras necesita mayúscula?",
-      "opts": {
-        "kpop":     ["ciudad", "concierto", "Seúl", "canción"],
-        "ballet":   ["teatro", "danza", "París", "bailarina"],
-        "princesas":["castillo", "magia", "Arendelle", "princesa"],
-        "h2o":      ["océano", "magia", "Mako", "sirena"],
-        "brainrot": ["canción", "baile", "Italia", "meme"],
-        "default":  ["ciudad", "perro", "madrid", "libro"]
-      },
-      "ok": {
-        "kpop": 2, "ballet": 2, "princesas": 2, "h2o": 2, "brainrot": 2, "default": 2
-      },
+      "opts": [
+        "ciudad",
+        "concierto",
+        "madrid",
+        "canción"
+      ],
+      "ok": 2,
       "pts": 10,
-      "exp": "Los <b>nombres propios</b> siempre llevan mayúscula: nombres de personas, ciudades, países, ríos..."
+      "exp": "<b>Madrid</b> es un nombre propio (ciudad) y siempre lleva mayúscula.",
+      "intro": {
+        "kpop": "¿Cuál de estas palabras necesita siempre mayúscula?",
+        "princesas": "¿Cuál de estas palabras necesita mayúscula en el mapa del reino?",
+        "brainrot": "Tralalero busca su patria. ¿Cuál necesita mayúscula?",
+        "default": "¿Cuál de estas palabras necesita mayúscula?"
+      }
     },
     {
       "id": "ma03",
-      "lv": 2,
+      "lv": 1,
       "type": "mcq",
-      "intro": {
-        "kpop":     "En el tweet de BTS: '_____ lunes actuamos en Madrid.' ¿'lunes' lleva mayúscula?",
-        "ballet":   "En el programa: '_____ lunes hay ensayo.' ¿'lunes' lleva mayúscula?",
-        "princesas":"Cenicienta escribe: 'el _____ lunes voy al baile.' ¿'lunes' lleva mayúscula?",
-        "brainrot": "Tralalero escribe: '_____ lunes ataco.' ¿'lunes' lleva mayúscula?",
-        "default":  "¿Los días de la semana llevan mayúscula en español?"
-      },
       "q": "¿Los días de la semana llevan mayúscula en español?",
-      "opts": ["Sí, siempre", "No, a menos que empiecen una frase", "Solo el lunes y el domingo", "Solo cuando son festivos"],
+      "opts": [
+        "Sí, siempre",
+        "No, solo si empiezan una frase",
+        "Solo el lunes y el domingo",
+        "Solo en calendarios"
+      ],
       "ok": 1,
-      "pts": 15,
-      "exp": "En español, los días de la semana <b>NO</b> llevan mayúscula (lunes, martes...) a menos que comiencen una oración."
+      "pts": 10,
+      "exp": "En español, los días de la semana <b>NO</b> llevan mayúscula: lunes, martes...",
+      "intro": {
+        "kpop": "En el tweet de BTS: \"el lunes actuamos\". ¿\"lunes\" lleva mayúscula?",
+        "ballet": "En el programa: \"el lunes hay ensayo\". ¿\"lunes\" lleva mayúscula?",
+        "default": "¿Los días de la semana llevan mayúscula en español?"
+      }
     },
     {
       "id": "ma04",
-      "lv": 2,
+      "lv": 1,
       "type": "fill",
-      "intro": {
-        "kpop":     "BTS publicó en redes: 'mañana es _____ de la independencia de corea.' Corrige las mayúsculas.",
-        "ballet":   "El programa tenía un error: '_____ de la danza es en julio.' Corrige.",
-        "princesas":"La carta del rey tenía un error: 'el _____ de la primavera es mañana.' Corrige.",
-        "brainrot": "El meme tenía un error: 'el _____ de tralalero es hoy.' Corrige.",
-        "default":  "Corrige el uso de mayúsculas en esta frase."
-      },
-      "q": "¿Cuál es la versión correctamente escrita?",
-      "sent": "elige la versión correctamente escrita:",
+      "q": "Elige la versión correcta.",
+      "sent": "Selecciona la frase bien escrita:",
       "blanks": [
-        "El río Amazonas nace en Perú.",
-        "el Río amazonas nace en perú.",
-        "El río amazonas Nace en Perú.",
-        "el río Amazonas nace en perú."
+        "Mi amiga se llama Lucía.",
+        "Mi amiga se llama lucía.",
+        "mi amiga se llama Lucía.",
+        "Mi Amiga Se Llama Lucía."
       ],
       "ok": 0,
-      "pts": 15,
-      "exp": "<b>El</b> lleva mayúscula por iniciar frase. <b>Amazonas</b> lleva mayúscula por ser nombre propio. <b>Perú</b> también es nombre propio. 'río' y 'nace' van en minúscula."
+      "pts": 10,
+      "exp": "Los <b>nombres propios de personas</b> siempre llevan mayúscula."
     },
     {
       "id": "ma05",
-      "lv": 3,
+      "lv": 1,
       "type": "mcq",
-      "intro": {
-        "kpop":     "El fan firmó su carta: 'estimado jimin'. ¿Está bien escrito?",
-        "ballet":   "La directora recibió: 'estimada profesora garcía'. ¿Está bien escrito?",
-        "princesas":"El príncipe escribió: 'querida bella'. ¿Está bien escrito?",
-        "h2o":      "Zane escribió: 'querida emma'. ¿Está bien escrito?",
-        "brainrot": "Bombardiro escribió: 'querido tralalero'. ¿Está bien escrito?",
-        "default":  "¿Cuál de estos tratamientos está correctamente escrito?"
-      },
-      "q": "¿Cuál de estos tratamientos está correctamente escrito?",
-      "opts": {
-        "kpop":     ["estimado Jimin", "Estimado jimin", "estimado jimin", "ESTIMADO JIMIN"],
-        "ballet":   ["estimada Profesora García", "Estimada profesora García", "estimada profesora garcía", "ESTIMADA PROFESORA"],
-        "princesas":["querida Bella", "Querida bella", "querida bella", "QUERIDA BELLA"],
-        "h2o":      ["querida Emma", "Querida emma", "querida emma", "QUERIDA EMMA"],
-        "brainrot": ["querido Tralalero", "Querido tralalero", "querido tralalero", "QUERIDO TRALALERO"],
-        "default":  ["estimado Director", "Estimado director", "estimado director", "ESTIMADO DIRECTOR"]
-      },
-      "ok": { "kpop": 0, "ballet": 1, "princesas": 0, "h2o": 0, "brainrot": 0, "default": 1 },
-      "pts": 20,
-      "exp": "Los <b>tratamientos</b> como 'estimado', 'querido', 'señor' van en <b>minúscula</b>, pero el nombre propio que sigue lleva mayúscula."
+      "q": "¿Los meses del año llevan mayúscula en español?",
+      "opts": [
+        "Sí, siempre",
+        "No, solo si empiezan la frase",
+        "Solo enero y diciembre",
+        "Solo en fechas formales"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "En español los meses <b>NO</b> llevan mayúscula: enero, febrero, marzo..."
     },
     {
       "id": "ma06",
-      "lv": 4,
-      "type": "crossword",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál de estas frases está correctamente escrita?",
+      "opts": [
+        "El río amazon nace en perú.",
+        "El río Amazonas nace en Perú.",
+        "el Río Amazonas nace en Perú.",
+        "El Río amazon Nace en perú."
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "<b>Amazonas</b> y <b>Perú</b> son nombres propios → mayúscula. \"río\" y \"nace\" → minúscula.",
       "intro": {
-        "kpop":     "La ciudad más famosa de España, donde actuó BTS, tiene 6 letras.",
-        "ballet":   "Capital de España donde están los mejores teatros de danza. 6 letras.",
-        "princesas":"La ciudad donde vive la princesa española. 6 letras, empieza con M.",
-        "brainrot": "Capital de España donde vive Tralalero. 6 letras.",
-        "default":  "Capital de España que siempre va con mayúscula (6 letras)."
-      },
-      "clue": "Capital de España, nombre propio, siempre con mayúscula (6 letras)",
-      "answer": "MADRID",
-      "pts": 25,
-      "exp": "<b>Madrid</b> es un nombre propio (ciudad) y siempre lleva mayúscula. Recuerda: los nombres de ciudades, países y ríos son nombres propios."
+        "kpop": "¿Cuál de estas frases geográficas está bien escrita?",
+        "default": "¿Cuál de estas frases está correctamente escrita?"
+      }
     },
     {
       "id": "ma07",
-      "lv": 5,
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Los nombres de idiomas llevan mayúscula?",
+      "opts": [
+        "Sí, siempre",
+        "No, van en minúscula",
+        "Solo el inglés y el español",
+        "Solo cuando son adjetivos"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "Los idiomas van en <b>minúscula</b>: español, inglés, francés... a menos que comiencen la frase.",
+      "intro": {
+        "kpop": "En el twitter de BTS: \"hablo coreano e inglés\". ¿Llevan mayúscula?",
+        "default": "¿Los nombres de idiomas llevan mayúscula?"
+      }
+    },
+    {
+      "id": "ma08",
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige la versión correcta.",
+      "sent": "Selecciona:",
+      "blanks": [
+        "Vivo en España y hablo español.",
+        "Vivo en españa y hablo Español.",
+        "Vivo en España y hablo Español.",
+        "vivo en España y hablo español."
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>España</b> (país) → mayúscula. <b>español</b> (idioma) → minúscula."
+    },
+    {
+      "id": "ma09",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Los nombres de animales llevan mayúscula?",
+      "opts": [
+        "Sí, siempre",
+        "No, a menos que sean el nombre propio del animal",
+        "Solo perros y gatos",
+        "Solo animales en peligro de extinción"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "Los nombres de animales van en minúscula: perro, gato, jirafa... Solo el nombre propio del animal lleva mayúscula: \"mi perro se llama Rex\".",
+      "intro": {
+        "kpop": "¿\"jirafa\" lleva mayúscula? ¿Y \"Rex\" (nombre del perro de BTS)?",
+        "default": "¿Los nombres de animales llevan mayúscula?"
+      }
+    },
+    {
+      "id": "ma10",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuándo lleva mayúscula la palabra \"dios\"?",
+      "opts": [
+        "Siempre",
+        "Cuando se refiere al Dios de una religión específica",
+        "Nunca",
+        "Solo en textos bíblicos"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "<b>Dios</b> lleva mayúscula cuando es el nombre propio de la divinidad de una religión. En minúscula cuando es un nombre común: \"los dioses griegos\"."
+    },
+    {
+      "id": "ma11",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál de estos tratamientos está correctamente escrito?",
+      "opts": [
+        "Estimado señor García",
+        "Estimado Señor García",
+        "estimado señor García",
+        "ESTIMADO SEÑOR GARCÍA"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "Los tratamientos van en <b>minúscula</b>: estimado, señor, doctor... pero el nombre propio lleva mayúscula.",
+      "intro": {
+        "kpop": "¿Cómo se escribe correctamente el saludo de la carta del fan?",
+        "ballet": "¿Cómo se escribe el tratamiento en la carta a la directora?",
+        "default": "¿Cuál de estos tratamientos está correctamente escrito?"
+      }
+    },
+    {
+      "id": "ma12",
+      "lv": 3,
+      "type": "fill",
+      "q": "Elige la versión correcta.",
+      "sent": "Selecciona:",
+      "blanks": [
+        "El presidente Sánchez visitó Madrid.",
+        "El Presidente Sánchez visitó Madrid.",
+        "El presidente sánchez visitó madrid.",
+        "el Presidente Sánchez visitó Madrid."
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>presidente</b>\" es un cargo → minúscula. \"<b>Sánchez</b>\" es nombre propio → mayúscula. \"<b>Madrid</b>\" es ciudad → mayúscula."
+    },
+    {
+      "id": "ma13",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Los planetas llevan mayúscula?",
+      "opts": [
+        "No, nunca",
+        "Sí, siempre",
+        "Solo la Tierra",
+        "Solo en textos científicos"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "Los nombres de los <b>planetas</b> son nombres propios y llevan mayúscula: Marte, Venus, Júpiter...",
+      "intro": {
+        "kpop": "¿\"Marte\" lleva mayúscula? ¿Y \"tierra\" cuando no es el planeta?",
+        "default": "¿Los planetas llevan mayúscula?"
+      }
+    },
+    {
+      "id": "ma14",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuándo lleva mayúscula \"tierra\"?",
+      "opts": [
+        "Siempre",
+        "Cuando se refiere al planeta (la Tierra) pero no al suelo",
+        "Nunca",
+        "Solo en poesía"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"<b>La Tierra</b>\" (planeta) lleva mayúscula. \"la tierra del jardín\" (el suelo) → minúscula."
+    },
+    {
+      "id": "ma15",
+      "lv": 3,
       "type": "wordsearch",
       "q": "Busca estos nombres propios que siempre van con mayúscula:",
-      "words": ["MADRID", "ESPANA", "EUROPA", "JAVIER", "MARTA"],
-      "pts": 30,
-      "exp": "Todos estos son nombres propios: ciudades, países, continentes y nombres de personas. Siempre llevan mayúscula."
+      "words": [
+        "MADRID",
+        "ESPANA",
+        "EUROPA",
+        "JAVIER",
+        "MARTA"
+      ],
+      "pts": 20,
+      "exp": "Nombres de ciudades, países, continentes y personas: siempre con mayúscula."
+    },
+    {
+      "id": "ma16",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Los puntos cardinales llevan mayúscula?",
+      "opts": [
+        "Sí, siempre",
+        "No, a menos que formen parte de un nombre propio",
+        "Solo Norte y Sur",
+        "Solo cuando abreviamos: N, S, E, O"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "\"<b>el norte de España</b>\" → minúscula. Pero \"Corea del Norte\" → mayúscula porque es nombre propio.",
+      "intro": {
+        "kpop": "¿\"norte\" lleva mayúscula en \"el norte de Corea\"?",
+        "princesas": "¿\"norte\" lleva mayúscula en \"el norte del reino\"?",
+        "default": "¿Los puntos cardinales llevan mayúscula?"
+      }
+    },
+    {
+      "id": "ma16b",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige la versión correcta.",
+      "sent": "Selecciona:",
+      "blanks": [
+        "La Semana Santa es en primavera.",
+        "La semana santa es en primavera.",
+        "La Semana santa es en primavera.",
+        "La semana Santa es en Primavera."
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Semana Santa</b>\" es una fiesta propia → mayúscula. \"<b>primavera</b>\" es una estación → minúscula."
+    },
+    {
+      "id": "ma17",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Los títulos de libros llevan mayúscula?",
+      "opts": [
+        "Solo la primera palabra y los nombres propios",
+        "Todas las palabras importantes",
+        "Solo el título completo en mayúsculas",
+        "No llevan mayúscula"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "En español, en los títulos de libros solo lleva mayúscula la <b>primera palabra y los nombres propios</b>: \"El señor de los anillos\"."
+    },
+    {
+      "id": "ma18",
+      "lv": 4,
+      "type": "crossword",
+      "clue": "Capital de España, siempre con mayúscula (6 letras)",
+      "answer": "MADRID",
+      "pts": 25,
+      "exp": "<b>Madrid</b> es nombre propio (ciudad capital). Siempre con mayúscula.",
+      "intro": {
+        "kpop": "La ciudad donde actuó BTS en España. 6 letras.",
+        "ballet": "Capital de España donde están los mejores teatros. 6 letras.",
+        "brainrot": "Capital de España donde vive Tralalero. 6 letras.",
+        "default": "Capital de España que siempre va con mayúscula (6 letras)."
+      }
+    },
+    {
+      "id": "ma19",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Las estaciones del año llevan mayúscula?",
+      "opts": [
+        "Sí, siempre",
+        "No, van en minúscula",
+        "Solo primavera y otoño",
+        "Solo en textos literarios"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "Las estaciones van en <b>minúscula</b>: primavera, verano, otoño, invierno."
+    },
+    {
+      "id": "ma20",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Se pone mayúscula después de los dos puntos?",
+      "opts": [
+        "Siempre",
+        "Nunca",
+        "Solo cuando sigue una cita textual o un nombre propio",
+        "Solo en cartas"
+      ],
+      "ok": 2,
+      "pts": 25,
+      "exp": "Después de los dos puntos, va mayúscula si sigue una <b>cita textual</b> o comienza un nuevo párrafo."
+    },
+    {
+      "id": "ma21",
+      "lv": 5,
+      "type": "wordsearch",
+      "q": "Busca estos nombres de países (siempre mayúscula):",
+      "words": [
+        "ESPANA",
+        "ITALIA",
+        "COREA",
+        "FRANCIA",
+        "BRASIL"
+      ],
+      "pts": 20,
+      "exp": "Los nombres de países son nombres propios: siempre con mayúscula."
+    },
+    {
+      "id": "ma22",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Las marcas comerciales llevan mayúscula?",
+      "opts": [
+        "No",
+        "Sí, porque son nombres propios",
+        "Solo si tienen más de dos palabras",
+        "Solo en publicidad"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "Las marcas comerciales son <b>nombres propios</b> y llevan mayúscula: Apple, Nike, Zara."
+    },
+    {
+      "id": "ma23",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige la versión correcta.",
+      "sent": "Selecciona la frase bien escrita:",
+      "blanks": [
+        "La onu y la Ue trabajan juntas.",
+        "La ONU y la UE trabajan juntas.",
+        "La O.N.U. y la U.E. trabajan juntas.",
+        "La onu y la ue trabajan juntas."
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "Las <b>siglas</b> se escriben en mayúscula y sin puntos: ONU, UE, OTAN."
+    },
+    {
+      "id": "ma24",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Se escribe con mayúscula \"rey\" en \"el rey de España\"?",
+      "opts": [
+        "Sí, siempre",
+        "No, es un cargo y va en minúscula",
+        "Solo cuando es el nombre Felipe VI",
+        "Solo en documentos oficiales"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "\"<b>rey</b>\" como cargo va en minúscula. Solo llevaría mayúscula si es un título que sustituye al nombre: \"el Rey (refiriéndose a Felipe VI específicamente)\"."
+    },
+    {
+      "id": "ma25",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuándo lleva mayúscula \"usted\"?",
+      "opts": [
+        "Siempre",
+        "Nunca",
+        "Solo cuando se abrevia como Ud. o Vd.",
+        "En textos formales"
+      ],
+      "ok": 2,
+      "pts": 25,
+      "exp": "\"Usted\" va en minúscula. Sus abreviaturas <b>Ud.</b> y <b>Vd.</b> sí llevan mayúscula por convención."
+    },
+    {
+      "id": "ma26",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Qué letra va al principio de una oración?",
+      "opts": [
+        "Minúscula",
+        "Mayúscula",
+        "Depende",
+        "La misma que la anterior"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "Siempre <b>mayúscula</b> al inicio de una oración, después de punto."
+    },
+    {
+      "id": "ma27",
+      "lv": 1,
+      "type": "fill",
+      "q": "Elige la versión correcta.",
+      "sent": "Selecciona:",
+      "blanks": [
+        "Me llamo Ana.",
+        "me llamo Ana.",
+        "Me llamo ana.",
+        "me llamo ana."
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Me llamo</b> → mayúscula al inicio. <b>Ana</b> → mayúscula por ser nombre propio."
+    },
+    {
+      "id": "ma28",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿\"España\" lleva mayúscula?",
+      "opts": [
+        "Sí, siempre",
+        "No, nunca",
+        "Solo cuando empieza la frase",
+        "Solo en geografía"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>España</b> es un nombre propio (país) y siempre lleva mayúscula."
+    },
+    {
+      "id": "ma29",
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige la opción correcta.",
+      "sent": "Selecciona:",
+      "blanks": [
+        "Mi cumpleaños es en enero.",
+        "Mi cumpleaños es en Enero.",
+        "mi cumpleaños es en enero.",
+        "Mi cumpleaños es En Enero."
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>enero</b>\" es un mes y va en minúscula. \"<b>Mi</b>\" empieza la frase → mayúscula."
+    },
+    {
+      "id": "ma30",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Los nombres de ríos llevan mayúscula?",
+      "opts": [
+        "No",
+        "Sí, son nombres propios",
+        "Solo el Nilo",
+        "Solo los ríos famosos"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "Los ríos son nombres propios: <b>el Ebro, el Amazonas, el Nilo</b> → siempre mayúscula."
+    },
+    {
+      "id": "ma31",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Qué palabra lleva mayúscula en \"me gusta el arte\"?",
+      "opts": [
+        "me",
+        "gusta",
+        "el",
+        "arte"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "<b>Me</b> lleva mayúscula porque es la primera palabra de la frase (después de punto)."
+    },
+    {
+      "id": "ma32",
+      "lv": 3,
+      "type": "fill",
+      "q": "Elige la versión correcta.",
+      "sent": "Selecciona:",
+      "blanks": [
+        "El doctor García trabaja en el hospital.",
+        "El Doctor García trabaja en el Hospital.",
+        "El Doctor garcía trabaja en el hospital.",
+        "el doctor García trabaja en el hospital."
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>doctor</b>\" es cargo → minúscula. \"<b>García</b>\" nombre propio → mayúscula. \"<b>hospital</b>\" → minúscula (no es nombre propio)."
+    },
+    {
+      "id": "ma33",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Qué letra usan las siglas como \"ONU\"?",
+      "opts": [
+        "Minúscula",
+        "Mayúscula",
+        "Alternadas",
+        "Cursiva"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "Las <b>siglas</b> se escriben en mayúscula: ONU, OTAN, OMS, FIFA."
+    },
+    {
+      "id": "ma34",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿\"Internet\" lleva mayúscula?",
+      "opts": [
+        "Sí, siempre",
+        "No, ya se usa en minúscula según la RAE desde 2014",
+        "A veces",
+        "Depende del contexto"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "Desde 2014, la RAE recomienda escribir <b>internet</b> en minúscula, como \"teléfono\" o \"televisión\"."
+    },
+    {
+      "id": "ma35",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige la versión correcta.",
+      "sent": "Selecciona:",
+      "blanks": [
+        "Hoy es lunes 3 de marzo.",
+        "Hoy es Lunes 3 de Marzo.",
+        "Hoy es lunes 3 de Marzo.",
+        "Hoy es Lunes 3 de marzo."
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>lunes</b>\" y \"<b>marzo</b>\" van en minúscula (día y mes). Solo \"Hoy\" lleva mayúscula por iniciar la frase."
+    },
+    {
+      "id": "ma36",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Los gentilicios (palabras como \"español\", \"francés\") llevan mayúscula?",
+      "opts": [
+        "Sí, siempre",
+        "No, van en minúscula",
+        "Solo si son adjetivos",
+        "Solo si son sustantivos"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "Los gentilicios van en <b>minúscula</b>: español, francés, japonés... a menos que inicien la frase."
+    },
+    {
+      "id": "ma37",
+      "lv": 5,
+      "type": "crossword",
+      "clue": "Nombre del planeta donde vivimos (6 letras, con mayúscula cuando es el planeta)",
+      "answer": "TIERRA",
+      "pts": 25,
+      "exp": "<b>La Tierra</b> (planeta) lleva mayúscula. \"la tierra del jardín\" (el suelo) → minúscula."
+    },
+    {
+      "id": "ma38",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Las asignaturas escolares llevan mayúscula?",
+      "opts": [
+        "Sí, siempre",
+        "No, a menos que sean nombres propios (como \"Lengua Española\")",
+        "Solo Matemáticas",
+        "Solo en el boletín"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "Las asignaturas van en minúscula: matemáticas, lengua... Solo si es el nombre oficial completo puede llevar mayúscula inicial."
+    },
+    {
+      "id": "ma39",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige la versión correcta.",
+      "sent": "Selecciona:",
+      "blanks": [
+        "El Premio Nobel de literatura se entrega en Estocolmo.",
+        "El premio Nobel de Literatura se entrega en Estocolmo.",
+        "El Premio Nobel de Literatura se entrega en estocolmo.",
+        "El Premio nobel de Literatura se entrega en Estocolmo."
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Premio Nobel</b>\" es un nombre propio de galardón → mayúscula. \"<b>literatura</b>\" → minúscula. \"<b>Estocolmo</b>\" es ciudad → mayúscula."
+    },
+    {
+      "id": "ma40",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Los nombres de enfermedades llevan mayúscula?",
+      "opts": [
+        "Sí, siempre",
+        "No, van en minúscula",
+        "Solo si son virus",
+        "Solo en diagnósticos médicos"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "Las enfermedades van en <b>minúscula</b>: gripe, diabetes, covid... Solo si llevan un nombre propio: \"enfermedad de Parkinson\" (Parkinson sí lleva mayúscula por ser apellido)."
+    },
+    {
+      "id": "ma41",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Después de \"?\" o \"!\" se escribe con mayúscula?",
+      "opts": [
+        "Siempre",
+        "Solo si empieza una nueva oración",
+        "Nunca",
+        "Solo \"!\""
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "Después de <b>? y !</b> se escribe con mayúscula si la siguiente frase es nueva. Si la frase continúa (tras coma), va en minúscula."
+    },
+    {
+      "id": "ma42",
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige la versión correcta.",
+      "sent": "Selecciona:",
+      "blanks": [
+        "Vivimos en el continente Europeo.",
+        "Vivimos en el continente europeo.",
+        "Vivimos en el Continente europeo.",
+        "vivimos en el continente europeo."
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "El continente es \"<b>europeo</b>\" (adjetivo, minúscula) o \"<b>Europa</b>\" (nombre propio, mayúscula). El nombre \"continente\" es común → minúscula."
+    },
+    {
+      "id": "ma43",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿\"dios\" lleva mayúscula en \"los dioses griegos\"?",
+      "opts": [
+        "Sí",
+        "No, en este caso es nombre común",
+        "Depende del dios",
+        "Solo Zeus"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "\"<b>dioses</b>\" en plural refiriéndose a múltiples divinidades → minúscula. \"Dios\" en singular referido al de una religión → mayúscula."
+    },
+    {
+      "id": "ma44",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Llevan mayúscula los apodos famosos?",
+      "opts": [
+        "No",
+        "Sí, porque funcionan como nombres propios",
+        "Solo si son motes oficiales",
+        "Solo en deportes"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "Los apodos funcionan como nombres propios: <b>el Greco, Ronaldinho, el Cordobés</b> → mayúscula."
+    },
+    {
+      "id": "ma45",
+      "lv": 3,
+      "type": "fill",
+      "q": "Elige la versión correcta.",
+      "sent": "Selecciona:",
+      "blanks": [
+        "El Greco fue un gran pintor.",
+        "El greco fue un gran pintor.",
+        "El greco Fue un gran pintor.",
+        "el Greco fue un gran pintor."
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>El Greco</b>\" es el apodo del pintor → nombre propio → mayúscula en ambas palabras."
+    },
+    {
+      "id": "ma46",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Las leyes y decretos llevan mayúscula?",
+      "opts": [
+        "No",
+        "Sí, cuando son el nombre oficial del documento",
+        "Solo si las firma el rey",
+        "Solo en textos jurídicos"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "Los documentos legales llevan mayúscula en su nombre oficial: \"<b>Ley de Educación</b>\", \"<b>Constitución Española</b>\"."
+    },
+    {
+      "id": "ma47",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige la versión correcta.",
+      "sent": "Selecciona:",
+      "blanks": [
+        "La Constitución Española fue aprobada en 1978.",
+        "La constitución española fue aprobada en 1978.",
+        "La Constitución española fue aprobada en 1978.",
+        "La constitución Española fue aprobada en 1978."
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Constitución Española</b>\" es el nombre oficial del documento → todas las palabras importantes con mayúscula."
+    },
+    {
+      "id": "ma48",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Las palabras de tratamiento abreviadas (Sr., Dr.) llevan mayúscula?",
+      "opts": [
+        "No, son minúsculas",
+        "Sí, las abreviaturas de tratamiento llevan mayúscula",
+        "Solo Sr.",
+        "Solo Dr."
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "Las <b>abreviaturas de tratamiento</b> llevan mayúscula: Sr., Sra., Dr., Dra., D., Dña."
+    },
+    {
+      "id": "ma49",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige la versión correcta.",
+      "sent": "Selecciona:",
+      "blanks": [
+        "El señor Pérez y la doctora Gómez.",
+        "El Señor Pérez y la Doctora Gómez.",
+        "El señor pérez y la doctora gómez.",
+        "El señor Pérez y La doctora Gómez."
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>señor</b>\" y \"<b>doctora</b>\" → minúscula (no son abreviaturas). \"<b>Pérez</b>\" y \"<b>Gómez</b>\" → mayúscula (nombres propios)."
+    },
+    {
+      "id": "ma50",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Los nombres de las guerras llevan mayúscula?",
+      "opts": [
+        "No",
+        "Sí, son nombres históricos propios",
+        "Solo la Segunda Guerra Mundial",
+        "Solo si fueron en Europa"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "Los nombres de guerras históricas llevan mayúscula: <b>Primera Guerra Mundial, Guerra de la Independencia</b>."
     }
   ]
 }

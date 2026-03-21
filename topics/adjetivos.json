@@ -3,7 +3,7 @@
     "id": "adjetivos",
     "name": "Adjetivos",
     "icon": "🎨",
-    "version": "1.0"
+    "version": "2.1"
   },
   "questions": [
     {
@@ -11,11 +11,11 @@
       "lv": 1,
       "type": "mcq",
       "intro": {
-        "kpop": "BTS tiene una canción bonita. ¿Cuál de estas palabras es un adjetivo?",
-        "ballet": "La bailarina tiene un traje elegante. ¿Cuál de estas palabras es adjetivo?",
-        "princesas": "Cenicienta es una princesa amable. ¿Cuál de estas palabras es adjetivo?",
-        "h2o": "Emma tiene poderes mágicos. ¿Cuál de estas palabras es adjetivo?",
-        "brainrot": "Tralalero es muy ruidoso. ¿Cuál de estas palabras es adjetivo?",
+        "kpop": "BTS tiene una canción bonita. ¿Cuál es el adjetivo?",
+        "ballet": "La bailarina tiene un traje elegante. ¿Cuál es el adjetivo?",
+        "princesas": "Cenicienta es muy amable. ¿Cuál es el adjetivo?",
+        "h2o": "Emma tiene poderes mágicos. ¿Cuál es el adjetivo?",
+        "brainrot": "Tralalero es muy ruidoso. ¿Cuál es el adjetivo?",
         "default": "¿Cuál de estas palabras es un adjetivo?"
       },
       "q": "¿Cuál de estas palabras es un adjetivo?",
@@ -41,7 +41,7 @@
         "h2o": [
           "sirena",
           "nadar",
-          "mágicos",
+          "mágico",
           "siempre"
         ],
         "brainrot": [
@@ -66,7 +66,7 @@
         "default": 2
       },
       "pts": 10,
-      "exp": "El <b>adjetivo</b> describe o califica al sustantivo. Responde a la pregunta: ¿cómo es?"
+      "exp": "El <b>adjetivo</b> describe o califica al sustantivo. Responde a: ¿cómo es?"
     },
     {
       "id": "adj02",
@@ -74,14 +74,13 @@
       "type": "fill",
       "intro": {
         "kpop": "Jimin baila de forma elegante. Completa: \"Mi hermana es muy _____ cuando baila.\"",
-        "ballet": "La profesora de ballet baila de forma elegante. Completa la frase.",
-        "princesas": "Cenicienta bailaba de forma elegante con el Príncipe. Completa la frase.",
-        "gymnastics": "La gimnasta ejecuta el ejercicio de forma elegante. Completa.",
-        "h2o": "Las sirenas nadan de forma elegante. Completa la frase.",
-        "brainrot": "Tralalero baila de forma elegante. Completa la frase.",
+        "ballet": "La profesora baila de forma elegante. Completa la frase.",
+        "princesas": "Cenicienta bailaba elegante. Completa: \"Mi hermana es muy _____ cuando baila.\"",
+        "h2o": "Las sirenas nadan elegante. Completa la frase.",
+        "brainrot": "Tralalero vuela elegante. Completa la frase.",
         "default": "Elige el adjetivo correcto."
       },
-      "q": "Elige el adjetivo correcto.",
+      "q": "Elige el adjetivo correcto para completar la frase.",
       "sent": "Mi hermana es muy _____ cuando baila.",
       "blanks": {
         "kpop": [
@@ -123,47 +122,21 @@
       },
       "ok": 0,
       "pts": 10,
-      "exp": "<b>Elegante</b> concuerda en género y número con \"hermana\" (femenino singular). No existe \"eleganto\" ni \"eleganta\"."
+      "exp": "<b>Elegante</b> es la forma correcta, invariable en género (vale para masculino y femenino)."
     },
     {
       "id": "adj03",
-      "lv": 2,
+      "lv": 1,
       "type": "mcq",
       "intro": {
-        "kpop": "BTS tiene fans felices. ¿Cuál es el plural de \"feliz\"?",
-        "ballet": "Las bailarinas están felices. ¿Cuál es el plural de \"feliz\"?",
-        "princesas": "Las princesas están felices. ¿Cuál es el plural de \"feliz\"?",
-        "h2o": "Las sirenas están felices. ¿Cuál es el plural de \"feliz\"?",
-        "brainrot": "Los personajes están felices. ¿Cuál es el plural de \"feliz\"?",
-        "default": "¿Cuál es el plural correcto del adjetivo \"feliz\"?"
-      },
-      "q": "¿Cuál es el plural correcto del adjetivo \"feliz\"?",
-      "opts": [
-        "felizes",
-        "feliss",
-        "felices",
-        "felizes"
-      ],
-      "ok": 2,
-      "pts": 15,
-      "exp": "<b>Felices</b>: el adjetivo \"feliz\" forma el plural en \"-ces\" (como lápiz → lápices). La Z cambia a C."
-    },
-    {
-      "id": "adj04",
-      "lv": 2,
-      "type": "mcq",
-      "intro": {
-        "kpop": "Jimin es un chico alto. ¿Cómo concuerda \"alto\" con \"chica\"?",
-        "ballet": "El bailarín es alto. La bailarina es _____. ¿Cómo concuerda el adjetivo?",
-        "princesas": "El príncipe es alto. La princesa es _____. ¿Cómo concuerda \"alto\"?",
-        "h2o": "Zane es alto. Emma es _____. ¿Cómo concuerda el adjetivo \"alto\"?",
-        "brainrot": "Tralalero es alto. La Giraffa es _____. ¿Cómo concuerda \"alto\"?",
+        "kpop": "Jimin es alto. Su hermana es _____. ¿Cómo concuerda?",
+        "ballet": "El bailarín es alto. La bailarina es _____. ¿Cómo concuerda?",
+        "princesas": "El príncipe es alto. La princesa es _____. ¿Cómo concuerda?",
+        "h2o": "Zane es alto. Emma es _____. ¿Cómo concuerda?",
+        "brainrot": "Tralalero es alto. La Giraffa es _____. ¿Cómo concuerda?",
         "default": "El chico es alto. La chica es _____."
       },
-      "q": {
-        "kpop": "¿Cómo concuerda el adjetivo \"alto\" con una chica?",
-        "default": "El chico es alto. La chica es _____."
-      },
+      "q": "¿Cómo concuerda \"alto\" con \"chica\"?",
       "opts": [
         "alto",
         "altos",
@@ -171,20 +144,113 @@
         "altas"
       ],
       "ok": 2,
-      "pts": 15,
-      "exp": "El adjetivo <b>concuerda</b> con el sustantivo en género y número. Chica (femenino singular) → <b>alta</b>."
+      "pts": 10,
+      "exp": "El adjetivo <b>concuerda</b> con el sustantivo en género y número. Chica (f. sing.) → <b>alta</b>."
+    },
+    {
+      "id": "adj04",
+      "lv": 1,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS tiene fans felices. ¿Cuál es el plural de \"feliz\"?",
+        "ballet": "Las bailarinas están felices. ¿Cuál es el plural de \"feliz\"?",
+        "princesas": "Las princesas están felices. ¿Cuál es el plural de \"feliz\"?",
+        "h2o": "Las sirenas están felices. ¿Cuál es el plural de \"feliz\"?",
+        "brainrot": "Los memes son felices. ¿Cuál es el plural de \"feliz\"?",
+        "default": "¿Cuál es el plural correcto de \"feliz\"?"
+      },
+      "q": "¿Cuál es el plural correcto de \"feliz\"?",
+      "opts": [
+        "felizes",
+        "feliss",
+        "felices",
+        "felizas"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "<b>Felices</b>: los adjetivos en -Z forman el plural en -ces. La Z cambia a C."
     },
     {
       "id": "adj05",
-      "lv": 3,
+      "lv": 1,
       "type": "mcq",
       "intro": {
-        "kpop": "BTS, Blackpink y Stray Kids son grupos _____. ¿Cuál es el adjetivo en plural masculino?",
-        "ballet": "Los bailarines y las bailarinas son talentosos. ¿Qué adjetivo concuerda con \"grupos mixtos\"?",
-        "princesas": "Los príncipes y las princesas son todos guapos. ¿Qué adjetivo concuerda aquí?",
-        "h2o": "Los chicos y las sirenas son amigos. ¿Qué adjetivo concuerda en el grupo mixto?",
-        "brainrot": "Tralalero y Bombardiro son famosos. ¿Qué adjetivo concuerda con un grupo mixto?",
-        "default": "¿Cuál es la concordancia de adjetivo con un grupo mixto (masculino + femenino)?"
+        "kpop": "En la letra de BTS: \"un estadio _____\". ¿Cuál califica?",
+        "ballet": "El teatro es _____. ¿Cuál de estos adjetivos califica cómo es?",
+        "princesas": "El castillo es _____. ¿Cuál de estos adjetivos califica?",
+        "h2o": "El océano es _____. ¿Cuál califica cómo es?",
+        "brainrot": "La batalla es _____. ¿Cuál califica cómo es?",
+        "default": "¿Qué adjetivo calificativo describe cómo ES algo?"
+      },
+      "q": "¿Qué adjetivo calificativo describe cómo ES algo?",
+      "opts": [
+        "enorme",
+        "aquel",
+        "este",
+        "algunos"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "Los adjetivos <b>calificativos</b> dicen cómo es algo: grande, rojo, bonito, enorme..."
+    },
+    {
+      "id": "adj06",
+      "lv": 1,
+      "type": "fill",
+      "intro": {
+        "kpop": "En el videoclip de BTS: \"El cielo de noche es _____\". ¿Cuál concuerda?",
+        "ballet": "El escenario de noche es _____. ¿Cuál concuerda con \"escenario\"?",
+        "princesas": "El castillo de noche es _____. ¿Cuál concuerda con \"castillo\"?",
+        "h2o": "El océano de noche es _____. ¿Cuál concuerda con \"océano\"?",
+        "brainrot": "El campo de batalla de noche es _____. ¿Cuál concuerda?",
+        "default": "Completa con el adjetivo correcto."
+      },
+      "q": "Completa con el adjetivo correcto.",
+      "sent": "El cielo de noche es _____ y lleno de estrellas.",
+      "blanks": [
+        "oscuro",
+        "oscura",
+        "oscuros",
+        "oscuras"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Oscuro</b>: concuerda con \"cielo\" (masculino singular). El adjetivo adopta el género del sustantivo."
+    },
+    {
+      "id": "adj07",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "La canción de BTS es _____. ¿Cuál es superlativo?",
+        "ballet": "La bailarina es _____. ¿Cuál de estos adjetivos es superlativo?",
+        "princesas": "El castillo es _____. ¿Cuál es superlativo?",
+        "h2o": "Los poderes de Emma son _____. ¿Cuál es superlativo?",
+        "brainrot": "El meme de Tralalero es _____. ¿Cuál es superlativo?",
+        "default": "¿Cuál es un adjetivo en grado superlativo?"
+      },
+      "q": "¿Cuál es un adjetivo en grado superlativo?",
+      "opts": [
+        "bueno",
+        "mejor",
+        "el mejor",
+        "buenísimo"
+      ],
+      "ok": 3,
+      "pts": 15,
+      "exp": "<b>Buenísimo</b> es el superlativo absoluto (terminación -ísimo). \"El mejor\" es superlativo relativo."
+    },
+    {
+      "id": "adj08",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS y BLACKPINK son _____. ¿En qué género y número va el adjetivo?",
+        "ballet": "Los bailarines y las bailarinas son _____. ¿En qué género va?",
+        "princesas": "Los príncipes y las princesas son _____. ¿En qué género va?",
+        "h2o": "Los chicos y las sirenas son _____. ¿En qué género va?",
+        "brainrot": "Tralalero y sus amigos son _____. ¿En qué género va?",
+        "default": "Con un grupo mixto, ¿en qué género va el adjetivo?"
       },
       "q": "Si hay un grupo mixto (chicos y chicas), el adjetivo va en:",
       "opts": [
@@ -194,25 +260,817 @@
         "femenino singular"
       ],
       "ok": 2,
-      "pts": 20,
-      "exp": "Con grupos mixtos (masculino + femenino), el adjetivo va en <b>masculino plural</b> por la regla de concordancia del español."
+      "pts": 15,
+      "exp": "Con grupos mixtos (m+f), el adjetivo va en <b>masculino plural</b> por convención del español."
     },
     {
-      "id": "adj06",
+      "id": "adj09",
+      "lv": 2,
+      "type": "fill",
+      "intro": {
+        "kpop": "El concierto de BTS fue _____. ¿Cuál es el superlativo de \"grande\"?",
+        "ballet": "El salón de ballet es _____. ¿Cuál es el superlativo de \"grande\"?",
+        "princesas": "El castillo es _____. ¿Cuál es el superlativo de \"grande\"?",
+        "h2o": "El océano es _____. ¿Cuál es el superlativo de \"grande\"?",
+        "brainrot": "La batalla fue _____. ¿Cuál es el superlativo de \"grande\"?",
+        "default": "Forma el superlativo de \"grande\"."
+      },
+      "q": "Forma el superlativo de \"grande\".",
+      "sent": "El superlativo de \"grande\" es \"_____\".",
+      "blanks": [
+        "grandísimo",
+        "grandisimo",
+        "grandissimo",
+        "grandíssimo"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Grandísimo</b>\": gran-dí-si-mo. Se añade -ísimo al adjetivo. La tilde recae en la sílaba -ÍSI-."
+    },
+    {
+      "id": "adj10",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "En la frase \"_____ concierto de BTS\". ¿Cuál es determinativo?",
+        "ballet": "En la frase \"_____ bailarina\". ¿Cuál es determinativo, no calificativo?",
+        "princesas": "En la frase \"_____ castillo\". ¿Cuál es determinativo?",
+        "h2o": "En la frase \"_____ sirena\". ¿Cuál es determinativo?",
+        "brainrot": "En la frase \"_____ meme\". ¿Cuál es determinativo?",
+        "default": "¿Cuál de estos adjetivos es determinativo (no calificativo)?"
+      },
+      "q": "¿Cuál de estos adjetivos es determinativo (no calificativo)?",
+      "opts": [
+        "rojo",
+        "bonito",
+        "aquel",
+        "enorme"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "Los adjetivos <b>determinativos</b> sitúan o determinan al sustantivo: este, ese, aquel, mi, tu..."
+    },
+    {
+      "id": "adj11",
+      "lv": 2,
+      "type": "wordsearch",
+      "q": "Busca estos adjetivos calificativos:",
+      "words": [
+        "BONITO",
+        "GRANDE",
+        "RAPIDO",
+        "FUERTE",
+        "ALEGRE"
+      ],
+      "pts": 15,
+      "exp": "Todos son adjetivos calificativos: dicen CÓMO ES el sustantivo al que acompañan."
+    },
+    {
+      "id": "adj12",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "La canción nueva de BTS es _____ que la anterior. ¿Cuál es el comparativo?",
+        "ballet": "La actuación de hoy es _____ que la de ayer. ¿Cuál es el comparativo?",
+        "princesas": "El hechizo es _____ que el de la vez anterior. ¿Cuál es el comparativo?",
+        "h2o": "Los poderes de Emma son _____ que antes. ¿Cuál es el comparativo?",
+        "brainrot": "La táctica de Tralalero es _____ que la de Bombardiro. ¿Cuál es el comparativo?",
+        "default": "¿Cuál es el grado comparativo de \"bueno\"?"
+      },
+      "q": "¿Cuál es el grado comparativo de \"bueno\"?",
+      "opts": [
+        "buenísimo",
+        "muy bueno",
+        "mejor",
+        "el mejor"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "\"<b>Mejor</b>\" es el comparativo irregular de \"bueno\". Los regulares se forman con \"más\" + adjetivo."
+    },
+    {
+      "id": "adj13",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS es inteligente. ¿Y una chica del grupo?",
+        "ballet": "La bailarina es inteligente. ¿Y el bailarín?",
+        "princesas": "La princesa es inteligente. ¿Y el príncipe?",
+        "h2o": "Emma es inteligente. ¿Y Zane?",
+        "brainrot": "Tralalero es inteligente. ¿Y la Giraffa?",
+        "default": "¿\"Inteligente\" es variable en género?"
+      },
+      "q": "El adjetivo \"inteligente\", ¿es variable en género?",
+      "opts": [
+        "Sí: inteligente/inteligenta",
+        "No: es invariable (inteligente)",
+        "Solo en plural",
+        "Depende del contexto"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "\"<b>Inteligente</b>\" es invariable en género: el chico inteligente / la chica inteligente. No existe \"inteligenta\"."
+    },
+    {
+      "id": "adj14",
+      "lv": 3,
+      "type": "fill",
+      "intro": {
+        "kpop": "BTS es valiente. Su antónimo es _____. ¿Cuál es?",
+        "ballet": "La bailarina es valiente. Su antónimo es _____. ¿Cuál es?",
+        "princesas": "La princesa es valiente. Su antónimo es _____. ¿Cuál es?",
+        "h2o": "Emma es valiente. Su antónimo es _____. ¿Cuál es?",
+        "brainrot": "Tralalero es valiente. Su antónimo es _____. ¿Cuál es?",
+        "default": "¿Cuál es el antónimo del adjetivo \"valiente\"?"
+      },
+      "q": "¿Cuál es el antónimo del adjetivo \"valiente\"?",
+      "sent": "El antónimo de \"valiente\" es \"_____\".",
+      "blanks": [
+        "cobarde",
+        "audaz",
+        "fuerte",
+        "atrevido"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Cobarde</b>\" es el antónimo de \"valiente\". Los antónimos son palabras de significado opuesto."
+    },
+    {
+      "id": "adj15",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Cuál de estas frases sobre BTS usa el adjetivo correctamente?",
+        "ballet": "¿Cuál de estas frases de ballet usa el adjetivo correctamente?",
+        "princesas": "¿Cuál de estas frases del cuento usa el adjetivo correctamente?",
+        "h2o": "¿Cuál de estas frases marina usa el adjetivo correctamente?",
+        "brainrot": "¿Cuál de estas frases de meme usa el adjetivo correctamente?",
+        "default": "¿Cuál de estas frases tiene el adjetivo en posición correcta?"
+      },
+      "q": "¿Cuál de estas frases tiene el adjetivo en posición correcta?",
+      "opts": [
+        "Un rojo coche",
+        "Un libro interesante",
+        "Bella princesa la",
+        "Una cantante talentosa la"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "En español, los adjetivos calificativos suelen ir <b>después</b> del sustantivo: \"un libro interesante\"."
+    },
+    {
+      "id": "adj16",
       "lv": 4,
       "type": "crossword",
       "intro": {
-        "kpop": "BTS canta canciones _____. El adjetivo de 7 letras sinónimo de \"bonito\" que empieza por H.",
-        "ballet": "El espectáculo fue _____ [adjetivo de 7 letras, sinónimo de bonito, empieza por H].",
-        "princesas": "El castillo era _____ [adjetivo de 7 letras, sinónimo de bonito, empieza por H].",
-        "h2o": "El océano es _____ [adjetivo de 7 letras, sinónimo de bonito, empieza por H].",
-        "brainrot": "El meme es _____ [adjetivo de 7 letras, sinónimo de bonito, empieza por H].",
         "default": "Rellena el crucigrama."
       },
-      "clue": "Adjetivo sinónimo de \"bonito\" (7 letras). Empieza por H.",
+      "clue": "Adjetivo sinónimo de \"bonito\" que empieza por H (7 letras)",
       "answer": "HERMOSO",
       "pts": 25,
-      "exp": "<b>Hermoso</b>: adjetivo calificativo que expresa belleza. Su femenino es \"hermosa\"."
+      "exp": "\"<b>Hermoso</b>\": adjetivo calificativo. Su femenino es \"hermosa\", plural \"hermosos/hermosas\"."
+    },
+    {
+      "id": "adj17",
+      "lv": 4,
+      "type": "mcq",
+      "intro": {
+        "kpop": "La actuación de BTS fue _____. ¿Cuál es el superlativo irregular de \"malo\"?",
+        "ballet": "La coreografía salió _____. ¿Cuál es el superlativo irregular de \"malo\"?",
+        "princesas": "El hechizo fue _____. ¿Cuál es el superlativo irregular de \"malo\"?",
+        "h2o": "El resultado fue _____. ¿Cuál es el superlativo irregular de \"malo\"?",
+        "brainrot": "La táctica fue _____. ¿Cuál es el superlativo irregular de \"malo\"?",
+        "default": "¿Cuál es el superlativo irregular de \"malo\"?"
+      },
+      "q": "¿Cuál es el superlativo irregular de \"malo\"?",
+      "opts": [
+        "malísimo",
+        "muy malo",
+        "peor",
+        "el peor"
+      ],
+      "ok": 2,
+      "pts": 25,
+      "exp": "\"<b>Peor</b>\" es el comparativo/superlativo irregular de \"malo\". \"Malísimo\" es el superlativo absoluto."
+    },
+    {
+      "id": "adj18",
+      "lv": 4,
+      "type": "fill",
+      "intro": {
+        "kpop": "El concierto de BTS era facilísimo de seguir. ¿Cuál es el superlativo de \"fácil\"?",
+        "ballet": "La coreografía era facilísima. ¿Cuál es el superlativo de \"fácil\"?",
+        "princesas": "El hechizo era facilísimo. ¿Cuál es el superlativo de \"fácil\"?",
+        "h2o": "El poder era facilísimo de usar. ¿Cuál es el superlativo de \"fácil\"?",
+        "brainrot": "La batalla era facilísima. ¿Cuál es el superlativo de \"fácil\"?",
+        "default": "Forma el superlativo absoluto de \"fácil\"."
+      },
+      "q": "Forma el superlativo absoluto de \"fácil\".",
+      "sent": "El superlativo absoluto de \"fácil\" es \"_____\".",
+      "blanks": [
+        "facilísimo",
+        "fácilísimo",
+        "facilissimo",
+        "facilíssimo"
+      ],
+      "ok": 0,
+      "pts": 25,
+      "exp": "\"<b>Facilísimo</b>\": fácil → fácil + ísimo = facilísimo. La tilde del adjetivo desaparece al añadir el sufijo."
+    },
+    {
+      "id": "adj19",
+      "lv": 4,
+      "type": "wordsearch",
+      "q": "Busca estos adjetivos en grado superlativo:",
+      "words": [
+        "FAMOSO",
+        "HERMOSO",
+        "VELOZ",
+        "AMABLE",
+        "FUERTE"
+      ],
+      "pts": 25,
+      "exp": "Todos son adjetivos calificativos. En grado superlativo absoluto se añade -ísimo/-ísima."
+    },
+    {
+      "id": "adj20",
+      "lv": 5,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS tiene ___ reputación. ¿Cuál es la forma correcta del adjetivo?",
+        "ballet": "El bailarín es ___ compañero. ¿Cuál es la forma correcta?",
+        "princesas": "El príncipe es ___ gobernante. ¿Cuál es la forma correcta?",
+        "h2o": "Zane es ___ amigo. ¿Cuál es la forma correcta?",
+        "brainrot": "Tralalero es ___ luchador. ¿Cuál es la forma correcta?",
+        "default": "¿Cuál de estas oraciones usa correctamente el adjetivo \"buen\"?"
+      },
+      "q": "¿Cuál de estas oraciones usa correctamente el adjetivo \"buen\"?",
+      "opts": [
+        "Es un buen chico.",
+        "Es un chico buen.",
+        "El chico es buen.",
+        "Buen el chico es."
+      ],
+      "ok": 0,
+      "pts": 30,
+      "exp": "\"<b>Buen</b>\" es la forma apocopada de \"bueno\" cuando va delante de un sustantivo masculino singular."
+    },
+    {
+      "id": "adj21",
+      "lv": 5,
+      "type": "fill",
+      "intro": {
+        "kpop": "BTS es un ___ grupo. ¿Cuándo se usa \"gran\" en lugar de \"grande\"?",
+        "ballet": "Es una ___ bailarina. ¿Cuándo se usa \"gran\"?",
+        "princesas": "Es una ___ princesa. ¿Cuándo se usa \"gran\"?",
+        "h2o": "Es un ___ poder. ¿Cuándo se usa \"gran\"?",
+        "brainrot": "Es un ___ guerrero. ¿Cuándo se usa \"gran\"?",
+        "default": "¿Cuándo se usa \"gran\" en lugar de \"grande\"?"
+      },
+      "q": "¿Cuándo se usa \"gran\" en lugar de \"grande\"?",
+      "sent": "\"Gran\" se usa delante de un sustantivo _____ singular.",
+      "blanks": [
+        "masculino o femenino",
+        "solo masculino",
+        "solo femenino",
+        "plural"
+      ],
+      "ok": 0,
+      "pts": 30,
+      "exp": "\"<b>Gran</b>\" (apócope de \"grande\") se usa ante sustantivos singulares de cualquier género: un gran día / una gran actriz."
+    },
+    {
+      "id": "adj22",
+      "lv": 5,
+      "type": "crossword",
+      "intro": {
+        "default": "Rellena el crucigrama."
+      },
+      "clue": "Adjetivo que significa \"capaz de volar\" (6 letras)",
+      "answer": "VOLADOR",
+      "pts": 30,
+      "exp": "\"<b>Volador</b>\": derivado del verbo \"volar\". Es un adjetivo calificativo. Su femenino: \"voladora\"."
+    },
+    {
+      "id": "adj23",
+      "lv": 5,
+      "type": "mcq",
+      "intro": {
+        "kpop": "Los trajes del concierto de BTS son de color _____. ¿Cuál es invariable?",
+        "ballet": "Los tutús son de color _____. ¿Cuál es invariable en número?",
+        "princesas": "Los mantos del castillo son de color _____. ¿Cuál es invariable?",
+        "h2o": "Las aletas de las sirenas son de color _____. ¿Cuál es invariable?",
+        "brainrot": "Los trajes son de color _____. ¿Cuál es invariable en número?",
+        "default": "¿Cuál de estos adjetivos es invariable en número?"
+      },
+      "q": "¿Cuál de estos adjetivos es invariable en número?",
+      "opts": [
+        "azul → azules",
+        "marrón → marrones",
+        "naranja → naranja",
+        "verde → verdes"
+      ],
+      "ok": 2,
+      "pts": 30,
+      "exp": "Los colores que son también sustantivos (naranja, rosa, malva...) son <b>invariables</b>: \"zapatos naranja\" (no \"naranjas\")."
+    },
+    {
+      "id": "adj24",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál es el plural de \"azul\"?",
+      "opts": [
+        "azules",
+        "azuls",
+        "azulos",
+        "azulas"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Azules</b>\": adjetivos terminados en -L hacen el plural con -ES.",
+      "intro": {
+        "kpop": "Los camisetas azules de BTS. ¿Cuál es el plural de \"azul\"?",
+        "default": "¿Cuál es el plural de \"azul\"?"
+      }
+    },
+    {
+      "id": "adj25",
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige la concordancia.",
+      "sent": "La película es muy _____ .",
+      "blanks": [
+        "interesante",
+        "interesantes",
+        "interesanta",
+        "interesanto"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Interesante</b>\": singular. El adjetivo \"interesante\" no cambia en género.",
+      "intro": {
+        "kpop": "La canción de BTS es muy _____. ¿Qué forma va?",
+        "default": "¿Qué forma del adjetivo concuerda con \"la película\"?"
+      }
+    },
+    {
+      "id": "adj26",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál es una pareja de adjetivos antónimos?",
+      "opts": [
+        "grande-enorme",
+        "rápido-veloz",
+        "alto-bajo",
+        "bonito-hermoso"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Alto-bajo</b>\" son antónimos: significados opuestos.",
+      "intro": {
+        "kpop": "¿Cuál de estas es pareja de adjetivos con significados contrarios?",
+        "default": "¿Cuál es una pareja de adjetivos antónimos?"
+      }
+    },
+    {
+      "id": "adj27",
+      "lv": 3,
+      "type": "fill",
+      "q": "Elige la forma correcta del adjetivo.",
+      "sent": "El rey y la reina son muy _____.",
+      "blanks": [
+        "bondadosos",
+        "bondadosas",
+        "bondadoso",
+        "bondadosa"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Bondadosos</b>\": grupo mixto → masculino plural.",
+      "intro": {
+        "princesas": "El príncipe y la princesa son muy _____. ¿Qué forma va?",
+        "default": "Con un grupo mixto (rey y reina), ¿qué forma del adjetivo se usa?"
+      }
+    },
+    {
+      "id": "adj28",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál es el superlativo de \"malo\"?",
+      "opts": [
+        "malísimo / pésimo",
+        "más malo",
+        "el peor",
+        "muy malo"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Malísimo</b>\" o \"<b>pésimo</b>\": superlativos absolutos de \"malo\".",
+      "intro": {
+        "kpop": "Una crítica malísima. ¿Cuál es el superlativo absoluto de \"malo\"?",
+        "default": "¿Cuál es el superlativo absoluto de \"malo\"?"
+      }
+    },
+    {
+      "id": "adj29",
+      "lv": 4,
+      "type": "fill",
+      "q": "Identifica el tipo de adjetivo.",
+      "sent": "En \"tres libros\", \"tres\" es un adjetivo _____.",
+      "blanks": [
+        "numeral cardinal",
+        "calificativo",
+        "posesivo",
+        "demostrativo"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Tres</b>\" es numeral cardinal: indica el número exacto.",
+      "intro": {
+        "kpop": "BTS tiene siete miembros. ¿Qué tipo de adjetivo es \"siete\"?",
+        "default": "¿Qué tipo de adjetivo es \"tres\" en \"tres libros\"?"
+      }
+    },
+    {
+      "id": "adj30",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál es el comparativo de igualdad?",
+      "opts": [
+        "más... que",
+        "tan... como",
+        "el/la más",
+        "menos... que"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "\"<b>Tan... como</b>\": comparativo de igualdad.",
+      "intro": {
+        "kpop": "BTS es tan talentoso como trabajador. ¿Cuál es el comparativo de igualdad?",
+        "default": "¿Cuál es el comparativo de igualdad?"
+      }
+    },
+    {
+      "id": "adj31",
+      "lv": 4,
+      "type": "wordsearch",
+      "q": "Busca estos adjetivos calificativos:",
+      "words": [
+        "BONITO",
+        "RAPIDO",
+        "GRANDE",
+        "PEQUENO",
+        "FUERTE"
+      ],
+      "pts": 20,
+      "exp": "Los adjetivos calificativos expresan cualidades de los sustantivos."
+    },
+    {
+      "id": "adj32",
+      "lv": 5,
+      "type": "mcq",
+      "q": "Un adjetivo \"epiceno\" es aquel que...",
+      "opts": [
+        "cambia según el género",
+        "tiene la misma forma para masculino y femenino",
+        "solo existe en masculino",
+        "solo existe en femenino"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "Los adjetivos <b>epicenos</b> no cambian en género: \"un cantante feliz\" / \"una cantante feliz\".",
+      "intro": {
+        "default": "¿Qué es un adjetivo epiceno?"
+      }
+    },
+    {
+      "id": "adj33",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál es el plural de \"azul\"?",
+      "opts": [
+        "azules",
+        "azuls",
+        "azulos",
+        "azulas"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Azules</b>\": terminado en consonante (-L) → añadir -ES.",
+      "intro": {
+        "kpop": "Las camisetas azules de BTS. ¿Cuál es el plural de \"azul\"?",
+        "default": "¿Cuál es el plural de \"azul\"?"
+      }
+    },
+    {
+      "id": "adj34",
+      "lv": 2,
+      "type": "fill",
+      "q": "Elige la concordancia.",
+      "sent": "La canción es muy _____ .",
+      "blanks": [
+        "interesante",
+        "interesantes",
+        "interesanta",
+        "interesanto"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Interesante</b>\": singular. No cambia en género.",
+      "intro": {
+        "kpop": "La canción de BTS es muy _____. ¿Qué forma va?",
+        "default": "¿Qué forma del adjetivo concuerda con \"la canción\"?"
+      }
+    },
+    {
+      "id": "adj35",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál es una pareja de adjetivos antónimos?",
+      "opts": [
+        "grande-enorme",
+        "rápido-veloz",
+        "alto-bajo",
+        "bonito-hermoso"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Alto-bajo</b>\": antónimos.",
+      "intro": {
+        "default": "¿Cuál es una pareja de adjetivos antónimos?"
+      }
+    },
+    {
+      "id": "adj36",
+      "lv": 3,
+      "type": "fill",
+      "q": "Elige la forma correcta.",
+      "sent": "El rey y la reina son muy _____.",
+      "blanks": [
+        "bondadosos",
+        "bondadosas",
+        "bondadoso",
+        "bondadosa"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Bondadosos</b>\": grupo mixto → masculino plural.",
+      "intro": {
+        "princesas": "El príncipe y la princesa son muy _____.",
+        "default": "Con un grupo mixto, ¿qué forma del adjetivo se usa?"
+      }
+    },
+    {
+      "id": "adj37",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál es el superlativo de \"malo\"?",
+      "opts": [
+        "malísimo / pésimo",
+        "más malo",
+        "el peor",
+        "muy malo"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Malísimo / pésimo</b>\": superlativos absolutos de \"malo\".",
+      "intro": {
+        "default": "¿Cuál es el superlativo absoluto de \"malo\"?"
+      }
+    },
+    {
+      "id": "adj38",
+      "lv": 4,
+      "type": "fill",
+      "q": "Identifica el tipo de adjetivo.",
+      "sent": "En \"tres libros\", \"tres\" es un adjetivo _____.",
+      "blanks": [
+        "numeral cardinal",
+        "calificativo",
+        "posesivo",
+        "demostrativo"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Tres</b>\" es numeral cardinal.",
+      "intro": {
+        "kpop": "BTS tiene siete miembros. ¿Qué tipo de adjetivo es \"siete\"?",
+        "default": "¿Qué tipo de adjetivo es \"tres\"?"
+      }
+    },
+    {
+      "id": "adj39",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál es el comparativo de igualdad?",
+      "opts": [
+        "más... que",
+        "tan... como",
+        "el/la más",
+        "menos... que"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "\"<b>Tan... como</b>\": comparativo de igualdad.",
+      "intro": {
+        "kpop": "BTS es tan bueno como Blackpink. ¿Cuál es el comparativo de igualdad?",
+        "default": "¿Cuál es el comparativo de igualdad?"
+      }
+    },
+    {
+      "id": "adj40",
+      "lv": 4,
+      "type": "wordsearch",
+      "q": "Busca estos adjetivos calificativos:",
+      "words": [
+        "BONITO",
+        "RAPIDO",
+        "GRANDE",
+        "PEQUENO",
+        "FUERTE"
+      ],
+      "pts": 20,
+      "exp": "Los adjetivos calificativos expresan cualidades de los sustantivos."
+    },
+    {
+      "id": "adj41",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras es un adjetivo?",
+      "opts": [
+        "rojo",
+        "mesa",
+        "correr",
+        "siempre"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Rojo</b>\" es un adjetivo: describe el color.",
+      "intro": {
+        "kpop": "En \"videoclip rojo de BTS\", ¿cuál es el adjetivo?",
+        "default": "¿Cuál de estas palabras es un adjetivo?"
+      }
+    },
+    {
+      "id": "adj42",
+      "lv": 1,
+      "type": "fill",
+      "q": "Elige el adjetivo de la frase.",
+      "sent": "En \"el gato negro duerme\", el adjetivo es _____.",
+      "blanks": [
+        "negro",
+        "gato",
+        "duerme",
+        "el"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Negro</b>\" es el adjetivo: describe el color del gato.",
+      "intro": {
+        "default": "¿Cuál es el adjetivo en \"el gato negro\"?"
+      }
+    },
+    {
+      "id": "adj43",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿Cuál es el femenino de \"hablador\"?",
+      "opts": [
+        "habladora",
+        "habladore",
+        "habladorín",
+        "habla"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Habladora</b>\": -OR → -ORA en femenino.",
+      "intro": {
+        "kpop": "La chica habladora de la academia de BTS. ¿Cuál es el femenino?",
+        "default": "¿Cuál es el femenino de \"hablador\"?"
+      }
+    },
+    {
+      "id": "adj44",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Qué tipo de adjetivo es \"su\" en \"su mochila\"?",
+      "opts": [
+        "Calificativo",
+        "Demostrativo",
+        "Posesivo",
+        "Numeral"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Su</b>\" es posesivo: indica pertenencia.",
+      "intro": {
+        "kpop": "En \"su canción favorita de BTS\", ¿qué tipo de adjetivo es \"su\"?",
+        "default": "¿Qué tipo de adjetivo es \"su\"?"
+      }
+    },
+    {
+      "id": "adj45",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál de estos adjetivos es invariable en género?",
+      "opts": [
+        "rojo",
+        "grande",
+        "alto",
+        "azul"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"<b>Grande</b>\" no cambia en género: \"un niño grande / una niña grande\".",
+      "intro": {
+        "kpop": "En \"grupo grande de BTS\" y \"fandom grande\", ¿cuál es invariable en género?",
+        "default": "¿Cuál de estos adjetivos es invariable en género?"
+      }
+    },
+    {
+      "id": "adj46",
+      "lv": 4,
+      "type": "fill",
+      "q": "Elige la forma correcta.",
+      "sent": "La bailarina es la _____ de toda la academia.",
+      "blanks": [
+        "mejor",
+        "buena",
+        "buenísima",
+        "óptima"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Mejor</b>\": superlativo relativo de superioridad (la mejor dentro del grupo).",
+      "intro": {
+        "ballet": "La bailarina es la _____ de toda la academia. ¿Qué forma va?",
+        "default": "¿Cuál es el superlativo relativo de superioridad de \"buena\"?"
+      }
+    },
+    {
+      "id": "adj47",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál es el comparativo de inferioridad?",
+      "opts": [
+        "tan... como",
+        "más... que",
+        "menos... que",
+        "el/la más"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "\"<b>Menos... que</b>\": comparativo de inferioridad.",
+      "intro": {
+        "default": "¿Cuál es el comparativo de inferioridad?"
+      }
+    },
+    {
+      "id": "adj48",
+      "lv": 5,
+      "type": "fill",
+      "q": "Elige el grado del adjetivo.",
+      "sent": "En \"este alumno es muy listo\", \"muy listo\" es el grado _____.",
+      "blanks": [
+        "positivo con intensificador",
+        "comparativo",
+        "superlativo absoluto",
+        "superlativo relativo"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Muy listo</b>\": grado positivo con el adverbio \"muy\" intensificando.",
+      "intro": {
+        "default": "¿Qué grado del adjetivo es \"muy listo\"?"
+      }
+    },
+    {
+      "id": "adj49",
+      "lv": 5,
+      "type": "crossword",
+      "clue": "Adjetivo con tilde sinónimo de \"público\" con prefijo \"pré-\" (7 letras)",
+      "answer": "PREVIO",
+      "pts": 25,
+      "exp": "\"<b>Previo</b>\": significa que va antes o delante. Del latín \"previus\"."
+    },
+    {
+      "id": "adj50",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Los adjetivos demostrativos señalan...?",
+      "opts": [
+        "Cualidades del sustantivo",
+        "La posición del sustantivo respecto al hablante",
+        "La cantidad del sustantivo",
+        "La pertenencia del sustantivo"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "Los adjetivos <b>demostrativos</b> señalan la posición: este (cerca), ese (distancia media), aquel (lejos).",
+      "intro": {
+        "kpop": "En \"este concierto de BTS\" vs \"ese concierto\" vs \"aquel concierto\", ¿qué señalan?",
+        "default": "¿Los adjetivos demostrativos señalan...?"
+      }
     }
   ]
 }

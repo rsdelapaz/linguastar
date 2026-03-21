@@ -3,7 +3,7 @@
     "id": "compuestas",
     "name": "Palabras Compuestas",
     "icon": "🧩",
-    "version": "1.0"
+    "version": "2.0"
   },
   "questions": [
     {
@@ -11,11 +11,11 @@
       "lv": 1,
       "type": "mcq",
       "intro": {
-        "kpop": "BTS tiene un paraguas en el videoclip. ¿De qué dos palabras viene \"paraguas\"?",
-        "ballet": "La bailarina usa el paraguas en el escenario. ¿De qué dos palabras viene?",
-        "princesas": "Cenicienta usó un paraguas en la lluvia. ¿De qué dos palabras viene \"paraguas\"?",
-        "h2o": "Las sirenas vieron un paraguas humano. ¿De qué dos palabras viene?",
-        "brainrot": "Tralalero tiene un paraguas mágico. ¿De qué dos palabras viene \"paraguas\"?",
+        "kpop": "BTS usó un paraguas en el videoclip. ¿De qué dos palabras viene?",
+        "ballet": "La bailarina usó un paraguas tras el ensayo. ¿De qué dos palabras viene?",
+        "princesas": "Cenicienta usó un paraguas en la lluvia. ¿De qué dos palabras viene?",
+        "h2o": "Las sirenas vieron un paraguas. ¿De qué dos palabras viene?",
+        "brainrot": "Tralalero tiene un paraguas mágico. ¿De qué dos palabras viene?",
         "default": "¿De qué dos palabras viene \"paraguas\"?"
       },
       "q": "¿De qué dos palabras viene \"paraguas\"?",
@@ -23,60 +23,202 @@
         "para + agua",
         "par + aguas",
         "para + guas",
-        "parag + uas"
+        "p + araguas"
       ],
       "ok": 0,
       "pts": 10,
-      "exp": "\"<b>Paraguas</b>\" = para (verbo) + aguas. Es una palabra compuesta: dos palabras unidas forman una nueva con significado propio."
+      "exp": "\"<b>Paraguas</b>\" = para (verbo) + aguas. Sirve para protegerse del agua de la lluvia."
     },
     {
       "id": "cp02",
       "lv": 1,
       "type": "mcq",
       "intro": {
-        "kpop": "El guardarropa del estudio de BTS tiene muchos abrigos. ¿De qué viene \"guardarropa\"?",
-        "ballet": "El guardarropa del teatro tiene los trajes. ¿De qué viene \"guardarropa\"?",
-        "princesas": "El guardarropa del castillo es enorme. ¿De qué viene \"guardarropa\"?",
-        "brainrot": "Cappuccino tiene un guardarropa lleno de ropa. ¿De qué viene esa palabra?",
-        "default": "¿De qué dos palabras viene \"guardarropa\"?"
-      },
-      "q": "¿De qué dos palabras viene \"guardarropa\"?",
-      "opts": [
-        "guarda + ropa",
-        "guard + arropa",
-        "guardar + opa",
-        "guardarr + opa"
-      ],
-      "ok": 0,
-      "pts": 10,
-      "exp": "\"<b>Guardarropa</b>\" = guardar + ropa. El lugar donde se guardan las ropas."
-    },
-    {
-      "id": "cp03",
-      "lv": 2,
-      "type": "fill",
-      "intro": {
-        "kpop": "El baloncesto es el deporte favorito de un idol. ¿De qué dos palabras viene \"baloncesto\"?",
-        "ballet": "La bailarina practica baloncesto como deporte alternativo. ¿De qué viene \"baloncesto\"?",
-        "princesas": "Los guardias del castillo juegan al baloncesto. ¿De qué viene \"baloncesto\"?",
-        "brainrot": "Tralalero juega al baloncesto. ¿De qué dos palabras viene \"baloncesto\"?",
+        "kpop": "BTS juega al baloncesto. ¿De qué dos palabras viene?",
+        "ballet": "Las bailarinas ven baloncesto. ¿De qué dos palabras viene \"baloncesto\"?",
+        "princesas": "En el castillo juegan al baloncesto. ¿De qué dos palabras viene?",
+        "h2o": "Zane juega al baloncesto. ¿De qué dos palabras viene \"baloncesto\"?",
+        "brainrot": "Tralalero juega al baloncesto. ¿De qué dos palabras viene?",
         "default": "¿De qué dos palabras viene \"baloncesto\"?"
       },
       "q": "¿De qué dos palabras viene \"baloncesto\"?",
-      "sent": "\"Baloncesto\" viene de _____ + cesto.",
+      "opts": [
+        "balo + cesto",
+        "balón + cesto",
+        "bal + oncesto",
+        "balon + zesto"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "\"<b>Balón + cesto</b>\" = baloncesto. El deporte donde se mete el balón en el cesto."
+    },
+    {
+      "id": "cp03",
+      "lv": 1,
+      "type": "fill",
+      "intro": {
+        "kpop": "En el jardín de BTS hay girasoles. ¿De qué viene \"girasol\"?",
+        "ballet": "El decorado del ballet tiene girasoles. ¿De qué viene \"girasol\"?",
+        "princesas": "En el jardín del castillo hay girasoles. ¿De qué viene?",
+        "h2o": "Las sirenas vieron girasoles. ¿De qué viene \"girasol\"?",
+        "brainrot": "Tralalero plantó girasoles. ¿De qué viene \"girasol\"?",
+        "default": "¿De qué viene la palabra \"girasol\"?"
+      },
+      "q": "¿De qué viene \"girasol\"?",
+      "sent": "La palabra \"girasol\" viene de _____ + sol.",
       "blanks": [
-        "balón",
-        "balo",
-        "bal",
-        "balonc"
+        "girar",
+        "gira",
+        "girando",
+        "giró"
       ],
       "ok": 0,
-      "pts": 15,
-      "exp": "\"<b>Balón + cesto</b>\" = baloncesto. Es el deporte donde se mete un balón en un cesto."
+      "pts": 10,
+      "exp": "\"<b>Girar + sol</b>\" = girasol. La flor que siempre gira su cabeza hacia el sol."
     },
     {
       "id": "cp04",
-      "lv": 3,
+      "lv": 1,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Qué es una palabra compuesta como las que usa BTS en sus títulos?",
+        "ballet": "¿Qué es una palabra compuesta en el vocabulario de ballet?",
+        "princesas": "¿Qué es una palabra compuesta en los cuentos?",
+        "h2o": "¿Qué es una palabra compuesta en el vocabulario marino?",
+        "brainrot": "¿Qué es una palabra compuesta en el vocabulario de los memes?",
+        "default": "¿Qué es una palabra compuesta?"
+      },
+      "q": "¿Qué es una palabra compuesta?",
+      "opts": [
+        "Una palabra con muchas sílabas",
+        "Una palabra formada por dos o más palabras",
+        "Una palabra con prefijo",
+        "Una palabra muy larga"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "Una <b>palabra compuesta</b> se forma uniendo dos o más palabras: para+aguas, porta+folios..."
+    },
+    {
+      "id": "cp05",
+      "lv": 1,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS necesita un portavoz. ¿Cuál de estas es una palabra compuesta?",
+        "ballet": "La academia tiene un portavoz. ¿Cuál de estas es una palabra compuesta?",
+        "princesas": "El castillo tiene un portavoz. ¿Cuál de estas es una palabra compuesta?",
+        "h2o": "El océano necesita un portavoz. ¿Cuál de estas es una palabra compuesta?",
+        "brainrot": "Tralalero es el portavoz. ¿Cuál de estas es una palabra compuesta?",
+        "default": "¿Cuál de estas es una palabra compuesta?"
+      },
+      "q": "¿Cuál de estas es una palabra compuesta?",
+      "opts": [
+        "cantar",
+        "cantante",
+        "portavoz",
+        "cantaba"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "\"<b>Portavoz</b>\" = porta + voz. Es una palabra compuesta: quien lleva (porta) la voz de un grupo."
+    },
+    {
+      "id": "cp06",
+      "lv": 1,
+      "type": "fill",
+      "intro": {
+        "kpop": "En el reino de BTS hay un guardabosques. ¿De qué viene?",
+        "ballet": "En el bosque del ballet hay un guardabosques. ¿De qué viene?",
+        "princesas": "Blancanieves tiene un guardabosques. ¿De qué viene?",
+        "h2o": "Cerca de Mako hay un guardabosques. ¿De qué viene?",
+        "brainrot": "Bombardiro es un guardabosques. ¿De qué viene?",
+        "default": "¿De qué dos palabras viene \"guardabosques\"?"
+      },
+      "q": "¿De qué dos palabras viene \"guardabosques\"?",
+      "sent": "La palabra \"guardabosques\" viene de _____ + bosques.",
+      "blanks": [
+        "guardar",
+        "guarda",
+        "guardado",
+        "guardando"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Guardar + bosques</b>\" = guardabosques. La persona que cuida y protege los bosques."
+    },
+    {
+      "id": "cp07",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "En la cocina de BTS hay un sacacorchos. ¿De qué viene?",
+        "ballet": "En el catering del ballet hay un sacacorchos. ¿De qué viene?",
+        "princesas": "En la cocina del castillo hay un sacacorchos. ¿De qué viene?",
+        "h2o": "Los humanos usan un sacacorchos. ¿De qué viene?",
+        "brainrot": "Cappuccino usa un sacacorchos. ¿De qué viene \"sacacorchos\"?",
+        "default": "¿De qué dos palabras viene \"sacacorchos\"?"
+      },
+      "q": "¿De qué dos palabras viene \"sacacorchos\"?",
+      "opts": [
+        "saca + corchos",
+        "sacar + corchos",
+        "sac + acorchos",
+        "saca + cor + chos"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"<b>Sacar + corchos</b>\" = sacacorchos. El utensilio que saca los corchos de las botellas."
+    },
+    {
+      "id": "cp08",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "En el puerto de Busan, BTS vio el rompeolas. ¿Cuál es la compuesta?",
+        "ballet": "En el puerto de ballet hay un rompeolas. ¿Cuál de estas es compuesta?",
+        "princesas": "El castillo tiene un rompeolas. ¿Cuál de estas es compuesta?",
+        "h2o": "Las sirenas nadan junto al rompeolas. ¿Cuál de estas es compuesta?",
+        "brainrot": "Tralalero cruzó el rompeolas. ¿Cuál de estas es compuesta?",
+        "default": "¿Cuál de estas es una palabra compuesta?"
+      },
+      "q": "¿Cuál de estas es una palabra compuesta?",
+      "opts": [
+        "amigo",
+        "amistad",
+        "rompeolas",
+        "amistoso"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Rompeolas</b>\" = romper + olas. La estructura que rompe las olas del mar en los puertos."
+    },
+    {
+      "id": "cp09",
+      "lv": 2,
+      "type": "fill",
+      "intro": {
+        "kpop": "En el apartamento de BTS hay un lavaplatos. ¿De qué viene?",
+        "ballet": "En la cocina del teatro hay un lavaplatos. ¿De qué viene?",
+        "princesas": "En la cocina del castillo hay un lavaplatos. ¿De qué viene?",
+        "h2o": "Los humanos inventaron el lavaplatos. ¿De qué viene?",
+        "brainrot": "Cappuccino limpia con el lavaplatos. ¿De qué viene?",
+        "default": "¿De qué viene la palabra \"lavaplatos\"?"
+      },
+      "q": "¿De qué viene \"lavaplatos\"?",
+      "sent": "La palabra \"lavaplatos\" viene de _____ + platos.",
+      "blanks": [
+        "lavar",
+        "lava",
+        "lavando",
+        "lavado"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Lavar + platos</b>\" = lavaplatos. La máquina (o persona) que lava los platos."
+    },
+    {
+      "id": "cp10",
+      "lv": 2,
       "type": "wordsearch",
       "q": "Busca estas palabras compuestas:",
       "words": [
@@ -84,23 +226,792 @@
         "GIRASOL",
         "LAVAPLATOS",
         "ROMPEOLAS",
-        "SACACORCHOS"
+        "PORTAVOZ"
       ],
-      "pts": 20,
-      "exp": "Todas son palabras compuestas: ciempiés = cien+piés, girasol = girar+sol..."
+      "pts": 15,
+      "exp": "Todas son palabras compuestas: ciempiés=cien+piés, girasol=girar+sol..."
     },
     {
-      "id": "cp05",
+      "id": "cp11",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Cuál de estas compuestas se escribe separada como en los subtítulos de BTS?",
+        "ballet": "¿Cuál de estas compuestas se escribe separada en el mundo del ballet?",
+        "princesas": "¿Cuál de estas compuestas se escribe separada en el cuento?",
+        "h2o": "¿Cuál de estas compuestas se escribe separada en el mundo marino?",
+        "brainrot": "¿Cuál de estas compuestas se escribe separada en los memes?",
+        "default": "¿Cuál de estas palabras compuestas se escribe en dos palabras separadas?"
+      },
+      "q": "¿Cuál de estas palabras compuestas se escribe en dos palabras separadas?",
+      "opts": [
+        "guardabosques",
+        "rompeolas",
+        "fin de semana",
+        "portafolios"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "En español, algunas palabras compuestas se escriben separadas: \"<b>fin de semana</b>\", \"hombre rana\"..."
+    },
+    {
+      "id": "cp12",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS recibió cartas y usó un abrecartas. ¿De qué viene?",
+        "ballet": "La directora usó un abrecartas. ¿De qué viene?",
+        "princesas": "El rey usó un abrecartas para abrir la carta. ¿De qué viene?",
+        "h2o": "La científica usó un abrecartas. ¿De qué viene?",
+        "brainrot": "Tralalero usó un abrecartas. ¿De qué viene?",
+        "default": "¿De qué viene \"abrecartas\"?"
+      },
+      "q": "¿De qué viene \"abrecartas\"?",
+      "opts": [
+        "abrir + carta",
+        "abre + cartas",
+        "ab + recartas",
+        "abr + ecartas"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "\"<b>Abrir + cartas</b>\" = abrecartas. El objeto pequeño que sirve para abrir las cartas sin romperlas."
+    },
+    {
+      "id": "cp13",
+      "lv": 3,
+      "type": "fill",
+      "intro": {
+        "kpop": "BTS lleva un portafolios en los ensayos. ¿De qué viene?",
+        "ballet": "La bailarina lleva un portafolios. ¿De qué viene?",
+        "princesas": "La princesa tiene un portafolios. ¿De qué viene?",
+        "h2o": "Emma lleva un portafolios. ¿De qué viene?",
+        "brainrot": "Tralalero lleva un portafolios. ¿De qué viene?",
+        "default": "¿De qué viene la palabra \"portafolios\"?"
+      },
+      "q": "¿De qué viene \"portafolios\"?",
+      "sent": "La palabra \"portafolios\" viene de _____ + folios.",
+      "blanks": [
+        "portar",
+        "porta",
+        "portando",
+        "portará"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Portar + folios</b>\" = portafolios. La carpeta que sirve para llevar los folios."
+    },
+    {
+      "id": "cp14",
       "lv": 4,
       "type": "crossword",
       "intro": {
-        "kpop": "En el estudio de BTS hay un instrumento de 8 letras: \"porta\" + \"folios\". ¿Cuál es esa palabra?",
-        "default": "Palabra compuesta de \"porta\" + \"folios\" (10 letras)"
+        "default": "Rellena el crucigrama."
       },
-      "clue": "Palabra compuesta: \"porta\" + \"folios\" (10 letras)",
+      "clue": "Palabra compuesta: \"porta\" + \"folios\" (11 letras)",
       "answer": "PORTAFOLIOS",
       "pts": 25,
       "exp": "\"<b>Portafolios</b>\" = porta + folios. Sirve para llevar documentos o trabajos."
+    },
+    {
+      "id": "cp15",
+      "lv": 4,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Cuál de estas compuestas tiene un verbo como primer elemento en el contexto de BTS?",
+        "ballet": "¿Cuál de estas compuestas tiene un verbo como primer elemento en ballet?",
+        "princesas": "¿Cuál de estas compuestas tiene un verbo como primer elemento en los cuentos?",
+        "h2o": "¿Cuál de estas compuestas tiene un verbo como primer elemento en el mar?",
+        "brainrot": "¿Cuál de estas compuestas tiene un verbo como primer elemento en los memes?",
+        "default": "¿Cuál de estas palabras compuestas tiene un verbo como primer elemento?"
+      },
+      "q": "¿Cuál de estas palabras compuestas tiene un verbo como primer elemento?",
+      "opts": [
+        "portavoz",
+        "mediodía",
+        "guardabosques",
+        "pararrayos"
+      ],
+      "ok": 3,
+      "pts": 25,
+      "exp": "\"<b>Pararrayos</b>\" = parar + rayos. El primer elemento \"para\" viene del verbo \"parar\"."
+    },
+    {
+      "id": "cp16",
+      "lv": 4,
+      "type": "fill",
+      "intro": {
+        "kpop": "El autobús de la gira de BTS tiene parabrisas. ¿De qué viene?",
+        "ballet": "El coche de la academia tiene parabrisas. ¿De qué viene?",
+        "princesas": "El carruaje de Cenicienta tiene parabrisas. ¿De qué viene?",
+        "h2o": "El submarino tiene parabrisas. ¿De qué viene \"parabrisas\"?",
+        "brainrot": "El vehículo de Tralalero tiene parabrisas. ¿De qué viene?",
+        "default": "¿De qué viene la palabra \"parabrisas\"?"
+      },
+      "q": "¿De qué viene \"parabrisas\"?",
+      "sent": "La palabra \"parabrisas\" viene de _____ + brisas.",
+      "blanks": [
+        "parar",
+        "para",
+        "parando",
+        "parado"
+      ],
+      "ok": 0,
+      "pts": 25,
+      "exp": "\"<b>Parar + brisas</b>\" = parabrisas. El cristal del coche que para (detiene) las brisas (el viento)."
+    },
+    {
+      "id": "cp17",
+      "lv": 4,
+      "type": "wordsearch",
+      "q": "Busca estas palabras compuestas con verbos:",
+      "words": [
+        "SACACORCHOS",
+        "LAVACOCHES",
+        "PARARRAYOS",
+        "ROMPEOLAS",
+        "ABRECARTAS"
+      ],
+      "pts": 25,
+      "exp": "Todas empiezan por un verbo: saca-, lava-, para-, rompe-, abre-. Son palabras compuestas verbo+sustantivo."
+    },
+    {
+      "id": "cp18",
+      "lv": 5,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Cuál de estas compuestas es también un animal en el mundo de la naturaleza de BTS?",
+        "ballet": "¿Cuál de estas compuestas es también un animal?",
+        "princesas": "¿Cuál de estas compuestas es también un animal en el cuento?",
+        "h2o": "¿Cuál de estas compuestas es también un animal marino?",
+        "brainrot": "¿Cuál de estas compuestas es también un animal?",
+        "default": "¿Cuál de estas palabras compuestas es también el nombre de un animal?"
+      },
+      "q": "¿Cuál de estas palabras compuestas es también el nombre de un animal?",
+      "opts": [
+        "ciempiés",
+        "portavoz",
+        "guardabosques",
+        "parabrisas"
+      ],
+      "ok": 0,
+      "pts": 30,
+      "exp": "\"<b>Ciempiés</b>\" es el nombre de un animal (el miriápodo) y también una palabra compuesta: cien + piés."
+    },
+    {
+      "id": "cp19",
+      "lv": 5,
+      "type": "crossword",
+      "intro": {
+        "default": "Rellena el crucigrama."
+      },
+      "clue": "Compuesta de \"medio\" + \"día\" (7 letras)",
+      "answer": "MEDIODIA",
+      "pts": 30,
+      "exp": "\"<b>Mediodía</b>\" = medio + día. El momento del día que está en el medio: las 12h. Lleva tilde en la Í."
+    },
+    {
+      "id": "cp20",
+      "lv": 5,
+      "type": "fill",
+      "intro": {
+        "default": "¿Cuándo se escribe unida y cuándo separada una palabra compuesta?"
+      },
+      "q": "¿Cuándo se escribe unida y cuándo separada una palabra compuesta?",
+      "sent": "Las palabras compuestas se escriben unidas cuando forman _____ con un solo significado.",
+      "blanks": [
+        "un concepto nuevo",
+        "dos conceptos",
+        "frases largas",
+        "verbos compuestos"
+      ],
+      "ok": 0,
+      "pts": 30,
+      "exp": "Cuando dos palabras se unen y crean <b>un significado nuevo</b>, se escriben juntas: lavaplatos, portavoz."
+    },
+    {
+      "id": "cp21",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras compuestas es incorrecta?",
+      "opts": [
+        "sacacorchos",
+        "rompeolas",
+        "aguacero",
+        "abrirlatas"
+      ],
+      "ok": 3,
+      "pts": 25,
+      "exp": "<b>Abrirlatas</b>: lo correcto es \"abrelatas\" (con el verbo en presente, no en infinitivo).",
+      "intro": {
+        "kpop": "¿Cuál de estas palabras compuestas está mal formada?",
+        "default": "¿Cuál de estas palabras compuestas es incorrecta?"
+      }
+    },
+    {
+      "id": "cp22",
+      "lv": 5,
+      "type": "fill",
+      "q": "Forma la palabra compuesta.",
+      "sent": "Guarda + barros = \"_____\".",
+      "blanks": [
+        "guardabarros",
+        "guardabarros",
+        "guardalbarro",
+        "guardbarro"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Guardabarros</b>\" = guardar + barros. La pieza del coche que protege de los salpicones de barro.",
+      "intro": {
+        "default": "¿Cómo se forma \"guardabarros\"?"
+      }
+    },
+    {
+      "id": "cp23",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿De qué dos palabras viene \"maniobra\"?",
+      "opts": [
+        "mano + obra",
+        "man + iobra",
+        "mani + obra",
+        "m + aniobra"
+      ],
+      "ok": 0,
+      "pts": 25,
+      "exp": "\"<b>Maniobra</b>\" = mano + obra. Del latín \"manus\" (mano) + \"opera\" (obra). Una acción que se hace con las manos.",
+      "intro": {
+        "kpop": "BTS hizo una maniobra brillante. ¿De qué palabras viene \"maniobra\"?",
+        "default": "¿De qué dos palabras viene \"maniobra\"?"
+      }
+    },
+    {
+      "id": "cp24",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estas es una palabra compuesta?",
+      "opts": [
+        "canción",
+        "televisión",
+        "bienvenido",
+        "libertad"
+      ],
+      "ok": 2,
+      "pts": 25,
+      "exp": "\"<b>Bienvenido</b>\" es compuesta: bien + venido. Las demás son palabras simples.",
+      "intro": {
+        "kpop": "¿Cuál de estas palabras es compuesta?",
+        "default": "¿Cuál de estas es una palabra compuesta?"
+      }
+    },
+    {
+      "id": "cp25",
+      "lv": 5,
+      "type": "wordsearch",
+      "q": "Busca estas palabras compuestas en la sopa de letras:",
+      "words": [
+        "PORTAFOLIOS",
+        "ABRELATAS",
+        "SACAPUNTAS",
+        "LAVAPLATOS",
+        "GIRASOL"
+      ],
+      "pts": 20,
+      "exp": "Todas son palabras compuestas: dos palabras que se unen para crear un nuevo significado."
+    },
+    {
+      "id": "cp26",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿De qué dos palabras viene \"baloncesto\"?",
+      "opts": [
+        "balón + cesto",
+        "bal + oncesto",
+        "balonc + esto",
+        "balon + cesto"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Baloncesto</b>\" = balón + cesto. El deporte donde se mete el balón en un cesto.",
+      "intro": {
+        "kpop": "BTS juega al baloncesto. ¿De qué palabras viene \"baloncesto\"?",
+        "ballet": "Las bailarinas juegan al baloncesto en el descanso. ¿De qué viene?",
+        "princesas": "Los guardias del castillo juegan al baloncesto. ¿De qué viene?",
+        "brainrot": "Tralalero juega al baloncesto. ¿De qué palabras viene?",
+        "default": "¿De qué dos palabras viene \"baloncesto\"?"
+      }
+    },
+    {
+      "id": "cp27",
+      "lv": 2,
+      "type": "fill",
+      "q": "Forma la palabra compuesta.",
+      "sent": "Agua + miel = \"_____\".",
+      "blanks": [
+        "aguamiel",
+        "aguaymiel",
+        "aguas + miel",
+        "aguamiele"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Aguamiel</b>\" = agua + miel. Una bebida dulce de agua con miel.",
+      "intro": {
+        "default": "¿Cómo se forma \"aguamiel\"?"
+      }
+    },
+    {
+      "id": "cp28",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿De qué dos palabras viene \"limpiabotas\"?",
+      "opts": [
+        "limpiar + botas",
+        "limpia + botas",
+        "limpib + otas",
+        "limp + iabotas"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "\"<b>Limpiabotas</b>\" = limpiar + botas. La persona o máquina que limpia los zapatos.",
+      "intro": {
+        "kpop": "El limpiabotas de la gira de BTS. ¿De qué palabras viene?",
+        "default": "¿De qué dos palabras viene \"limpiabotas\"?"
+      }
+    },
+    {
+      "id": "cp29",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿De qué dos palabras viene \"salvavidas\"?",
+      "opts": [
+        "salvar + vidas",
+        "salva + vidas",
+        "salvavi + das",
+        "sal +avavidas"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"<b>Salvavidas</b>\" = salvar + vidas. El chaleco o la persona que salva vidas en el agua.",
+      "intro": {
+        "h2o": "El salvavidas de las sirenas. ¿De qué palabras viene?",
+        "default": "¿De qué dos palabras viene \"salvavidas\"?"
+      }
+    },
+    {
+      "id": "cp30",
+      "lv": 3,
+      "type": "fill",
+      "q": "Forma la palabra compuesta.",
+      "sent": "Saca + muelas = \"_____\".",
+      "blanks": [
+        "sacamuelas",
+        "sacamuela",
+        "sacalasmuela",
+        "sacamuelás"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Sacamuelas</b>\" = sacar + muelas. El dentista que saca los dientes, dicho popularmente.",
+      "intro": {
+        "brainrot": "El sacamuelas de Tralalero. ¿Cómo se forma esa palabra?",
+        "default": "¿Cómo se forma \"sacamuelas\"?"
+      }
+    },
+    {
+      "id": "cp31",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿De qué dos palabras viene \"espantapájaros\"?",
+      "opts": [
+        "espantar + pájaros",
+        "espanta + pájaros",
+        "espantap + ájaros",
+        "espantá + pajaros"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "\"<b>Espantapájaros</b>\" = espantar + pájaros. El muñeco que ahuyenta los pájaros del campo.",
+      "intro": {
+        "kpop": "En el videoclip hay un espantapájaros. ¿De qué palabras viene?",
+        "princesas": "En el campo del reino hay un espantapájaros. ¿De qué palabras viene?",
+        "default": "¿De qué dos palabras viene \"espantapájaros\"?"
+      }
+    },
+    {
+      "id": "cp32",
+      "lv": 4,
+      "type": "fill",
+      "q": "Forma la palabra compuesta.",
+      "sent": "Para + caídas = \"_____\".",
+      "blanks": [
+        "paracaídas",
+        "paracaida",
+        "paracaídas",
+        "paracayidas"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Paracaídas</b>\" = para (detiene) + caídas. ¡El que para las caídas de los paracaidistas!",
+      "intro": {
+        "kpop": "El paracaídas del videoclip de BTS. ¿Cómo se forma?",
+        "brainrot": "Bombardiro usa un paracaídas. ¿Cómo se forma esa palabra?",
+        "default": "¿Cómo se forma \"paracaídas\"?"
+      }
+    },
+    {
+      "id": "cp33",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estas es la palabra compuesta MÁS larga?",
+      "opts": [
+        "cumpleaños",
+        "sacacorchos",
+        "espantapájaros",
+        "guardabarros"
+      ],
+      "ok": 2,
+      "pts": 25,
+      "exp": "\"<b>Espantapájaros</b>\" tiene 15 letras y es una de las palabras compuestas más largas del español.",
+      "intro": {
+        "default": "¿Cuál de estas es la palabra compuesta más larga?"
+      }
+    },
+    {
+      "id": "cp34",
+      "lv": 5,
+      "type": "fill",
+      "q": "Forma la palabra compuesta.",
+      "sent": "Mata + moscas = \"_____\".",
+      "blanks": [
+        "matamoscas",
+        "matamosca",
+        "matamosc",
+        "matalamosca"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Matamoscas</b>\" = matar + moscas. El instrumento para matar moscas.",
+      "intro": {
+        "brainrot": "Bombardiro tiene un matamoscas. ¿Cómo se forma?",
+        "default": "¿Cómo se forma \"matamoscas\"?"
+      }
+    },
+    {
+      "id": "cp35",
+      "lv": 1,
+      "type": "mcq",
+      "q": "¿Qué es una palabra compuesta?",
+      "opts": [
+        "Una palabra con prefijo",
+        "Una palabra formada por dos o más palabras",
+        "Una palabra con sufijo",
+        "Una palabra muy larga"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "Una <b>palabra compuesta</b> está formada por la unión de dos o más palabras.",
+      "intro": {
+        "kpop": "¿Qué es una palabra compuesta?",
+        "default": "¿Qué es una palabra compuesta?"
+      }
+    },
+    {
+      "id": "cp36",
+      "lv": 1,
+      "type": "fill",
+      "q": "Forma la palabra compuesta.",
+      "sent": "Porta + aviones = \"_____\".",
+      "blanks": [
+        "portaaviones",
+        "portaviones",
+        "portaavión",
+        "porta-aviones"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Portaaviones</b>\" = porta + aviones. El buque que lleva los aviones militares.",
+      "intro": {
+        "default": "¿Cómo se forma \"portaaviones\"?"
+      }
+    },
+    {
+      "id": "cp37",
+      "lv": 2,
+      "type": "mcq",
+      "q": "¿De qué dos palabras viene \"cumpleaños\"?",
+      "opts": [
+        "cumple + años",
+        "cum + pleaños",
+        "cumpl + eaños",
+        "cumpleañ + os"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Cumpleaños</b>\" = cumple (verbo cumplir) + años. ¡El día en que cumples años!",
+      "intro": {
+        "kpop": "BTS celebra su cumpleaños. ¿De qué palabras viene \"cumpleaños\"?",
+        "princesas": "La bailarina celebra su cumpleaños. ¿De qué palabras viene?",
+        "brainrot": "La princesa celebra su cumpleaños. ¿De qué palabras viene?",
+        "default": "¿De qué dos palabras viene \"cumpleaños\"?"
+      }
+    },
+    {
+      "id": "cp38",
+      "lv": 2,
+      "type": "fill",
+      "q": "Forma la palabra compuesta.",
+      "sent": "Lava + coches = \"_____\".",
+      "blanks": [
+        "lavacoches",
+        "lavacoche",
+        "lavalos coches",
+        "lavadcoches"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Lavacoches</b>\" = lavar + coches. El lugar o persona que lava coches.",
+      "intro": {
+        "default": "¿Cómo se forma \"lavacoches\"?"
+      }
+    },
+    {
+      "id": "cp39",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿De qué dos palabras viene \"altavoz\"?",
+      "opts": [
+        "alto + voz",
+        "alt + avoz",
+        "altav + oz",
+        "a + ltavoz"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Altavoz</b>\" = alto + voz. El aparato que hace la voz más alta (amplificada).",
+      "intro": {
+        "kpop": "BTS usa un altavoz en el concierto. ¿De qué palabras viene \"altavoz\"?",
+        "princesas": "El altavoz del teatro de ballet. ¿De qué palabras viene?",
+        "brainrot": "Tralalero usa un altavoz. ¿De qué palabras viene?",
+        "default": "¿De qué dos palabras viene \"altavoz\"?"
+      }
+    },
+    {
+      "id": "cp40",
+      "lv": 3,
+      "type": "fill",
+      "q": "Forma la palabra compuesta.",
+      "sent": "Pasa + tiempo = \"_____\".",
+      "blanks": [
+        "pasatiempo",
+        "pasattiempo",
+        "pasatiempos",
+        "pasa-tiempo"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Pasatiempo</b>\" = pasar + tiempo. Una actividad para pasar el tiempo.",
+      "intro": {
+        "kpop": "El pasatiempo favorito de BTS. ¿Cómo se forma \"pasatiempo\"?",
+        "princesas": "El pasatiempo de la bailarina. ¿Cómo se forma?",
+        "brainrot": "El pasatiempo de la princesa. ¿Cómo se forma?",
+        "default": "¿Cómo se forma \"pasatiempo\"?"
+      }
+    },
+    {
+      "id": "cp41",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿De qué dos palabras viene \"vaivén\"?",
+      "opts": [
+        "va + ivén",
+        "vaiv + én",
+        "va + viene",
+        "vai + ven"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "\"<b>Vaivén</b>\" = va (va) + viene (viene). Movimiento que va y viene.",
+      "intro": {
+        "default": "¿De qué dos palabras viene \"vaivén\"?"
+      }
+    },
+    {
+      "id": "cp42",
+      "lv": 4,
+      "type": "fill",
+      "q": "Forma la palabra compuesta.",
+      "sent": "Sube + baja = \"_____\".",
+      "blanks": [
+        "subibaja",
+        "subebaja",
+        "subeybaja",
+        "subi-baja"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Subibaja</b>\" = subir + bajar. El columpio de parque que sube y baja.",
+      "intro": {
+        "kpop": "El subibaja del parque de BTS. ¿Cómo se forma?",
+        "princesas": "El subibaja del jardín del castillo. ¿Cómo se forma?",
+        "default": "¿Cómo se forma \"subibaja\"?"
+      }
+    },
+    {
+      "id": "cp43",
+      "lv": 4,
+      "type": "mcq",
+      "q": "¿Cuál de estas es una palabra compuesta?",
+      "opts": [
+        "canción",
+        "televisión",
+        "guardabosques",
+        "libertad"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "\"<b>Guardabosques</b>\" = guardar + bosques. El que cuida los bosques.",
+      "intro": {
+        "default": "¿Cuál de estas es una palabra compuesta?"
+      }
+    },
+    {
+      "id": "cp44",
+      "lv": 5,
+      "type": "fill",
+      "q": "Identifica los componentes.",
+      "sent": "La palabra \"telaraña\" está formada por _____ + _____ .",
+      "blanks": [
+        "tela + araña",
+        "tel + araña",
+        "telara + ña",
+        "t + elaraña"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Tela + araña</b>\" = telaraña. La tela que teje la araña.",
+      "intro": {
+        "kpop": "En el videoclip de BTS aparece una telaraña. ¿Cómo se forma?",
+        "brainrot": "Tralalero quedó atrapado en una telaraña. ¿Cómo se forma?",
+        "default": "¿Cómo se forma \"telaraña\"?"
+      }
+    },
+    {
+      "id": "cp45",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿De qué dos palabras viene \"bocacalle\"?",
+      "opts": [
+        "boca + calle",
+        "boc + acalle",
+        "bocac + alle",
+        "bocacall + e"
+      ],
+      "ok": 0,
+      "pts": 25,
+      "exp": "\"<b>Bocacalle</b>\" = boca + calle. La entrada o boca de una calle lateral.",
+      "intro": {
+        "default": "¿De qué dos palabras viene \"bocacalle\"?"
+      }
+    },
+    {
+      "id": "cp46",
+      "lv": 5,
+      "type": "fill",
+      "q": "Forma la palabra compuesta.",
+      "sent": "Rompe + olas = \"_____\".",
+      "blanks": [
+        "rompeolas",
+        "rompolas",
+        "rompolas",
+        "rompe-olas"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Rompeolas</b>\" = romper + olas. El dique que rompe las olas del mar.",
+      "intro": {
+        "h2o": "El rompeolas del puerto cerca de Mako. ¿Cómo se forma?",
+        "default": "¿Cómo se forma \"rompeolas\"?"
+      }
+    },
+    {
+      "id": "cp47",
+      "lv": 3,
+      "type": "mcq",
+      "q": "¿Cuál de estas palabras compuestas es un instrumento?",
+      "opts": [
+        "rompecabezas",
+        "lavaplatos",
+        "cornamusa",
+        "sacapuntas"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "\"<b>Cornamusa</b>\" = cuerno + musa. Instrumento musical de viento.",
+      "intro": {
+        "default": "¿Cuál de estas palabras compuestas es un instrumento musical?"
+      }
+    },
+    {
+      "id": "cp48",
+      "lv": 3,
+      "type": "fill",
+      "q": "Forma la palabra compuesta.",
+      "sent": "Aguarda + fiesta = la que _____.",
+      "blanks": [
+        "aguafiestas",
+        "aguafiestas",
+        "aguafiesta",
+        "aguafiestos"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Aguafiestas</b>\" = aguar (estropear) + fiestas. El que estropea la diversión de todos.",
+      "intro": {
+        "kpop": "El aguafiestas del grupo de BTS. ¿Cómo se forma?",
+        "brainrot": "Tralalero es el aguafiestas. ¿Cómo se forma?",
+        "default": "¿Cómo se forma \"aguafiestas\"?"
+      }
+    },
+    {
+      "id": "cp49",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuántas palabras forman \"ciempiés\"?",
+      "opts": [
+        "1",
+        "2: cien + piés",
+        "3: ci + en + piés",
+        "4"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "\"<b>Ciempiés</b>\" = cien + piés. El animal que parece tener cien pies.",
+      "intro": {
+        "kpop": "El ciempiés del videoclip de BTS. ¿Cuántas palabras forman \"ciempiés\"?",
+        "brainrot": "El Ciempiés del meme. ¿Cuántas palabras forman \"ciempiés\"?",
+        "default": "¿Cuántas palabras forman \"ciempiés\"?"
+      }
+    },
+    {
+      "id": "cp50",
+      "lv": 5,
+      "type": "mcq",
+      "q": "¿Cuál de estas NO es una palabra compuesta?",
+      "opts": [
+        "portafolios",
+        "baloncesto",
+        "canción",
+        "lavacoches"
+      ],
+      "ok": 2,
+      "pts": 25,
+      "exp": "\"<b>Canción</b>\" no es compuesta: es una palabra simple derivada de \"cantar\".",
+      "intro": {
+        "kpop": "¿Cuál de estas palabras de BTS NO es una palabra compuesta?",
+        "default": "¿Cuál de estas NO es una palabra compuesta?"
+      }
     }
   ]
 }
