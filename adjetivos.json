@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "id": "adjetivos",
+    "name": "Adjetivos",
+    "icon": "🎨",
+    "version": "1.0"
+  },
+  "questions": [
+    {
+      "id": "adj01",
+      "lv": 1,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS tiene una canción bonita. ¿Cuál de estas palabras es un adjetivo?",
+        "ballet": "La bailarina tiene un traje elegante. ¿Cuál de estas palabras es adjetivo?",
+        "princesas": "Cenicienta es una princesa amable. ¿Cuál de estas palabras es adjetivo?",
+        "h2o": "Emma tiene poderes mágicos. ¿Cuál de estas palabras es adjetivo?",
+        "brainrot": "Tralalero es muy ruidoso. ¿Cuál de estas palabras es adjetivo?",
+        "default": "¿Cuál de estas palabras es un adjetivo?"
+      },
+      "q": "¿Cuál de estas palabras es un adjetivo?",
+      "opts": {
+        "kpop": [
+          "canción",
+          "bailar",
+          "bonita",
+          "siempre"
+        ],
+        "ballet": [
+          "bailarina",
+          "bailar",
+          "elegante",
+          "siempre"
+        ],
+        "princesas": [
+          "princesa",
+          "vivir",
+          "amable",
+          "siempre"
+        ],
+        "h2o": [
+          "sirena",
+          "nadar",
+          "mágicos",
+          "siempre"
+        ],
+        "brainrot": [
+          "meme",
+          "cantar",
+          "ruidoso",
+          "siempre"
+        ],
+        "default": [
+          "mesa",
+          "correr",
+          "bonito",
+          "siempre"
+        ]
+      },
+      "ok": {
+        "kpop": 2,
+        "ballet": 2,
+        "princesas": 2,
+        "h2o": 2,
+        "brainrot": 2,
+        "default": 2
+      },
+      "pts": 10,
+      "exp": "El <b>adjetivo</b> describe o califica al sustantivo. Responde a la pregunta: ¿cómo es?"
+    },
+    {
+      "id": "adj02",
+      "lv": 1,
+      "type": "fill",
+      "intro": {
+        "kpop": "Jimin baila de forma elegante. Completa: \"Mi hermana es muy _____ cuando baila.\"",
+        "ballet": "La profesora de ballet baila de forma elegante. Completa la frase.",
+        "princesas": "Cenicienta bailaba de forma elegante con el Príncipe. Completa la frase.",
+        "gymnastics": "La gimnasta ejecuta el ejercicio de forma elegante. Completa.",
+        "h2o": "Las sirenas nadan de forma elegante. Completa la frase.",
+        "brainrot": "Tralalero baila de forma elegante. Completa la frase.",
+        "default": "Elige el adjetivo correcto."
+      },
+      "q": "Elige el adjetivo correcto.",
+      "sent": "Mi hermana es muy _____ cuando baila.",
+      "blanks": {
+        "kpop": [
+          "elegante",
+          "eleganto",
+          "eleganta",
+          "elegantes"
+        ],
+        "ballet": [
+          "elegante",
+          "eleganto",
+          "eleganta",
+          "elegantes"
+        ],
+        "princesas": [
+          "elegante",
+          "eleganto",
+          "eleganta",
+          "elegantes"
+        ],
+        "h2o": [
+          "elegante",
+          "eleganto",
+          "eleganta",
+          "elegantes"
+        ],
+        "brainrot": [
+          "elegante",
+          "eleganto",
+          "eleganta",
+          "elegantes"
+        ],
+        "default": [
+          "elegante",
+          "eleganto",
+          "eleganta",
+          "elegantes"
+        ]
+      },
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Elegante</b> concuerda en género y número con \"hermana\" (femenino singular). No existe \"eleganto\" ni \"eleganta\"."
+    },
+    {
+      "id": "adj03",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS tiene fans felices. ¿Cuál es el plural de \"feliz\"?",
+        "ballet": "Las bailarinas están felices. ¿Cuál es el plural de \"feliz\"?",
+        "princesas": "Las princesas están felices. ¿Cuál es el plural de \"feliz\"?",
+        "h2o": "Las sirenas están felices. ¿Cuál es el plural de \"feliz\"?",
+        "brainrot": "Los personajes están felices. ¿Cuál es el plural de \"feliz\"?",
+        "default": "¿Cuál es el plural correcto del adjetivo \"feliz\"?"
+      },
+      "q": "¿Cuál es el plural correcto del adjetivo \"feliz\"?",
+      "opts": [
+        "felizes",
+        "feliss",
+        "felices",
+        "felizes"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "<b>Felices</b>: el adjetivo \"feliz\" forma el plural en \"-ces\" (como lápiz → lápices). La Z cambia a C."
+    },
+    {
+      "id": "adj04",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "Jimin es un chico alto. ¿Cómo concuerda \"alto\" con \"chica\"?",
+        "ballet": "El bailarín es alto. La bailarina es _____. ¿Cómo concuerda el adjetivo?",
+        "princesas": "El príncipe es alto. La princesa es _____. ¿Cómo concuerda \"alto\"?",
+        "h2o": "Zane es alto. Emma es _____. ¿Cómo concuerda el adjetivo \"alto\"?",
+        "brainrot": "Tralalero es alto. La Giraffa es _____. ¿Cómo concuerda \"alto\"?",
+        "default": "El chico es alto. La chica es _____."
+      },
+      "q": {
+        "kpop": "¿Cómo concuerda el adjetivo \"alto\" con una chica?",
+        "default": "El chico es alto. La chica es _____."
+      },
+      "opts": [
+        "alto",
+        "altos",
+        "alta",
+        "altas"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "El adjetivo <b>concuerda</b> con el sustantivo en género y número. Chica (femenino singular) → <b>alta</b>."
+    },
+    {
+      "id": "adj05",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS, Blackpink y Stray Kids son grupos _____. ¿Cuál es el adjetivo en plural masculino?",
+        "ballet": "Los bailarines y las bailarinas son talentosos. ¿Qué adjetivo concuerda con \"grupos mixtos\"?",
+        "princesas": "Los príncipes y las princesas son todos guapos. ¿Qué adjetivo concuerda aquí?",
+        "h2o": "Los chicos y las sirenas son amigos. ¿Qué adjetivo concuerda en el grupo mixto?",
+        "brainrot": "Tralalero y Bombardiro son famosos. ¿Qué adjetivo concuerda con un grupo mixto?",
+        "default": "¿Cuál es la concordancia de adjetivo con un grupo mixto (masculino + femenino)?"
+      },
+      "q": "Si hay un grupo mixto (chicos y chicas), el adjetivo va en:",
+      "opts": [
+        "femenino plural",
+        "masculino singular",
+        "masculino plural",
+        "femenino singular"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "Con grupos mixtos (masculino + femenino), el adjetivo va en <b>masculino plural</b> por la regla de concordancia del español."
+    },
+    {
+      "id": "adj06",
+      "lv": 4,
+      "type": "crossword",
+      "intro": {
+        "kpop": "BTS canta canciones _____. El adjetivo de 7 letras sinónimo de \"bonito\" que empieza por H.",
+        "ballet": "El espectáculo fue _____ [adjetivo de 7 letras, sinónimo de bonito, empieza por H].",
+        "princesas": "El castillo era _____ [adjetivo de 7 letras, sinónimo de bonito, empieza por H].",
+        "h2o": "El océano es _____ [adjetivo de 7 letras, sinónimo de bonito, empieza por H].",
+        "brainrot": "El meme es _____ [adjetivo de 7 letras, sinónimo de bonito, empieza por H].",
+        "default": "Rellena el crucigrama."
+      },
+      "clue": "Adjetivo sinónimo de \"bonito\" (7 letras). Empieza por H.",
+      "answer": "HERMOSO",
+      "pts": 25,
+      "exp": "<b>Hermoso</b>: adjetivo calificativo que expresa belleza. Su femenino es \"hermosa\"."
+    }
+  ]
+}
