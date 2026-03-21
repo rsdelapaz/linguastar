@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "id": "verbos",
+    "name": "Verbos",
+    "icon": "🏃",
+    "version": "1.0"
+  },
+  "questions": [
+    {
+      "id": "vb01",
+      "lv": 1,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS _____ su nueva canción. ¿Cuál de estas palabras es un verbo?",
+        "ballet": "La bailarina _____ sobre el escenario. ¿Cuál es un verbo?",
+        "princesas": "Cenicienta _____ en el baile. ¿Cuál de estas palabras es un verbo?",
+        "h2o": "Emma _____ en el lago Mako. ¿Cuál de estas palabras es un verbo?",
+        "brainrot": "Tralalero _____ por los aires. ¿Cuál de estas palabras es un verbo?",
+        "default": "¿Cuál de estas palabras es un verbo?"
+      },
+      "q": "¿Cuál de estas palabras es un verbo?",
+      "opts": {
+        "kpop": [
+          "canción",
+          "concierto",
+          "canta",
+          "micrófono"
+        ],
+        "ballet": [
+          "zapatilla",
+          "escenario",
+          "baila",
+          "música"
+        ],
+        "princesas": [
+          "castillo",
+          "corona",
+          "baila",
+          "princesa"
+        ],
+        "h2o": [
+          "océano",
+          "cola",
+          "nada",
+          "sirena"
+        ],
+        "brainrot": [
+          "meme",
+          "Italia",
+          "vuela",
+          "canción"
+        ],
+        "default": [
+          "mesa",
+          "grande",
+          "corre",
+          "rápido"
+        ]
+      },
+      "ok": {
+        "kpop": 2,
+        "ballet": 2,
+        "princesas": 2,
+        "h2o": 2,
+        "brainrot": 2,
+        "default": 2
+      },
+      "pts": 10,
+      "exp": "El <b>verbo</b> expresa acciones o estados. Responde a la pregunta: ¿qué hace?, ¿qué le pasa?"
+    },
+    {
+      "id": "vb02",
+      "lv": 1,
+      "type": "fill",
+      "intro": {
+        "kpop": "BTS actuó ayer. Ayer es pasado. ¿En qué tiempo está \"actuó\"?",
+        "ballet": "La bailarina ensayó ayer. ¿En qué tiempo verbal está \"ensayó\"?",
+        "princesas": "Cenicienta bailó ayer con el príncipe. ¿En qué tiempo verbal está \"bailó\"?",
+        "h2o": "Emma nadó ayer en el lago Mako. ¿En qué tiempo está \"nadó\"?",
+        "brainrot": "Tralalero cantó ayer. ¿En qué tiempo está \"cantó\"?",
+        "default": "¿En qué tiempo verbal está el verbo en esta frase?"
+      },
+      "q": "¿En qué tiempo verbal está el verbo?",
+      "sent": "\"Ella _____ la canción ayer\" — el tiempo verbal es pasado.",
+      "blanks": [
+        "cantó",
+        "canta",
+        "cantará",
+        "cantaría"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Cantó</b>\" está en pasado (pretérito indefinido). Indica que la acción ya ocurrió."
+    },
+    {
+      "id": "vb03",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS actúa ahora mismo en el escenario. ¿En qué tiempo verbal está \"actúa\"?",
+        "ballet": "La bailarina baila ahora en el escenario. ¿En qué tiempo está \"baila\"?",
+        "princesas": "Elsa canta ahora en el castillo. ¿En qué tiempo está \"canta\"?",
+        "h2o": "Emma nada ahora en el lago Mako. ¿En qué tiempo está \"nada\"?",
+        "brainrot": "Tralalero vuela ahora mismo. ¿En qué tiempo verbal está \"vuela\"?",
+        "default": "¿En qué tiempo verbal está este verbo?"
+      },
+      "q": {
+        "kpop": "BTS \"actúa\" ahora. ¿En qué tiempo verbal está?",
+        "ballet": "La bailarina \"baila\" ahora. ¿En qué tiempo verbal está?",
+        "princesas": "\"Elsa canta\" ahora. ¿En qué tiempo verbal está?",
+        "h2o": "\"Emma nada\" ahora. ¿En qué tiempo verbal está?",
+        "brainrot": "\"Tralalero vuela\" ahora. ¿En qué tiempo verbal está?",
+        "default": "El verbo \"corre\" ¿en qué tiempo está?"
+      },
+      "opts": [
+        "Pasado",
+        "Presente",
+        "Futuro",
+        "Imperativo"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "El <b>presente</b> expresa acciones que ocurren ahora o que se repiten habitualmente."
+    },
+    {
+      "id": "vb04",
+      "lv": 2,
+      "type": "fill",
+      "intro": {
+        "kpop": "Mañana BTS actuará en Madrid. \"Actuará\" es un verbo en tiempo _____.",
+        "ballet": "Mañana la bailarina actuará. \"Actuará\" es un verbo en tiempo _____.",
+        "princesas": "Mañana Cenicienta bailará en el castillo. \"Bailará\" es un verbo en tiempo _____.",
+        "h2o": "Mañana Emma nadará en el lago. \"Nadará\" es un verbo en tiempo _____.",
+        "brainrot": "Mañana Tralalero cantará. \"Cantará\" es un verbo en tiempo _____.",
+        "default": "Identifica el tiempo verbal de este verbo."
+      },
+      "q": "¿En qué tiempo verbal está el verbo?",
+      "sent": "\"Mañana lloverá\" — el tiempo verbal es _____.",
+      "blanks": [
+        "futuro",
+        "pasado",
+        "presente",
+        "imperativo"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "\"<b>Lloverá</b>\" está en futuro. Indica que la acción ocurrirá más adelante."
+    },
+    {
+      "id": "vb05",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS tiene muchos fans. ¿Cuál es el infinitivo del verbo \"tiene\"?",
+        "ballet": "La bailarina tiene talento. ¿Cuál es el infinitivo de \"tiene\"?",
+        "princesas": "Elsa tiene poderes mágicos. ¿Cuál es el infinitivo de \"tiene\"?",
+        "h2o": "Emma tiene la cola de sirena. ¿Cuál es el infinitivo de \"tiene\"?",
+        "brainrot": "Tralalero tiene una voz poderosa. ¿Cuál es el infinitivo de \"tiene\"?",
+        "default": "¿Cuál es el infinitivo del verbo \"tiene\"?"
+      },
+      "q": "¿Cuál es el infinitivo del verbo \"tiene\"?",
+      "opts": [
+        "tenido",
+        "tener",
+        "tenía",
+        "tendría"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "El <b>infinitivo</b> es la forma base del verbo: <b>tener</b>. Los infinitivos terminan en -AR, -ER o -IR."
+    },
+    {
+      "id": "vb06",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Cuál de estas formas verbales es un participio?",
+        "ballet": "La maestra pregunta: ¿cuál de estas formas verbales es un participio?",
+        "princesas": "En el libro del castillo: ¿cuál de estas formas verbales es un participio?",
+        "h2o": "Emma pregunta: ¿cuál de estas formas verbales es un participio?",
+        "brainrot": "Cappuccino pregunta: ¿cuál de estas formas verbales es un participio?",
+        "default": "¿Cuál de estas formas verbales es un participio?"
+      },
+      "q": "¿Cuál de estas formas verbales es un participio?",
+      "opts": [
+        "cantar",
+        "cantando",
+        "cantado",
+        "cantará"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "\"<b>Cantado</b>\" es el participio de \"cantar\". Los participios en -AR terminan en -ADO, y en -ER/-IR terminan en -IDO."
+    },
+    {
+      "id": "vb07",
+      "lv": 4,
+      "type": "wordsearch",
+      "q": {
+        "kpop": "Busca estos verbos de las canciones de BTS:",
+        "default": "Busca estos verbos de acción:"
+      },
+      "words": [
+        "CANTAR",
+        "BAILAR",
+        "CORRER",
+        "SALTAR",
+        "NADAR"
+      ],
+      "pts": 20,
+      "exp": "Estos son verbos de acción en infinitivo: todos terminan en -AR, -ER o -IR."
+    },
+    {
+      "id": "vb08",
+      "lv": 5,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS ha actuado en 50 países. ¿En qué tiempo verbal está \"ha actuado\"?",
+        "ballet": "La bailarina ha ganado el campeonato. ¿En qué tiempo está \"ha ganado\"?",
+        "princesas": "Cenicienta ha encontrado el amor. ¿En qué tiempo está \"ha encontrado\"?",
+        "h2o": "Emma ha descubierto su poder. ¿En qué tiempo está \"ha descubierto\"?",
+        "brainrot": "Tralalero ha cruzado los mares. ¿En qué tiempo está \"ha cruzado\"?",
+        "default": "¿En qué tiempo verbal está la forma compuesta?"
+      },
+      "q": {
+        "kpop": "\"BTS ha actuado en 50 países.\" ¿En qué tiempo verbal está \"ha actuado\"?",
+        "ballet": "\"La bailarina ha ganado.\" ¿En qué tiempo verbal está \"ha ganado\"?",
+        "princesas": "\"Cenicienta ha encontrado el amor.\" ¿En qué tiempo está \"ha encontrado\"?",
+        "default": "\"Ella ha cantado muy bien.\" ¿En qué tiempo verbal está?"
+      },
+      "opts": [
+        "Pretérito imperfecto",
+        "Futuro compuesto",
+        "Pretérito perfecto compuesto",
+        "Condicional"
+      ],
+      "ok": 2,
+      "pts": 30,
+      "exp": "<b>Pretérito perfecto compuesto</b>: se forma con el verbo \"haber\" + participio. Indica acciones recientes o con relevancia presente."
+    }
+  ]
+}

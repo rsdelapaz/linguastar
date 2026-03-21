@@ -1,0 +1,285 @@
+{
+  "meta": {
+    "id": "acentuacion",
+    "name": "Acentuación",
+    "icon": "´",
+    "version": "1.0"
+  },
+  "questions": [
+    {
+      "id": "ac01",
+      "lv": 1,
+      "type": "mcq",
+      "intro": {
+        "kpop": "El título de la nueva canción de BTS es \"Canción de amor\". ¿Qué tipo de palabra es \"canción\"?",
+        "ballet": "El espectáculo se llama \"La gran canción\". ¿Qué tipo de palabra es \"canción\"?",
+        "princesas": "Ariel tiene una canción favorita. ¿Qué tipo de palabra es \"canción\"?",
+        "h2o": "Las sirenas cantan una canción en el océano. ¿Qué tipo de palabra es?",
+        "adivinanzas": "Tengo palabras y ritmo: soy una canción. ¿De qué tipo es esa palabra?",
+        "brainrot": "Tralalero tiene una canción. ¿Qué tipo de palabra es \"canción\"?",
+        "default": "\"Canción\" aparece en el texto. ¿De qué tipo de palabra se trata?"
+      },
+      "q": "¿Qué tipo de palabra es \"canción\"?",
+      "word": "canción",
+      "opts": [
+        "Esdrújula",
+        "Llana",
+        "Aguda",
+        "Sobresdrújula"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "<b>Aguda</b>: el acento está en la última sílaba (can-CIÓN). Lleva tilde porque termina en N."
+    },
+    {
+      "id": "ac02",
+      "lv": 1,
+      "type": "mcq",
+      "intro": {
+        "kpop": "En el parque de Seúl hay muchos árboles. ¿Qué tipo de palabra es \"árbol\"?",
+        "ballet": "El escenario está decorado con un árbol. ¿Qué tipo de palabra es \"árbol\"?",
+        "princesas": "En el jardín de Blancanieves hay un gran árbol. ¿Qué tipo de palabra es?",
+        "h2o": "Cerca de Mako Island hay un árbol grande. ¿Qué tipo de palabra es \"árbol\"?",
+        "brainrot": "Bombardiro se escondió detrás de un árbol. ¿Qué tipo de palabra es?",
+        "default": "\"Árbol\" aparece en la frase. ¿De qué tipo de palabra se trata?"
+      },
+      "q": "¿Qué tipo de palabra es \"árbol\"?",
+      "word": "árbol",
+      "opts": [
+        "Esdrújula",
+        "Llana",
+        "Aguda",
+        "Sobresdrújula"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "<b>Llana</b>: el acento está en la penúltima sílaba (ÁR-bol). Lleva tilde porque termina en L."
+    },
+    {
+      "id": "ac03",
+      "lv": 1,
+      "type": "fill",
+      "intro": {
+        "kpop": "BTS puso una canción llamada \"música\". ¿Qué tipo de palabra es \"música\"?",
+        "ballet": "La maestra preguntó: \"La palabra 'música' es de tipo _____.\"",
+        "princesas": "En el baile del castillo sonó la música. ¿Qué tipo de palabra es?",
+        "h2o": "Las sirenas escuchan la música del océano. ¿Qué tipo es \"música\"?",
+        "brainrot": "Tralalero baila con su música. ¿Qué tipo de palabra es \"música\"?",
+        "default": "Identifica el tipo de palabra."
+      },
+      "q": "¿Qué tipo de palabra es \"música\"?",
+      "sent": "La palabra \"música\" es _____.",
+      "blanks": [
+        "esdrújula",
+        "llana",
+        "aguda",
+        "grave"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "<b>Esdrújula</b>: MÚ-si-ca. El acento está en la antepenúltima sílaba. ¡Siempre llevan tilde!"
+    },
+    {
+      "id": "ac04",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Cuál de estas palabras de la letra de BTS es esdrújula?",
+        "ballet": "¿Cuál de estas palabras del programa del espectáculo es esdrújula?",
+        "princesas": "El hada dijo una palabra mágica esdrújula. ¿Cuál de estas lo es?",
+        "h2o": "Las sirenas encuentran una palabra mágica esdrújula. ¿Cuál es?",
+        "brainrot": "Cappuccino pregunta: ¿cuál de estas palabras es esdrújula?",
+        "default": "¿Cuál de estas palabras es esdrújula?"
+      },
+      "q": "¿Cuál de estas palabras es esdrújula?",
+      "opts": [
+        "camión",
+        "árbol",
+        "música",
+        "comer"
+      ],
+      "ok": 2,
+      "pts": 15,
+      "exp": "<b>Música</b> (MÚ-si-ca) es esdrújula. El acento cae en la antepenúltima sílaba."
+    },
+    {
+      "id": "ac05",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "En la cafetería del estudio piden un café con leche. ¿Por qué \"café\" lleva tilde?",
+        "ballet": "Después del ensayo, las bailarinas toman café. ¿Por qué lleva tilde?",
+        "adivinanzas": "Soy negro, caliente y te despejo por la mañana. Soy el café. ¿Por qué lleva tilde?",
+        "brainrot": "Cappuccino Assassino sirve café. ¿Por qué \"café\" lleva tilde?",
+        "default": "¿Por qué la palabra \"café\" lleva tilde?"
+      },
+      "q": "¿Por qué \"café\" lleva tilde?",
+      "word": "café",
+      "opts": [
+        "Es llana terminada en vocal",
+        "Es aguda terminada en vocal",
+        "Es esdrújula",
+        "No lleva tilde"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "<b>Café</b> es aguda (ca-FÉ). Las agudas llevan tilde si terminan en vocal, N o S."
+    },
+    {
+      "id": "ac06",
+      "lv": 2,
+      "type": "fill",
+      "intro": {
+        "kpop": "El profesor de la escuela de K-Pop enseñó esta regla. ¿Cómo se completa?",
+        "ballet": "La maestra de ballet también enseña ortografía. ¿Cómo se completa la regla?",
+        "princesas": "El libro del castillo tenía esta regla escrita. ¿Cómo se completa?",
+        "brainrot": "Tralalero estudia la regla. ¿Cómo se completa?",
+        "default": "Completa la regla sobre las esdrújulas."
+      },
+      "q": "Completa la regla.",
+      "sent": "Las palabras esdrújulas _____ llevan tilde.",
+      "blanks": [
+        "siempre",
+        "nunca",
+        "a veces",
+        "solo si terminan en vocal"
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "Las <b>esdrújulas</b> SIEMPRE llevan tilde, sin excepción. Ej: música, pájaro, médico."
+    },
+    {
+      "id": "ac07",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "En el grupo hay un chico joven que practica mucho. ¿Por qué \"joven\" no lleva tilde?",
+        "ballet": "La alumna más joven de la academia es María. ¿Por qué \"joven\" no lleva tilde?",
+        "princesas": "Cenicienta era joven. ¿Por qué no lleva tilde la palabra \"joven\"?",
+        "h2o": "Emma es joven. ¿Por qué \"joven\" no lleva tilde?",
+        "brainrot": "Tralalero es joven. ¿Por qué no lleva tilde la palabra \"joven\"?",
+        "default": "¿Por qué \"joven\" NO lleva tilde?"
+      },
+      "q": "¿Por qué \"joven\" NO lleva tilde?",
+      "word": "joven",
+      "opts": [
+        "Porque es esdrújula",
+        "Porque es llana terminada en N",
+        "Porque es aguda",
+        "Porque es monosílaba"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "\"<b>Joven</b>\" es llana y termina en N. Las llanas NO llevan tilde si terminan en vocal, N o S."
+    },
+    {
+      "id": "ac08",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "En el escenario había un árbol de atrezzo. ¿Cuál de estas palabras llanas sí lleva tilde?",
+        "ballet": "El decorado incluye un árbol de madera. ¿Cuál palabra llana lleva tilde?",
+        "princesas": "En el bosque de Blancanieves había un gran árbol. ¿Qué palabra llana lleva tilde?",
+        "h2o": "Cerca del lago Mako había un árbol. ¿Cuál palabra llana lleva tilde?",
+        "brainrot": "Bombardiro se escondió bajo un árbol. ¿Qué palabra llana lleva tilde?",
+        "default": "¿Cuál de estas palabras llanas SÍ lleva tilde?"
+      },
+      "q": "¿Cuál de estas palabras llanas SÍ lleva tilde?",
+      "opts": [
+        "joven",
+        "casas",
+        "árbol",
+        "cantan"
+      ],
+      "ok": 2,
+      "pts": 20,
+      "exp": "<b>Árbol</b> es llana terminada en L (no N ni S), por eso lleva tilde."
+    },
+    {
+      "id": "ac09",
+      "lv": 4,
+      "type": "mcq",
+      "intro": {
+        "kpop": "El concierto de BTS es el sábado. ¿Qué tipo de palabra es \"sábado\"?",
+        "ballet": "La actuación es el sábado. ¿Por qué lleva tilde \"sábado\"?",
+        "princesas": "El baile del castillo será el sábado. ¿Por qué lleva tilde \"sábado\"?",
+        "h2o": "La luna llena de Mako es el sábado. ¿Por qué lleva tilde \"sábado\"?",
+        "brainrot": "El meme se publicó el sábado. ¿Por qué lleva tilde \"sábado\"?",
+        "default": "¿Por qué \"sábado\" lleva tilde?"
+      },
+      "q": "¿Por qué \"sábado\" lleva tilde?",
+      "word": "sábado",
+      "opts": [
+        "Es aguda",
+        "Es llana",
+        "Es esdrújula",
+        "Es sobresdrújula"
+      ],
+      "ok": 2,
+      "pts": 25,
+      "exp": "<b>Sábado</b> es esdrújula: SÁ-ba-do. El acento está en la antepenúltima sílaba. Siempre lleva tilde."
+    },
+    {
+      "id": "ac10",
+      "lv": 4,
+      "type": "fill",
+      "intro": {
+        "kpop": "En la letra de BTS aparece \"día\". La tilde indica que hay un _____ entre D e I.",
+        "h2o": "Ariel escribió \"día\" en su diario. La tilde en \"día\" crea un _____.",
+        "princesas": "El _____ que Cenicienta fue al baile. La tilde en \"día\" indica un _____.",
+        "brainrot": "Tralalero pregunta: la tilde en \"día\" indica que hay un _____ entre D e I.",
+        "default": "\"Día\" lleva tilde. ¿Qué indica esa tilde?"
+      },
+      "q": "Elige la respuesta correcta.",
+      "sent": "La tilde en \"día\" indica que hay un _____ entre D e I.",
+      "blanks": [
+        "hiato",
+        "diptongo",
+        "acento normal",
+        "error"
+      ],
+      "ok": 0,
+      "pts": 25,
+      "exp": "La tilde en <b>\"día\"</b> rompe el diptongo \"ia\" → crea un hiato. La I tónica forma sílaba propia: dí-a."
+    },
+    {
+      "id": "ac11",
+      "lv": 5,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS cantó solo en el escenario. Según la RAE, ¿\"solo\" lleva tilde cuando es adverbio?",
+        "ballet": "La bailarina ensayó sola. ¿\"Solo\" lleva tilde cuando es adverbio?",
+        "princesas": "La princesa vivía sola en el castillo. ¿\"Solo\" lleva tilde?",
+        "brainrot": "Tralalero está solo. ¿\"Solo\" lleva tilde cuando es adverbio?",
+        "default": "Pregunta avanzada sobre la tilde en \"solo\"."
+      },
+      "q": "Según la RAE, ¿\"solo\" lleva tilde cuando es adverbio?",
+      "word": "solo",
+      "opts": [
+        "Sí, siempre",
+        "No, nunca",
+        "Solo si hay ambigüedad",
+        "Depende del contexto"
+      ],
+      "ok": 1,
+      "pts": 30,
+      "exp": "Desde 2010, la RAE indica que <b>\"solo\" nunca lleva tilde</b>, ni como adjetivo ni como adverbio."
+    },
+    {
+      "id": "ac12",
+      "lv": 5,
+      "type": "crossword",
+      "intro": {
+        "kpop": "El coreógrafo se mueve muy _____mente [adverbio esdrújulo, 6 letras].",
+        "ballet": "La bailarina gira _____mente [sinónimo de \"velozmente\", 6 letras].",
+        "princesas": "El carruaje de Cenicienta llegó _____mente al castillo. ¿Cuál es ese adverbio de 6 letras?",
+        "brainrot": "Tralalero baila _____mente [adverbio esdrújulo de 6 letras].",
+        "default": "Rellena el crucigrama con el adverbio de 6 letras."
+      },
+      "clue": "Adverbio esdrújulo sinónimo de \"velozmente\" (6 letras)",
+      "answer": "RAPIDO",
+      "pts": 30,
+      "exp": "<b>Rápido</b> es esdrújulo: RÁ-pi-do. Aunque como adverbio diríamos \"rápidamente\"."
+    }
+  ]
+}

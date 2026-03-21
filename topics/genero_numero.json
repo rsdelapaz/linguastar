@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "id": "genero_numero",
+    "name": "Género y Número",
+    "icon": "⚖️",
+    "version": "1.0"
+  },
+  "questions": [
+    {
+      "id": "gn01",
+      "lv": 1,
+      "type": "mcq",
+      "intro": {
+        "kpop": "En la canción de BTS aparece la palabra \"cantante\". ¿Qué género es?",
+        "ballet": "La profesora de ballet pregunta: ¿qué género tiene \"bailarín\"?",
+        "princesas": "¿Cuál es el femenino de \"príncipe\"?",
+        "h2o": "En el océano hay una sirena. ¿Cuál es el masculino de \"sirena\"?",
+        "brainrot": "Tralalero pregunta: ¿cuál es el femenino de \"rey\"?",
+        "default": "¿Cuál es el femenino de \"rey\"?"
+      },
+      "q": "¿Cuál es el femenino de \"rey\"?",
+      "opts": [
+        "reya",
+        "reina",
+        "reyina",
+        "reyna"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "El femenino de <b>rey</b> es <b>reina</b>. Es un caso irregular que hay que memorizar."
+    },
+    {
+      "id": "gn02",
+      "lv": 1,
+      "type": "mcq",
+      "intro": {
+        "kpop": "El grupo tiene muchos fans. ¿Cuál es el plural de \"fan\"?",
+        "ballet": "Hay muchas bailarinas. ¿Cuál es el plural de \"bailarina\"?",
+        "princesas": "En el castillo hay muchos príncipes. ¿Cuál es el plural de \"príncipe\"?",
+        "h2o": "En el océano hay muchas sirenas. ¿Cuál es el plural de \"sirena\"?",
+        "brainrot": "¿Cuál es el plural correcto de \"lápiz\"?",
+        "default": "¿Cuál es el plural correcto de \"lápiz\"?"
+      },
+      "q": "¿Cuál es el plural correcto de \"lápiz\"?",
+      "opts": [
+        "lápizes",
+        "lápis",
+        "lápices",
+        "lápizos"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "Palabras en <b>-Z</b> forman el plural con <b>-ces</b>: lápiz → lápices. La Z cambia a C."
+    },
+    {
+      "id": "gn03",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "JIMIN tiene una llave de su estudio. ¿Qué género es \"la llave\"?",
+        "ballet": "La bailarina lleva la llave del camerino. ¿Qué género es \"llave\"?",
+        "princesas": "Cenicienta perdió la llave del castillo. ¿Qué género tiene \"llave\"?",
+        "h2o": "Emma encontró una llave en el fondo del mar. ¿Qué género tiene?",
+        "brainrot": "Tralalero tiene una llave mágica. ¿Qué género tiene \"llave\"?",
+        "default": "¿Qué género tiene \"la llave\"?"
+      },
+      "q": "¿Qué género tiene \"la llave\"?",
+      "opts": [
+        "Masculino",
+        "Femenino",
+        "Neutro",
+        "No tiene género"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"La llave\" es <b>femenino</b>. El artículo \"la\" nos indica que el género es femenino."
+    },
+    {
+      "id": "gn04",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "Los fans tienen muchos problemas para conseguir entradas. ¿Qué género es \"el problema\"?",
+        "ballet": "La coreografía tiene un problema de ritmo. ¿Qué género es \"el problema\"?",
+        "princesas": "El hada tuvo un problema con la varita. ¿Qué género tiene \"problema\"?",
+        "h2o": "Las sirenas tienen un problema con la luna llena. ¿Qué género es \"problema\"?",
+        "brainrot": "Tralalero tiene un problema. ¿Qué género es \"el problema\"?",
+        "default": "¿Qué género es \"el problema\"?"
+      },
+      "q": "¿Qué género es \"el problema\"?",
+      "opts": [
+        "Femenino porque termina en -a",
+        "Masculino",
+        "Neutro",
+        "No tiene género"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "\"<b>El problema</b>\" es <b>masculino</b>, aunque termina en -a. Las palabras de origen griego en \"-ma\" son masculinas: el problema, el tema, el poema."
+    },
+    {
+      "id": "gn05",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "Hay un cantante y una cantante en el grupo. ¿Qué tipo de nombre es \"cantante\"?",
+        "ballet": "Hay un bailarín y una bailarina, pero también \"el/la cantante\". ¿Qué tipo es?",
+        "princesas": "Hay un príncipe y una princesa, pero \"el/la estudiante\". ¿Qué tipo de nombre es?",
+        "h2o": "\"El/La cantante\" ¿qué tipo de nombre es?",
+        "brainrot": "Tralalero pregunta: ¿qué tipo de sustantivo es \"cantante\"?",
+        "default": "¿Qué tipo de nombre es \"cantante\"?"
+      },
+      "q": "¿Cuál es invariable en género?",
+      "opts": [
+        "cantante",
+        "doctor",
+        "rey",
+        "actor"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Cantante</b>\" es invariable: el cantante / la cantante. No cambia su forma según el género."
+    },
+    {
+      "id": "gn06",
+      "lv": 4,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Cuál de estas palabras forma el plural de forma irregular?",
+        "ballet": "La directora de ballet pregunta: ¿cuál de estas palabras tiene plural irregular?",
+        "princesas": "En el libro del castillo: ¿cuál de estas palabras tiene plural irregular?",
+        "brainrot": "Cappuccino pregunta: ¿cuál tiene plural irregular?",
+        "default": "¿Cuál forma el plural de forma irregular?"
+      },
+      "q": "¿Cuál forma el plural de forma irregular?",
+      "opts": [
+        "mesa → mesas",
+        "libro → libros",
+        "buey → bueyes",
+        "niño → niños"
+      ],
+      "ok": 2,
+      "pts": 25,
+      "exp": "<b>Buey → bueyes</b> es irregular. Palabras terminadas en diptongo + consonante hacen el plural con \"-es\"."
+    },
+    {
+      "id": "gn07",
+      "lv": 5,
+      "type": "fill",
+      "intro": {
+        "kpop": "El grupo tiene una crisis de fans. ¿Cuál es el plural de \"crisis\"?",
+        "ballet": "La academia atraviesa una crisis. ¿Cuál es el plural de \"crisis\"?",
+        "princesas": "El reino está en crisis. ¿Cuál es el plural de \"crisis\"?",
+        "brainrot": "Tralalero tiene una crisis. ¿Cuál es el plural de \"crisis\"?",
+        "default": "¿Cuál es el plural de \"crisis\"?"
+      },
+      "q": "¿Cuál es el plural de \"crisis\"?",
+      "sent": "El plural de \"crisis\" es _____.",
+      "blanks": [
+        "crisis",
+        "crises",
+        "crisises",
+        "crisi"
+      ],
+      "ok": 0,
+      "pts": 30,
+      "exp": "<b>Crisis</b> no cambia en plural: la crisis → las crisis. Las palabras terminadas en \"-is\" son invariables."
+    }
+  ]
+}

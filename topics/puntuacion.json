@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "id": "puntuacion",
+    "name": "Signos de Puntuación",
+    "icon": ".,!",
+    "version": "1.0"
+  },
+  "questions": [
+    {
+      "id": "pu01",
+      "lv": 1,
+      "type": "mcq",
+      "intro": {
+        "kpop": "En la letra de BTS falta un signo. ¿Cuál va al final de esta pregunta: \"¿Cuándo actúas__\"?",
+        "ballet": "El programa tiene un error. ¿Qué signo va al final de una pregunta?",
+        "princesas": "En la carta del príncipe falta un signo. ¿Cuál cierra una pregunta en español?",
+        "h2o": "En el diario de Emma falta un signo. ¿Cuál cierra una pregunta?",
+        "brainrot": "Tralalero pregunta: ¿qué signo cierra una interrogación en español?",
+        "default": "¿Qué signo de puntuación cierra una pregunta en español?"
+      },
+      "q": "¿Qué signo cierra una pregunta en español?",
+      "opts": [
+        "Punto .",
+        "Punto de exclamación !",
+        "Punto de interrogación ?",
+        "Coma ,"
+      ],
+      "ok": 2,
+      "pts": 10,
+      "exp": "Las preguntas en español se cierran con <b>?</b> y se abren con <b>¿</b>. ¡Es especial del español!"
+    },
+    {
+      "id": "pu02",
+      "lv": 1,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS hizo una lista de canciones: \"DNA, Fire, Dynamite___\". ¿Qué signo falta entre los elementos?",
+        "ballet": "El programa lista ejercicios: \"Arabesque, Pirouette, Plié___\". ¿Qué signo los separa?",
+        "princesas": "La lista de invitados dice: \"Cenicienta, Elsa, Bella___\". ¿Qué signo los separa?",
+        "h2o": "Las sirenas son: \"Emma, Cleo, Rikki___\". ¿Qué signo los separa?",
+        "brainrot": "Los personajes son: \"Tralalero, Bombardiro, Cappuccino___\". ¿Qué signo los separa?",
+        "default": "¿Qué signo se usa para separar elementos en una lista?"
+      },
+      "q": "¿Qué signo separa los elementos de una lista?",
+      "opts": [
+        "Punto .",
+        "Coma ,",
+        "Punto y coma ;",
+        "Dos puntos :"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "La <b>coma (,)</b> separa los elementos de una enumeración. El último elemento suele ir con \"y\" o \"e\"."
+    },
+    {
+      "id": "pu03",
+      "lv": 1,
+      "type": "fill",
+      "intro": {
+        "kpop": "BTS cantó en Madrid, Barcelona___ Sevilla. ¿Qué signo va en el hueco?",
+        "ballet": "La academía tiene clases en lunes, miércoles___ viernes. ¿Qué signo va?",
+        "princesas": "El castillo tiene torretas, mazmorras___ jardines. ¿Qué signo va en el hueco?",
+        "h2o": "Las sirenas nadan, bucean___ saltan. ¿Qué signo va entre las acciones?",
+        "brainrot": "Tralalero canta, baila___ vuela. ¿Qué signo va en el hueco?",
+        "default": "¿Qué signo de puntuación va en el hueco?"
+      },
+      "q": "¿Qué signo va en el hueco?",
+      "sent": "Me gustan las fresas, las naranjas _____ los melocotones.",
+      "blanks": [
+        "y (sin coma)",
+        "y,",
+        "y;",
+        "y."
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "Antes de <b>\"y\"</b> que cierra una lista <b>NO</b> se pone coma. \"Me gustan las fresas, las naranjas <b>y</b> los melocotones.\""
+    },
+    {
+      "id": "pu04",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS dijo: \"¡Bienvenidos a nuestro concierto___\". ¿Qué signo abre la exclamación?",
+        "ballet": "¡Bravo___ gritó el público. ¿Qué signo abre esta exclamación?",
+        "princesas": "¡Bibbidi-Bobbidi-Boo___ dijo el hada. ¿Qué signo abre la exclamación?",
+        "h2o": "¡Somos sirenas___ dijeron. ¿Qué signo abre esta exclamación?",
+        "brainrot": "¡Tralalero Tralala___ ¿Qué signo abre esta exclamación?",
+        "default": "¿Qué signo ABRE una exclamación en español?"
+      },
+      "q": "¿Qué signo ABRE una exclamación en español?",
+      "opts": [
+        "!",
+        "¡",
+        "¿",
+        "?"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "En español las exclamaciones se abren con <b>¡</b> y se cierran con <b>!</b>. ¡Es exclusivo del español!"
+    },
+    {
+      "id": "pu05",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "En la nota de BTS: \"Querido ARMY: gracias por todo.\" ¿Para qué sirven los dos puntos?",
+        "ballet": "El programa dice: \"Artistas: Emma, Lucia, Clara.\" ¿Para qué sirven los dos puntos?",
+        "princesas": "El edicto dice: \"Aviso: el baile es mañana.\" ¿Para qué sirven los dos puntos aquí?",
+        "h2o": "El diario dice: \"Nota: luna llena esta noche.\" ¿Para qué sirven los dos puntos?",
+        "brainrot": "El meme dice: \"Tralalero Tralala: aquí voy.\" ¿Para qué sirven los dos puntos?",
+        "default": "¿Para qué se usan los dos puntos (:)?"
+      },
+      "q": "¿Para qué se usan los dos puntos (:)?",
+      "opts": [
+        "Para pausar entre frases",
+        "Para introducir una enumeración o explicación",
+        "Para cerrar una pregunta",
+        "Para separar palabras en una lista"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "Los <b>dos puntos (:)</b> introducen enumeraciones, explicaciones o citas. También tras el saludo en cartas."
+    },
+    {
+      "id": "pu06",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "En el tweet de BTS: \"Gracias ARMY... pronto volvemos.\" ¿Qué indica los tres puntos?",
+        "ballet": "En el diario de la bailarina: \"Hoy bailé... fue mágico.\" ¿Qué indican los tres puntos?",
+        "princesas": "En el cuento: \"Y vivieron felices... ¿para siempre?\" ¿Qué indican los puntos suspensivos?",
+        "h2o": "En el diario de Emma: \"Y entonces vi la luna...\" ¿Qué indican los tres puntos?",
+        "brainrot": "El meme dice: \"Tralalero...\" ¿Qué indican los tres puntos?",
+        "default": "¿Qué indican los puntos suspensivos (...)?"
+      },
+      "q": "¿Qué indican los puntos suspensivos (...)?",
+      "opts": [
+        "Fin de la frase",
+        "Pausa o texto omitido o incertidumbre",
+        "Error ortográfico",
+        "Separar elementos"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "Los <b>puntos suspensivos (...)</b> indican pausa dramática, texto omitido o que algo queda incompleto o en el aire."
+    },
+    {
+      "id": "pu07",
+      "lv": 3,
+      "type": "wordsearch",
+      "q": "Busca los nombres de estos signos de puntuación:",
+      "words": [
+        "PUNTO",
+        "COMA",
+        "GUION",
+        "TILDE",
+        "BARRA"
+      ],
+      "pts": 20,
+      "exp": "Los signos de puntuación tienen nombre propio. ¡Apréndelos todos!"
+    },
+    {
+      "id": "pu08",
+      "lv": 4,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS dijo —según su manager— que actuarían en Madrid. ¿Para qué sirven los guiones?",
+        "ballet": "La directora —muy emocionada— aplaudió. ¿Para qué sirven los guiones largos?",
+        "princesas": "El hada —con su varita— transformó el vestido. ¿Para qué sirven los guiones?",
+        "h2o": "Emma —nerviosa— se zambulló en el lago. ¿Para qué sirven los guiones?",
+        "brainrot": "Tralalero —cantando fuerte— cruzó el puente. ¿Para qué sirven los guiones?",
+        "default": "¿Para qué se usan los guiones largos (—) en parejas?"
+      },
+      "q": "¿Para qué se usan los guiones largos en parejas?",
+      "opts": [
+        "Para dividir palabras al final de línea",
+        "Para encerrar aclaraciones dentro de una frase",
+        "Para indicar diálogo",
+        "Para separar listas"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "Los <b>guiones largos (—)</b> en parejas encierran incisos o aclaraciones dentro de una oración."
+    }
+  ]
+}

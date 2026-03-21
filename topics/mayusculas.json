@@ -1,0 +1,151 @@
+{
+  "_comment": "EJEMPLO: Este fichero demuestra el formato JSON extensible de LinguaStar.",
+  "_comment2": "Copia este fichero, renómbralo con el id del tema, y colócalo junto al .html en /topics/",
+  "_comment3": "Las preguntas de este fichero REEMPLAZARÁN las preguntas inline del código.",
+  "meta": {
+    "id": "mayusculas",
+    "name": "Uso de Mayúsculas",
+    "icon": "Aa",
+    "version": "1.0",
+    "author": "LinguaStar"
+  },
+  "questions": [
+    {
+      "id": "ma01",
+      "lv": 1,
+      "type": "mcq",
+      "intro": {
+        "kpop":     "JIMIN escribe una carta a su familia en Corea. ¿Qué palabras deben ir con mayúscula?",
+        "ballet":   "La directora escribe el programa del espectáculo. ¿Qué palabras van con mayúscula?",
+        "princesas":"Bella escribe su diario en la biblioteca del castillo. ¿Qué palabras van con mayúscula?",
+        "h2o":      "Emma escribe en su diario sobre las sirenas. ¿Qué palabras van con mayúscula?",
+        "adivinanzas":"¿Cuándo debes usar la mayúscula? Soy la primera letra de una frase.",
+        "chistes":  "¿Por qué la mayúscula fue al médico? Porque era la primera de la frase.",
+        "brainrot": "Bombardiro Crocodilo escribe su primer post. ¿Qué palabras van con mayúscula?",
+        "default":  "¿Cuándo se usa la letra mayúscula?"
+      },
+      "q": "¿Cuándo se usa la letra mayúscula?",
+      "opts": ["Siempre en verbos", "Al inicio de frase y en nombres propios", "Solo en sustantivos", "Al final de cada palabra"],
+      "ok": 1,
+      "pts": 10,
+      "exp": "La mayúscula se usa al <b>inicio de una frase</b> y en los <b>nombres propios</b> (personas, ciudades, países)."
+    },
+    {
+      "id": "ma02",
+      "lv": 1,
+      "type": "mcq",
+      "intro": {
+        "kpop":     "En el pasaporte de SUGA aparece su país de nacimiento. ¿Cuál es un nombre propio?",
+        "ballet":   "El programa del espectáculo tiene nombres propios. ¿Cuál de estos lo es?",
+        "princesas":"En el mapa del reino de Elsa aparecen nombres de lugares. ¿Cuál es propio?",
+        "h2o":      "Emma busca el nombre de su isla en el mapa. ¿Cuál es un nombre propio?",
+        "brainrot": "Tralalero busca su patria en el mapa. ¿Cuál es un nombre propio?",
+        "default":  "¿Cuál de estas palabras es un nombre propio que necesita mayúscula?"
+      },
+      "q": "¿Cuál de estas palabras necesita mayúscula?",
+      "opts": {
+        "kpop":     ["ciudad", "concierto", "Seúl", "canción"],
+        "ballet":   ["teatro", "danza", "París", "bailarina"],
+        "princesas":["castillo", "magia", "Arendelle", "princesa"],
+        "h2o":      ["océano", "magia", "Mako", "sirena"],
+        "brainrot": ["canción", "baile", "Italia", "meme"],
+        "default":  ["ciudad", "perro", "madrid", "libro"]
+      },
+      "ok": {
+        "kpop": 2, "ballet": 2, "princesas": 2, "h2o": 2, "brainrot": 2, "default": 2
+      },
+      "pts": 10,
+      "exp": "Los <b>nombres propios</b> siempre llevan mayúscula: nombres de personas, ciudades, países, ríos..."
+    },
+    {
+      "id": "ma03",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop":     "En el tweet de BTS: '_____ lunes actuamos en Madrid.' ¿'lunes' lleva mayúscula?",
+        "ballet":   "En el programa: '_____ lunes hay ensayo.' ¿'lunes' lleva mayúscula?",
+        "princesas":"Cenicienta escribe: 'el _____ lunes voy al baile.' ¿'lunes' lleva mayúscula?",
+        "brainrot": "Tralalero escribe: '_____ lunes ataco.' ¿'lunes' lleva mayúscula?",
+        "default":  "¿Los días de la semana llevan mayúscula en español?"
+      },
+      "q": "¿Los días de la semana llevan mayúscula en español?",
+      "opts": ["Sí, siempre", "No, a menos que empiecen una frase", "Solo el lunes y el domingo", "Solo cuando son festivos"],
+      "ok": 1,
+      "pts": 15,
+      "exp": "En español, los días de la semana <b>NO</b> llevan mayúscula (lunes, martes...) a menos que comiencen una oración."
+    },
+    {
+      "id": "ma04",
+      "lv": 2,
+      "type": "fill",
+      "intro": {
+        "kpop":     "BTS publicó en redes: 'mañana es _____ de la independencia de corea.' Corrige las mayúsculas.",
+        "ballet":   "El programa tenía un error: '_____ de la danza es en julio.' Corrige.",
+        "princesas":"La carta del rey tenía un error: 'el _____ de la primavera es mañana.' Corrige.",
+        "brainrot": "El meme tenía un error: 'el _____ de tralalero es hoy.' Corrige.",
+        "default":  "Corrige el uso de mayúsculas en esta frase."
+      },
+      "q": "¿Cuál es la versión correctamente escrita?",
+      "sent": "elige la versión correctamente escrita:",
+      "blanks": [
+        "El río Amazonas nace en Perú.",
+        "el Río amazonas nace en perú.",
+        "El río amazonas Nace en Perú.",
+        "el río Amazonas nace en perú."
+      ],
+      "ok": 0,
+      "pts": 15,
+      "exp": "<b>El</b> lleva mayúscula por iniciar frase. <b>Amazonas</b> lleva mayúscula por ser nombre propio. <b>Perú</b> también es nombre propio. 'río' y 'nace' van en minúscula."
+    },
+    {
+      "id": "ma05",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop":     "El fan firmó su carta: 'estimado jimin'. ¿Está bien escrito?",
+        "ballet":   "La directora recibió: 'estimada profesora garcía'. ¿Está bien escrito?",
+        "princesas":"El príncipe escribió: 'querida bella'. ¿Está bien escrito?",
+        "h2o":      "Zane escribió: 'querida emma'. ¿Está bien escrito?",
+        "brainrot": "Bombardiro escribió: 'querido tralalero'. ¿Está bien escrito?",
+        "default":  "¿Cuál de estos tratamientos está correctamente escrito?"
+      },
+      "q": "¿Cuál de estos tratamientos está correctamente escrito?",
+      "opts": {
+        "kpop":     ["estimado Jimin", "Estimado jimin", "estimado jimin", "ESTIMADO JIMIN"],
+        "ballet":   ["estimada Profesora García", "Estimada profesora García", "estimada profesora garcía", "ESTIMADA PROFESORA"],
+        "princesas":["querida Bella", "Querida bella", "querida bella", "QUERIDA BELLA"],
+        "h2o":      ["querida Emma", "Querida emma", "querida emma", "QUERIDA EMMA"],
+        "brainrot": ["querido Tralalero", "Querido tralalero", "querido tralalero", "QUERIDO TRALALERO"],
+        "default":  ["estimado Director", "Estimado director", "estimado director", "ESTIMADO DIRECTOR"]
+      },
+      "ok": { "kpop": 0, "ballet": 1, "princesas": 0, "h2o": 0, "brainrot": 0, "default": 1 },
+      "pts": 20,
+      "exp": "Los <b>tratamientos</b> como 'estimado', 'querido', 'señor' van en <b>minúscula</b>, pero el nombre propio que sigue lleva mayúscula."
+    },
+    {
+      "id": "ma06",
+      "lv": 4,
+      "type": "crossword",
+      "intro": {
+        "kpop":     "La ciudad más famosa de España, donde actuó BTS, tiene 6 letras.",
+        "ballet":   "Capital de España donde están los mejores teatros de danza. 6 letras.",
+        "princesas":"La ciudad donde vive la princesa española. 6 letras, empieza con M.",
+        "brainrot": "Capital de España donde vive Tralalero. 6 letras.",
+        "default":  "Capital de España que siempre va con mayúscula (6 letras)."
+      },
+      "clue": "Capital de España, nombre propio, siempre con mayúscula (6 letras)",
+      "answer": "MADRID",
+      "pts": 25,
+      "exp": "<b>Madrid</b> es un nombre propio (ciudad) y siempre lleva mayúscula. Recuerda: los nombres de ciudades, países y ríos son nombres propios."
+    },
+    {
+      "id": "ma07",
+      "lv": 5,
+      "type": "wordsearch",
+      "q": "Busca estos nombres propios que siempre van con mayúscula:",
+      "words": ["MADRID", "ESPANA", "EUROPA", "JAVIER", "MARTA"],
+      "pts": 30,
+      "exp": "Todos estos son nombres propios: ciudades, países, continentes y nombres de personas. Siempre llevan mayúscula."
+    }
+  ]
+}

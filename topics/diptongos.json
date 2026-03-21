@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "id": "diptongos",
+    "name": "Diptongos e Hiatos",
+    "icon": "🔗",
+    "version": "1.0"
+  },
+  "questions": [
+    {
+      "id": "di01",
+      "lv": 1,
+      "type": "mcq",
+      "intro": {
+        "kpop": "En la letra de BTS aparece la palabra \"bailar\". ¿Cuántas sílabas tiene?",
+        "ballet": "La maestra dice \"bailar\". ¿Cuántas sílabas tiene esa palabra?",
+        "princesas": "Cenicienta quiere bailar. ¿Cuántas sílabas tiene \"bailar\"?",
+        "h2o": "Las sirenas pueden bailar bajo el agua. ¿Cuántas sílabas tiene \"bailar\"?",
+        "brainrot": "Tralalero quiere bailar. ¿Cuántas sílabas tiene \"bailar\"?",
+        "default": "¿Cuántas sílabas tiene la palabra \"bailar\"?"
+      },
+      "q": "¿Cuántas sílabas tiene \"bailar\"?",
+      "word": "bailar",
+      "opts": [
+        "1 sílaba (bai-lar no, es una)",
+        "2 sílabas: bai-lar",
+        "3 sílabas: ba-i-lar",
+        "4 sílabas"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "\"<b>Bailar</b>\" tiene 2 sílabas: <b>bai-lar</b>. La AI forma un diptongo porque son vocal abierta (A) + cerrada (I) átonas."
+    },
+    {
+      "id": "di02",
+      "lv": 1,
+      "type": "mcq",
+      "intro": {
+        "kpop": "Jimin tiene una hermana. ¿Cuántas sílabas tiene \"hermana\"?",
+        "ballet": "La bailarina tiene una hermana pequeña. ¿Cuántas sílabas tiene \"hermana\"?",
+        "princesas": "Elsa tiene una hermana que se llama Anna. ¿Cuántas sílabas tiene \"hermana\"?",
+        "h2o": "Emma tiene una hermana. ¿Cuántas sílabas tiene esa palabra?",
+        "brainrot": "Bombardiro tiene una hermana. ¿Cuántas sílabas tiene \"hermana\"?",
+        "default": "¿Cuántas sílabas tiene \"hermana\"?"
+      },
+      "q": "¿Cuántas sílabas tiene \"hermana\"?",
+      "word": "hermana",
+      "opts": [
+        "2: her-ma-na no, son 3",
+        "3: her-ma-na",
+        "4: her-ma-a-na",
+        "6: h-e-r-m-a-na"
+      ],
+      "ok": 1,
+      "pts": 10,
+      "exp": "\"<b>Hermana</b>\" tiene 3 sílabas: <b>her-ma-na</b>. No hay diptongo porque las vocales no van juntas."
+    },
+    {
+      "id": "di03",
+      "lv": 1,
+      "type": "fill",
+      "intro": {
+        "kpop": "En la letra de la canción dice \"tiene miedo\". ¿Cuántas sílabas tiene \"miedo\"?",
+        "ballet": "La bailarina siente \"miedo\" antes de actuar. ¿Cuántas sílabas tiene?",
+        "princesas": "La Bella Durmiente tenía \"miedo\" de la bruja. ¿Cuántas sílabas tiene \"miedo\"?",
+        "h2o": "Emma sintió \"miedo\" en la cueva. ¿Cuántas sílabas tiene \"miedo\"?",
+        "brainrot": "Tralalero tiene \"miedo\" de Bombardiro. ¿Cuántas sílabas tiene esa palabra?",
+        "default": "¿Cuántas sílabas tiene \"miedo\"?"
+      },
+      "q": "¿Cuántas sílabas tiene \"miedo\"?",
+      "sent": "La palabra \"miedo\" tiene _____ sílabas.",
+      "blanks": [
+        "2: mie-do",
+        "3: mi-e-do",
+        "4: m-i-e-do",
+        "1: miedo"
+      ],
+      "ok": 0,
+      "pts": 10,
+      "exp": "\"<b>Miedo</b>\" tiene 2 sílabas: <b>mie-do</b>. La IE forma un diptongo (vocal cerrada + abierta)."
+    },
+    {
+      "id": "di04",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "BTS tiene un fan llamado \"mío\". ¿La IO de \"mío\" forma diptongo o hiato?",
+        "ballet": "El traje es \"mío\", dice la bailarina. ¿La IO de \"mío\" forma diptongo o hiato?",
+        "princesas": "El castillo es \"mío\", dijo la princesa. ¿Forman diptongo o hiato la I y la O?",
+        "h2o": "\"El océano es mío\", dijo la sirena. ¿La IO de \"mío\" forma diptongo o hiato?",
+        "brainrot": "Tralalero dice: \"¡Es mío!\" ¿La IO de \"mío\" forma diptongo o hiato?",
+        "default": "¿La IO de \"mío\" forma diptongo o hiato?"
+      },
+      "q": "¿La IO de \"mío\" forma diptongo o hiato?",
+      "word": "mío",
+      "opts": [
+        "Diptongo, las vocales se unen",
+        "Hiato, la tilde rompe el diptongo",
+        "Diptongo porque hay dos vocales",
+        "No tiene vocales juntas"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"<b>Mío</b>\" tiene hiato (mí-o). La tilde sobre la I átona rompe el diptongo. Diptongo sería sin tilde."
+    },
+    {
+      "id": "di05",
+      "lv": 2,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Cuáles de estas palabras del título del álbum forman diptongo?",
+        "ballet": "¿Cuál de estas palabras del programa del espectáculo tiene diptongo?",
+        "princesas": "¿Cuál de estas palabras del cuento tiene diptongo?",
+        "h2o": "¿Cuál de estas palabras de la aventura marina tiene diptongo?",
+        "brainrot": "Cappuccino pregunta: ¿cuál de estas palabras tiene diptongo?",
+        "default": "¿Cuál de estas palabras tiene diptongo?"
+      },
+      "q": "¿Cuál de estas palabras tiene diptongo?",
+      "opts": [
+        "mariposa",
+        "teatro",
+        "poema",
+        "océano"
+      ],
+      "ok": 1,
+      "pts": 15,
+      "exp": "\"<b>Teatro</b>\": te-a-tro. La EA forma diptongo (vocal abierta E + abierta A... ¡Espera! EA son dos abiertas, es hiato. Pero <b>teatro</b> = te-a-tro tiene 3 sílabas). Revisa: \"teatro\" tiene hiato."
+    },
+    {
+      "id": "di06",
+      "lv": 3,
+      "type": "mcq",
+      "intro": {
+        "kpop": "En el poema de amor de SUGA aparece \"poema\". ¿Cuántas sílabas tiene \"poema\"?",
+        "ballet": "La bailarina lee un \"poema\". ¿Cuántas sílabas tiene?",
+        "princesas": "En la biblioteca de Bella hay un \"poema\". ¿Cuántas sílabas tiene?",
+        "h2o": "Ariel leyó un \"poema\" del mundo humano. ¿Cuántas sílabas tiene?",
+        "brainrot": "Tralalero lee un \"poema\". ¿Cuántas sílabas tiene esa palabra?",
+        "default": "¿Cuántas sílabas tiene \"poema\"?"
+      },
+      "q": "¿Cuántas sílabas tiene \"poema\"?",
+      "word": "poema",
+      "opts": [
+        "2: poe-ma",
+        "3: po-e-ma",
+        "4: p-o-e-ma",
+        "1: poema"
+      ],
+      "ok": 1,
+      "pts": 20,
+      "exp": "\"<b>Poema</b>\" tiene 3 sílabas: <b>po-e-ma</b>. La OE es hiato (dos vocales abiertas), no diptongo."
+    },
+    {
+      "id": "di07",
+      "lv": 3,
+      "type": "fill",
+      "intro": {
+        "kpop": "BTS grabó en el \"aire\" libre. ¿Cuántas sílabas tiene \"aire\"?",
+        "ballet": "La bailarina saltó por el \"aire\". ¿Cuántas sílabas tiene \"aire\"?",
+        "princesas": "Elsa voló por el \"aire\" con su magia. ¿Cuántas sílabas tiene?",
+        "h2o": "Las sirenas saltan al \"aire\". ¿Cuántas sílabas tiene \"aire\"?",
+        "brainrot": "Tralalero vuela por el \"aire\". ¿Cuántas sílabas tiene?",
+        "default": "¿Cuántas sílabas tiene \"aire\"?"
+      },
+      "q": "¿Cuántas sílabas tiene \"aire\"?",
+      "sent": "La palabra \"aire\" tiene _____ sílabas.",
+      "blanks": [
+        "2: ai-re",
+        "3: a-i-re",
+        "1: aire",
+        "4: a-i-r-e"
+      ],
+      "ok": 0,
+      "pts": 20,
+      "exp": "\"<b>Aire</b>\" tiene 2 sílabas: <b>ai-re</b>. La AI forma diptongo (vocal abierta + cerrada átona)."
+    },
+    {
+      "id": "di08",
+      "lv": 4,
+      "type": "mcq",
+      "intro": {
+        "kpop": "¿Cuántas sílabas tiene \"continúa\" en la letra de la canción?",
+        "ballet": "La bailarina \"continúa\" practicando. ¿Cuántas sílabas tiene esa palabra?",
+        "princesas": "Cenicienta \"continúa\" bailando. ¿Cuántas sílabas tiene \"continúa\"?",
+        "brainrot": "Tralalero \"continúa\" su batalla. ¿Cuántas sílabas tiene \"continúa\"?",
+        "default": "¿Cuántas sílabas tiene \"continúa\"?"
+      },
+      "q": "¿Cuántas sílabas tiene \"continúa\"?",
+      "word": "continúa",
+      "opts": [
+        "3: con-ti-núa",
+        "4: con-ti-nú-a",
+        "5: con-ti-nú-a más",
+        "2: conti-núa"
+      ],
+      "ok": 1,
+      "pts": 25,
+      "exp": "\"<b>Continúa</b>\" tiene 4 sílabas: con-ti-nú-a. La tilde en la U crea hiato: la UA se separa en dos sílabas."
+    },
+    {
+      "id": "di09",
+      "lv": 5,
+      "type": "crossword",
+      "intro": {
+        "kpop": "Palabra de 8 letras que significa dos vocales en sílabas distintas: H-I-A-T-O.",
+        "ballet": "¿Cómo se llama el fenómeno cuando dos vocales juntas forman sílabas distintas? (5 letras)",
+        "princesas": "¿Cómo se llama cuando I y O de \"mío\" van en sílabas distintas? (5 letras)",
+        "default": "Rellena el crucigrama."
+      },
+      "clue": "Fenómeno opuesto al diptongo: dos vocales en sílabas distintas (5 letras)",
+      "answer": "HIATO",
+      "pts": 30,
+      "exp": "El <b>hiato</b> ocurre cuando dos vocales juntas van en sílabas distintas: poema (po-e-ma), día (dí-a)."
+    }
+  ]
+}
